@@ -321,12 +321,12 @@
       "url": "https://www.lanacion.com.co/huila-nuevamente-el-mayor-productor-de-cafe-en-colombia/"
     },
     {
-      "id": "r12",
       "fecha": "2026-11-11",
-      "region": "antioquia",
-      "tipo": "noticia",
-      "texto": "En Andes, primer municipio cafetero del Suroeste, el comité municipal reporta cosechas de menor volumen que en 2024 y 2025 y grano de menor calidad, y pide hasta 5 años más de plazo en los créditos.",
       "fuente": "Conexión Sur · Comité Municipal de Cafeteros de Andes",
+      "id": "r12",
+      "region": "antioquia",
+      "texto": "En Andes, primer municipio cafetero del Suroeste, el comité municipal reporta cosechas de menor volumen que en 2024 y 2025 y grano de menor calidad, y pide hasta 5 años más de plazo en los créditos.",
+      "tipo": "noticia",
       "url": "https://www.conexionsur.co/post/caficultores-de-andes-llevar%C3%A1n-al-congreso-nacional-cafetero-un-pliego-de-peticiones-para-enfrentar"
     },
     {
@@ -394,5 +394,5 @@
     }
   ],
   "temporada": "2026-27",
-  "updatedAt": "2026-11-23T11:58:45Z"
+  "updatedAt": "2026-11-30T11:56:08Z"
 }

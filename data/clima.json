@@ -22,7 +22,7 @@
   },
   "forecastSource": {
     "name": "MET Norway",
-    "period": "28 de noviembre al 4 de diciembre",
+    "period": "1 al 7 de diciembre",
     "url": "https://api.met.no/"
   },
   "ideam": {
@@ -30,13 +30,21 @@
     "headline": "Pronóstico del 23-nov: las lluvias de fin de mes no alcanzarán los acumulados normales por El Niño",
     "items": [
       "Lluvias fuertes esta semana en Nariño, Cauca, Valle y Chocó; moderadas en Antioquia, Eje Cafetero, Santander, Boyacá y Cundinamarca. Podría ser uno de los últimos episodios de lluvia antes del pico de El Niño.",
-      "Actualización ENSO del 12-nov: El Niño muy fuerte, con 61% de probabilidad de durar hasta mayo de 2027; diciembre y enero serían los meses más críticos.",
-      "Temperaturas sobre lo normal en el Eje Cafetero, Huila y Tolima; calor de 34–38 °C en Cúcuta y Valledupar. Próxima actualización ENSO el 10 de diciembre."
+      "Informe de predicción del 18-nov: para diciembre prevé lluvias 40–80% por debajo de lo normal en el Eje Cafetero, Valle, Cundinamarca, Huila, Cauca y Nariño; en Antioquia y partes de Santander, Boyacá y Tolima, algo por encima (+10 a +75 mm).",
+      "Temperatura media sobre lo normal de diciembre a mayo de 2027, con las mayores anomalías en enero–febrero; El Niño con 61% de probabilidad de durar hasta mayo. Próxima actualización ENSO el 10 de diciembre."
     ],
     "links": [
       {
         "t": "IDEAM: Fenómeno de El Niño",
         "url": "https://www.ideam.gov.co/fenomeno-del-nino"
+      },
+      {
+        "t": "IDEAM: Informe de predicción climática (18-nov, PDF)",
+        "url": "https://bart.ideam.gov.co/wrfideam/new_modelo/CPT/informe/Informe.pdf"
+      },
+      {
+        "t": "IDEAM: El Niño, 61% de probabilidad hasta mayo 2027 (12-nov)",
+        "url": "https://www.ideam.gov.co/sala-de-prensa/noticia/actualizacion-del-fenomeno-de-el-nino-existe-el-61-de-propabilidad-de-que-persista-hasta-mayo-2027"
       },
       {
         "t": "El Espectador: pronóstico IDEAM (23-nov)",
@@ -53,118 +61,118 @@
     ]
   },
   "impactos": [
-    "Del 28 de noviembre al 4 de diciembre sigue lloviendo casi a diario en el occidente y el centro: La Unión (Nariño) 138 mm, Santa Rosa de Cabal 115 mm, Armenia 113 mm, San Gil 103 mm, Moniquirá 101 mm y Chinchiná 98 mm; lo más seco es Pueblo Bello (9 mm), Minca (23 mm), Salazar (42 mm), Planadas (50 mm), Popayán (53 mm) y Pitalito (54 mm).",
-    "En el Eje Cafetero, con la principal de Caldas camino a su pico del 7 al 13 de diciembre, las lluvias diarias demoran el secado y pueden subir la humedad del pergamino: revisa humedad y factor en lo que llegue. El IDEAM advierte que podría ser de los últimos episodios lluviosos antes del pico de El Niño.",
-    "El sur del Tolima y el Huila siguen con poca lluvia en plena sequía de El Niño, como prevé el IDEAM; la principal 2027 del sur llenará grano con déficit hídrico: riesgo de grano pequeño, menor rendimiento y más pasilla.",
-    "Las floraciones de diciembre a febrero alimentan la principal 2027 de la zona centro; diciembre y enero serían los meses más secos según el IDEAM, así que una floración débil acortaría esa cosecha.",
-    "La sequía favorece la broca: revisa calidad física (broca, pasilla, factor) en los lotes de inicios de 2027."
+    "Del 1 al 7 de diciembre MET Norway prevé lluvia todos los días en el centro y sur andino: Armenia 170 mm, Santa Rosa de Cabal 125 mm, Sevilla 117 mm, La Unión (Nariño) 112 mm y Chinchiná 96 mm; lo más seco es Pueblo Bello (5 mm), Minca (24 mm), Salazar (32 mm) y San Gil (43 mm).",
+    "Ese pronóstico de modelo global choca con el IDEAM, que espera diciembre 40–80% más seco de lo normal en el Eje Cafetero, Valle, Huila, Cauca y Nariño: tómalo como un episodio lluvioso de corto plazo, no como fin de la sequía.",
+    "En Caldas y Risaralda, con la principal camino a su pico del 7 al 13 de diciembre, las lluvias diarias demoran el secado: revisa humedad y factor del pergamino que llegue esta semana.",
+    "En el sur (Huila, Cauca, Nariño, sur del Tolima) la principal 2027 llenará grano con un diciembre–enero deficitario y más caliente: riesgo de grano pequeño, más pasilla y menor rendimiento.",
+    "Las floraciones de diciembre a febrero alimentan la principal 2027 del centro; con El Niño en su pico y la broca favorecida por el calor, vigila calidad física (broca, pasilla, factor) en los lotes de inicios de 2027."
   ],
   "regions": [
     {
       "dept": "Huila",
-      "p7": 54.1,
       "place": "Pitalito",
+      "p7": 84.4,
       "tmax": 27.0,
       "tmin": 19.1
     },
     {
       "dept": "Antioquia",
-      "p7": 86.0,
       "place": "Andes",
-      "tmax": 25.9,
-      "tmin": 19.2
+      "p7": 78.5,
+      "tmax": 24.7,
+      "tmin": 18.9
     },
     {
       "dept": "Tolima",
-      "p7": 50.3,
       "place": "Planadas",
-      "tmax": 27.2,
-      "tmin": 19.9
+      "p7": 77.3,
+      "tmax": 26.1,
+      "tmin": 20.0
     },
     {
       "dept": "Cauca",
-      "p7": 52.5,
       "place": "Popayán",
-      "tmax": 23.0,
-      "tmin": 16.9
+      "p7": 88.6,
+      "tmax": 22.4,
+      "tmin": 16.8
     },
     {
       "dept": "Nariño",
-      "p7": 138.2,
       "place": "La Unión",
-      "tmax": 21.3,
-      "tmin": 16.5
-    },
-    {
-      "dept": "Caldas",
-      "p7": 98.0,
-      "place": "Chinchiná",
-      "tmax": 24.5,
-      "tmin": 18.0
-    },
-    {
-      "dept": "Quindío",
-      "p7": 113.3,
-      "place": "Armenia",
-      "tmax": 23.2,
-      "tmin": 17.9
-    },
-    {
-      "dept": "Risaralda",
-      "p7": 114.7,
-      "place": "Santa Rosa de Cabal",
-      "tmax": 22.2,
+      "p7": 111.7,
+      "tmax": 21.2,
       "tmin": 16.6
     },
     {
+      "dept": "Caldas",
+      "place": "Chinchiná",
+      "p7": 95.5,
+      "tmax": 24.6,
+      "tmin": 18.2
+    },
+    {
+      "dept": "Quindío",
+      "place": "Armenia",
+      "p7": 169.8,
+      "tmax": 22.9,
+      "tmin": 17.8
+    },
+    {
+      "dept": "Risaralda",
+      "place": "Santa Rosa de Cabal",
+      "p7": 125.2,
+      "tmax": 22.1,
+      "tmin": 16.8
+    },
+    {
       "dept": "Valle del Cauca",
-      "p7": 73.7,
       "place": "Sevilla",
-      "tmax": 23.7,
+      "p7": 116.3,
+      "tmax": 23.0,
       "tmin": 16.7
     },
     {
       "dept": "Cundinamarca",
-      "p7": 70.3,
       "place": "Viotá",
-      "tmax": 28.3,
-      "tmin": 22.2
+      "p7": 91.6,
+      "tmax": 27.3,
+      "tmin": 21.8
     },
     {
       "dept": "Boyacá",
-      "p7": 100.5,
       "place": "Moniquirá",
-      "tmax": 24.8,
-      "tmin": 16.0
+      "p7": 73.2,
+      "tmax": 25.5,
+      "tmin": 15.7
     },
     {
       "dept": "Santander",
-      "p7": 103.0,
       "place": "San Gil",
-      "tmax": 26.2,
-      "tmin": 19.5
+      "p7": 43.0,
+      "tmax": 26.3,
+      "tmin": 19.4
     },
     {
       "dept": "Norte de Santander",
-      "p7": 41.9,
       "place": "Salazar",
-      "tmax": 26.8,
-      "tmin": 18.8
-    },
-    {
-      "dept": "Cesar",
-      "p7": 9.2,
-      "place": "Pueblo Bello",
-      "tmax": 27.1,
+      "p7": 31.5,
+      "tmax": 27.2,
       "tmin": 18.1
     },
     {
+      "dept": "Cesar",
+      "place": "Pueblo Bello",
+      "p7": 4.5,
+      "tmax": 27.1,
+      "tmin": 17.9
+    },
+    {
       "dept": "Magdalena",
-      "p7": 22.6,
       "place": "Minca",
-      "tmax": 27.4,
-      "tmin": 19.9
+      "p7": 24.2,
+      "tmax": 27.3,
+      "tmin": 19.8
     }
   ],
-  "updatedAt": "2026-11-27T19:48:22Z"
+  "updatedAt": "2026-11-30T11:56:08Z"
 }

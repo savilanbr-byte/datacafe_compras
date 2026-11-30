@@ -1,25 +1,46 @@
 {
+  "updatedAt": "2026-11-30T11:56:08Z",
   "items": [
     {
-      "id": "n156",
-      "scope": "co",
-      "regiones": [],
+      "id": "n166",
+      "scope": "mundo",
       "tag": "Divisas",
-      "date": "2026-11-27",
-      "source": "Noticias RCN (Banco de la República)",
-      "url": "https://www.noticiasrcn.com/economia/precio-del-dolar-en-colombia-en-el-cierre-de-hoy-27-de-noviembre-de-2026-1086261",
-      "title": "El dólar cae a $3.488 al cierre del viernes",
-      "summary": "El dólar abrió en $3.515 y cerró en $3.488 este 27 de noviembre, muy por debajo de la TRM vigente de $3.630,89. Un peso más fuerte reduce el precio interno en pesos aunque Nueva York suba, como se vio hoy en la referencia de la FNC."
+      "date": "2026-11-30",
+      "source": "Business Recorder",
+      "url": "https://www.brecorder.com/news/40451260/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets",
+      "title": "El índice dólar ronda máximos de 20 meses y el mercado da casi por hecha la subida de la Fed",
+      "summary": "El índice dólar llegó a 104,08 este lunes, camino de ganar más de 2% en noviembre, y FedWatch da como casi segura una subida de 25 pb el 9 de diciembre (89% hace una semana). Un dólar global fuerte suele pesar sobre las materias primas y las monedas emergentes, incluido el peso."
     },
     {
+      "id": "n165",
+      "scope": "mundo",
+      "tag": "Divisas",
+      "date": "2026-11-28",
+      "source": "ES Hoje",
+      "url": "https://eshoje.com.br/economia/2026/11/dolar-apos-trabuco/",
+      "title": "El real brasileño tiene su mejor semana desde 2008 tras el nombramiento de Trabuco en Hacienda",
+      "summary": "El dólar cayó 3,97% el viernes 27-nov hasta R$5,516 y bajó 7,07% en la semana, la mayor caída semanal desde octubre de 2008. La subida del real también arrastró al peso colombiano. Un real fuerte desanima las ventas de los caficultores brasileños y suele sostener el precio en Nueva York."
+    },
+    {
+      "date": "2026-11-27",
+      "id": "n156",
+      "regiones": [],
+      "scope": "co",
+      "source": "Noticias RCN (Banco de la República)",
+      "summary": "El dólar abrió en $3.515 y cerró en $3.488 este 27 de noviembre, muy por debajo de la TRM vigente de $3.630,89. Un peso más fuerte reduce el precio interno en pesos aunque Nueva York suba, como se vio hoy en la referencia de la FNC.",
+      "tag": "Divisas",
+      "title": "El dólar cae a $3.488 al cierre del viernes",
+      "url": "https://www.noticiasrcn.com/economia/precio-del-dolar-en-colombia-en-el-cierre-de-hoy-27-de-noviembre-de-2026-1086261"
+    },
+    {
+      "date": "2026-11-27",
       "id": "n157",
       "scope": "mundo",
-      "tag": "Industria",
-      "date": "2026-11-27",
       "source": "Crónica",
-      "url": "https://www.cronica.com.mx/nacional/2026/11/27/gobierno-federal-exige-a-nestle-precios-justos-para-caficultores-de-chiapas/",
+      "summary": "Productores de unos 20 municipios de Chiapas (cerca de 165.000 familias) denuncian pagos de unos 43 pesos mexicanos por kilo y piden entre 50 y 60; el Gobierno federal respalda la negociación y Nestlé dice que comprará más café mexicano en 2026-27 y pagará por encima de las bolsas.",
+      "tag": "Industria",
       "title": "México presiona a Nestlé por precios justos a caficultores de Chiapas",
-      "summary": "Productores de unos 20 municipios de Chiapas (cerca de 165.000 familias) denuncian pagos de unos 43 pesos mexicanos por kilo y piden entre 50 y 60; el Gobierno federal respalda la negociación y Nestlé dice que comprará más café mexicano en 2026-27 y pagará por encima de las bolsas."
+      "url": "https://www.cronica.com.mx/nacional/2026/11/27/gobierno-federal-exige-a-nestle-precios-justos-para-caficultores-de-chiapas/"
     },
     {
       "date": "2026-11-27",
@@ -33,35 +54,47 @@
       "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
     },
     {
-      "id": "n154",
+      "id": "n161",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-11-27",
+      "source": "ADM Investor Services",
+      "url": "https://www.admis.com/cocoa-climbs-on-supply-concerns/",
+      "title": "Inventarios certificados de arábica en ICE suben a 283.036 sacos",
+      "summary": "Las existencias certificadas de arábica subieron 10.168 sacos el miércoles 25-nov hasta 283.036, el nivel más alto desde el 28 de julio y siete sesiones seguidas al alza, aunque siguen siendo históricamente bajas. Más café disponible en bolsa resta presión a los diferenciales y favorece a quien compra."
+    },
+    {
+      "id": "n162",
+      "scope": "mundo",
+      "tag": "Precios",
+      "date": "2026-11-27",
+      "source": "SAFRAS & Mercado",
+      "url": "https://safras.com.br/maior-oferta-global-de-cafe-pressiona-bolsas-em-novembro-mas-dolar-e-retracao-dos-produtores-sustentam-mercado-brasileiro/",
+      "title": "Mayor oferta mundial hunde el café en bolsa en noviembre; robusta cae 10,8%",
+      "summary": "En noviembre el arábica marzo bajó 2,5% (de 276,80 a 270,00 c/lb al 25-nov) y el robusta enero se desplomó 10,8% hasta US$2.857/t. SAFRAS estima la cosecha brasileña 2026/27 en 73,85 M de sacos y Vicofa la de Vietnam en 2,1 M t (+5%), lo que sostiene un sesgo bajista para el café verde en los próximos meses."
+    },
+    {
+      "id": "n158",
       "scope": "co",
-      "regiones": [],
-      "tag": "Divisas",
+      "regiones": [
+        "huila"
+      ],
+      "tag": "Insumos",
       "date": "2026-11-26",
-      "source": "Noticias Caracol",
-      "url": "https://www.noticiascaracol.com/economia/precio-del-dolar-en-colombia-hoy-26-de-noviembre-trm-ya-supera-los-3-600-este-jueves-so35",
-      "title": "La TRM pasa de $3.600 y sube 9% en una semana",
-      "summary": "La tasa oficial quedó en $3.630,89 para el 26 y 27 de noviembre, $38,86 más que el día anterior y $303,93 por encima de la del 19 de noviembre. Un dólar más caro sostiene el precio interno en pesos aunque la bolsa de Nueva York no se mueva."
+      "source": "Opanoticias",
+      "url": "https://opanoticias.com/4720-pequenos-caficultores-del-huila-recibiran-apoyo-para-mejorar-sus-cultivos/456917",
+      "title": "Huila entregará enmiendas y fertilizantes a 4.720 pequeños caficultores",
+      "summary": "Gobernación y Comité de Cafeteros del Huila firmaron un convenio por más de $3.880 millones ($3.104 millones de regalías) para entregar 4.720 toneladas de enmiendas y 472 toneladas de fertilizante en 17 municipios, entre ellos Pitalito, Garzón, Acevedo y Gigante. Puede mejorar la productividad y la calidad de la próxima cosecha en el sur y el centro del Huila."
     },
     {
+      "id": "n167",
+      "scope": "mundo",
+      "tag": "Logística",
       "date": "2026-11-26",
-      "id": "n147",
-      "scope": "mundo",
-      "source": "Business Recorder (Reuters)",
-      "summary": "El robusta en ICE tocó US$2.709 por tonelada, presionado por la cosecha vietnamita que avanza rápido, mientras el arábica rebotó desde un mínimo de cinco meses (258,65 ¢/lb). Un robusta barato resta soporte a los arábicas lavados y presiona los diferenciales colombianos.",
-      "tag": "Mercado",
-      "title": "El robusta marca nuevo mínimo de tres años en US$2.709/t",
-      "url": "https://www.brecorder.com/news/40450759/robusta-coffee-sets-three-year-low"
-    },
-    {
-      "date": "2026-11-25",
-      "id": "n146",
-      "scope": "mundo",
-      "source": "Portal do Agronegócio (Barchart/Cepea)",
-      "summary": "Los stocks certificados de ICE llegaron el 23-nov a su nivel más alto en cuatro meses, con 246.182 sacos más esperando clasificación y 145.223 de origen Brasil; Sucafina ve soporte de corto plazo en 250 ¢/lb. Más oferta certificada resta presión a los diferenciales de suaves lavados.",
-      "tag": "Mercado",
-      "title": "Inventarios certificados de arábica suben 44% en una semana, a 268.614 sacos",
-      "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-cai-em-nova-york-com-estoques-em-alta-e-dolar-sustenta-precos-no-brasil"
+      "source": "Drewry",
+      "url": "https://www.drewry.co.uk/trackers-and-indices/latest-trackers-and-indices/world-container-index-assessed-by-drewry",
+      "title": "El índice de contenedores de Drewry cae 3% a US$4.032",
+      "summary": "El World Container Index bajó 3% el 26-nov hasta US$4.032 por contenedor de 40 pies (venía de US$4.176 el 19-nov). Los fletes siguen altos pero bajando, lo que alivia algo el costo de exportar café en contenedor."
     },
     {
       "date": "2026-11-25",
@@ -74,14 +107,25 @@
       "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/11/25/fertilizer-prices-remain-mixed-5-8"
     },
     {
-      "date": "2026-11-24",
-      "id": "n139",
+      "id": "n159",
+      "scope": "co",
+      "regiones": [],
+      "tag": "Cafés especiales",
+      "date": "2026-11-25",
+      "source": "Opanoticias",
+      "url": "https://opanoticias.com/huila-busca-conquistar-nuevos-mercados-con-sus-cafes-especiales/456865",
+      "title": "Abre la convocatoria del 12.º concurso Colombia, Tierra de Diversidad",
+      "summary": "Las cooperativas reciben microlotes lavados, naturales y honey hasta el 15 de enero de 2027 y Almacafé hasta el 19 de enero; la evaluación central será del 22 al 26 de febrero de 2027. Para los compradores de especiales, es una vitrina para identificar lotes y productores de alto puntaje antes de la subasta."
+    },
+    {
+      "id": "n168",
       "scope": "mundo",
-      "source": "Trading and Investment News",
-      "summary": "Tras declaraciones de John Williams (Fed de Nueva York), los futuros descuentan como prácticamente segura un alza de 0,25 puntos desde el rango de 3,75%–4%, frente a 89% el viernes; el dólar está en máximos desde abril de 2025. Un dólar global fuerte presiona a las materias primas y empuja al alza la tasa de cambio en Colombia.",
-      "tag": "Divisas",
-      "title": "El mercado da casi por segura una subida de la Fed en diciembre",
-      "url": "https://www.tradingandinvestmentnews.co.uk/december-fed-hike-williams/"
+      "tag": "Regulación",
+      "date": "2026-11-25",
+      "source": "USTR",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+      "title": "EE. UU. propone aranceles Sección 301 a 14 economías, entre ellas Vietnam e Indonesia",
+      "summary": "La USTR propone aranceles de hasta 35% a Vietnam, 25% a India y 18% a Indonesia, con algunas mercancías exentas aún por detallar; recibe comentarios hasta el 5-ene-2027 y hará audiencias desde el 25-ene. Colombia no está en la lista y Brasil va en un proceso aparte. Si el café de esos orígenes no queda exento, el arábica colombiano ganaría competitividad en EE. UU."
     },
     {
       "date": "2026-11-24",
@@ -95,6 +139,26 @@
       "url": "https://dailycoffeenews.com/2026/11/24/usda-cuts-colombia-coffee-export-forecast-by-760000-bags/"
     },
     {
+      "id": "n163",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-11-24",
+      "source": "Portal do Agronegócio",
+      "url": "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-cai-1-6-em-nova-york-e-mercado-brasileiro-deve-ter-poucos-negocios",
+      "title": "Brasil acelera embarques de café en noviembre con precio de exportación 18% menor",
+      "summary": "Según Secex, en 13 días hábiles de noviembre Brasil exportó 2,81 M de sacos, con promedio diario de 216.400 sacos (+16,3% anual), y el precio medio cayó 18,4% a US$345,36 por saco. El flujo fuerte de café brasileño más barato compite con el colombiano en los destinos y presiona los diferenciales."
+    },
+    {
+      "id": "n164",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-11-24",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/",
+      "title": "La sequía de El Niño retrasa la cosecha de café en Nicaragua",
+      "summary": "La maduración va atrasada y se espera hasta las primeras semanas de diciembre; el gobierno proyecta unos 3 M de quintales oro, y a los cortadores se les paga 100-120 córdobas por lata. El atraso de la oferta centroamericana puede dar algo de espacio a los cafés lavados colombianos en diciembre-enero."
+    },
+    {
       "date": "2026-11-23",
       "id": "n127",
       "regiones": [
@@ -106,16 +170,6 @@
       "tag": "Producción",
       "title": "El área cafetera del Quindío cae a 17.519 hectáreas",
       "url": "https://cronicadelquindio.com/quindio/el-cafe-y-las-distintas-apuestas-para-sobrevivir-en-el-quindio/"
-    },
-    {
-      "date": "2026-11-23",
-      "id": "n130",
-      "scope": "mundo",
-      "source": "Báo Công Thương",
-      "summary": "Al 17-nov los fondos sumaban una posición vendida neta de 21.164 contratos de robusta, y Vicofa estima la cosecha vietnamita 2026/27 en 36,67 millones de sacos, 12,8% por encima del USDA. En arábica, 34% de los sacos brasileños presentados a ICE desde septiembre no pasó la clasificación, lo que favorece a los lavados de calidad.",
-      "tag": "Mercado",
-      "title": "Fondos llevan su venta neta en robusta al mayor nivel en casi cuatro años",
-      "url": "https://congthuong.vn/gia-ca-phe-robusta-giam-gan-10-xuong-muc-thap-nhat-gan-3-nam-482329.html"
     },
     {
       "date": "2026-11-23",
@@ -158,73 +212,17 @@
       "url": "https://www.elespectador.com/ambiente/pronostico-del-ideam-el-nino-mantiene-a-colombia-con-menos-lluvias-de-las-esperadas/"
     },
     {
-      "date": "2026-11-19",
-      "id": "n123",
-      "regiones": [],
+      "id": "n160",
       "scope": "co",
-      "source": "El Colombiano",
-      "summary": "En el Precongreso Cafetero se informó que la Federación exportó 2,55 millones de sacos en 12 meses (21,5% del total, frente a 20,5% un año antes), mientras las importaciones llegaron a 1,60 millones de sacos, el 69% del consumo interno de 2,32 millones. La producción de 12,56 millones de sacos (−14,8%) deja menos café disponible para los compradores privados.",
-      "tag": "Exportaciones",
-      "title": "La FNC sube al 21,5% de las exportaciones y Colombia importa 1,6 millones de sacos",
-      "url": "https://www.elcolombiano.com/negocios/precongreso-cafetero-medellin-produccion-cafe-cae-2026-AI43788901"
-    },
-    {
-      "date": "2026-11-19",
-      "id": "n144",
-      "regiones": [
-        "huila"
-      ],
-      "scope": "co",
-      "source": "Pyme Noticias (Gobernación del Huila)",
-      "summary": "En la sesión de la Cadena Regional del Café en Garzón (18-nov) se socializó la debida diligencia del reglamento europeo antideforestación; el Huila tiene 88.883 caficultores, aporta 20,6% de la cosecha nacional y el café pesa 55,8% de su PIB agropecuario. Para comprar con destino a Europa, conviene exigir geolocalización de fincas desde ya.",
-      "tag": "Regulación",
-      "title": "Huila alista a su cadena del café para la debida diligencia EUDR",
-      "url": "https://www.pymenoticias.com/post/cafe-huila-pib-agropecuario-eudr-deforestacion"
-    },
-    {
-      "date": "2026-11-19",
-      "id": "n134",
       "regiones": [
         "cauca"
       ],
-      "scope": "co",
-      "source": "Radio 1040 AM",
-      "summary": "En la primera jornada del paro contra la Ley de Rescate (19-nov) hubo bloqueos en la vía Panamericana en El Cairo (Cajibío) y El Bordo (Patía), que la fuerza pública despejó. Nuevas jornadas podrían frenar el café del Cauca hacia Buenaventura en plena cosecha.",
-      "tag": "Logística",
-      "title": "Paro nacional bloquea la Panamericana en Cajibío y El Bordo",
-      "url": "https://radio1040am.com/2026/11/19/bloqueos-en-la-panamericana-y-disturbios-en-popayan-marcaron-la-primera-jornada-del-paro-nacional-en-el-cauca/"
-    },
-    {
-      "date": "2026-11-19",
-      "id": "n135",
-      "scope": "mundo",
-      "source": "Drewry",
-      "summary": "El índice de Drewry cayó 3%, a US$4.176 por contenedor de 40 pies, aunque sigue 126% por encima de hace un año, y la naviera anticipa recargos de US$1.000–1.600 en rutas a Europa desde diciembre. El flete sigue pesando en el costo de los embarques.",
-      "tag": "Logística",
-      "title": "Fletes de contenedores bajan por cuarta semana: WCI en US$4.176",
-      "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry"
-    },
-    {
-      "date": "2026-11-19",
-      "id": "n136",
-      "regiones": [],
-      "scope": "co",
-      "source": "El Heraldo",
-      "summary": "El Gobierno descartó subir al 19% el IVA del café y otros alimentos y dejó los agroinsumos fuera de la ampliación; el proyecto aún no tiene primer debate, previsto para el 1–2 de diciembre. Se aleja el riesgo de que los exportadores tengan que financiar IVA sobre sus compras de café.",
-      "tag": "Regulación",
-      "title": "El café queda por fuera del IVA de 19% en la Ley de Rescate",
-      "url": "https://www.elheraldo.co/economia/2026/11/19/ley-de-rescate-economico-cambia-estos-son-los-impuestos-que-salen-y-los-que-siguen-en-discusion/"
-    },
-    {
-      "date": "2026-11-17",
-      "id": "n115",
-      "scope": "mundo",
-      "source": "Reuters (Investing.com Brasil)",
-      "summary": "La oficina del USDA en Brasilia subió el arábica a 49,2 millones de sacos (+29,5% anual) y bajó el robusta a 23,3 millones por mal clima en Espírito Santo; prevé exportaciones de 49 millones de sacos (+26%). Más oferta brasileña presiona los diferenciales y la bolsa, aunque el riesgo de El Niño para 2027/28 sigue abierto.",
-      "tag": "Producción",
-      "title": "Agregado del USDA eleva la cosecha 2026/27 de Brasil a un récord de 72,5 millones de sacos",
-      "url": "https://br.investing.com/news/commodities-news/adido-do-usda-eleva-previsao-de-safra-de-cafe-do-brasil-2130325"
+      "tag": "Cafés especiales",
+      "date": "2026-11-23",
+      "source": "City AM (comunicado illycaffè)",
+      "url": "https://www.cityam.com/ernesto-illy-international-coffee-award-2026-honduras-wins-best-of-the-best-colombia-takes-the-coffee-lovers-choice-award/",
+      "title": "Café del Cauca gana el premio del público en el Ernesto Illy Award 2026",
+      "summary": "El café de Daniel Anaya Anaya, de la Cooperativa de Caficultores del Cauca, ganó el 'Coffee Lovers' Choice' entre 27 productores de 9 países; Honduras ganó el 'Best of the Best'. Refuerza el posicionamiento del Cauca como origen de lotes premium para compradores de especiales."
     }
-  ],
-  "updatedAt": "2026-11-27T19:48:22Z"
+  ]
 }
