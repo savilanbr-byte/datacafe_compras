@@ -72,19 +72,19 @@
       "dept": "Huila",
       "p7": 68.9,
       "place": "Pitalito",
-      "tmax": 27.0,
-      "tmin": 19.0
+      "tmax": 27,
+      "tmin": 19
     },
     {
       "dept": "Antioquia",
       "p7": 67.6,
       "place": "Andes",
       "tmax": 24.9,
-      "tmin": 19.0
+      "tmin": 19
     },
     {
       "dept": "Tolima",
-      "p7": 64.0,
+      "p7": 64,
       "place": "Planadas",
       "tmax": 26.3,
       "tmin": 20.2
@@ -107,7 +107,7 @@
       "dept": "Caldas",
       "p7": 107.1,
       "place": "Chinchiná",
-      "tmax": 25.0,
+      "tmax": 25,
       "tmin": 18.1
     },
     {
@@ -161,7 +161,7 @@
     },
     {
       "dept": "Cesar",
-      "p7": 7.0,
+      "p7": 7,
       "place": "Pueblo Bello",
       "tmax": 27.2,
       "tmin": 17.9
@@ -171,8 +171,8 @@
       "p7": 23.4,
       "place": "Minca",
       "tmax": 27.1,
-      "tmin": 20.0
+      "tmin": 20
     }
   ],
-  "updatedAt": "2026-12-01T11:50:04Z"
+  "updatedAt": "2026-12-01T19:48:24Z"
 }

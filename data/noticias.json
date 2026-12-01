@@ -1,21 +1,43 @@
 {
   "items": [
     {
+      "date": "2026-12-01",
       "id": "n171",
-      "scope": "co",
       "regiones": [
         "risaralda"
       ],
-      "tag": "Insumos",
-      "date": "2026-12-01",
+      "scope": "co",
       "source": "Ecos 1360",
-      "url": "https://ecos1360.com/mas-de-2-400-pequenos-caficultores-de-risaralda-recibiran-apoyo/",
+      "summary": "El Comité de Cafeteros, siete alcaldías y una minera firmaron el programa Cosechando Futuro por $1.145 millones para fincas golpeadas por el sismo del 10 de agosto y El Niño. Mejor fertilización en Apía, Quinchía, Guática y otros municipios puede sostener rendimiento y calidad del pergamino en la próxima cosecha.",
+      "tag": "Insumos",
       "title": "Risaralda repartirá hasta 8.910 bultos de fertilizante a 2.400 pequeños caficultores",
-      "summary": "El Comité de Cafeteros, siete alcaldías y una minera firmaron el programa Cosechando Futuro por $1.145 millones para fincas golpeadas por el sismo del 10 de agosto y El Niño. Mejor fertilización en Apía, Quinchía, Guática y otros municipios puede sostener rendimiento y calidad del pergamino en la próxima cosecha."
+      "url": "https://ecos1360.com/mas-de-2-400-pequenos-caficultores-de-risaralda-recibiran-apoyo/"
     },
     {
-      "id": "n173",
+      "date": "2026-12-01",
+      "id": "n170",
+      "regiones": [],
       "scope": "co",
+      "source": "Federación Nacional de Cafeteros",
+      "summary": "La FNC fijó el 1 de diciembre el precio de referencia en $2.070.000 por carga de pergamino seco, $60.000 menos que el día anterior, con la bolsa de Nueva York en 263,45 ¢/lb. Abarata la compra de pergamino en finca.",
+      "tag": "Precios",
+      "title": "Precio interno cae $60.000 y queda en $2.070.000 por carga",
+      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
+    },
+    {
+      "id": "n175",
+      "scope": "co",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-01",
+      "source": "Noticias RCN",
+      "url": "https://www.noticiasrcn.com/economia/precio-dolar-en-colombia-hoy-1-de-diciembre-de-2026-1087504",
+      "title": "El dólar cierra en $3.490,61 tras una jornada muy volátil",
+      "summary": "El dólar spot terminó el 1 de diciembre en $3.490,61, después de moverse entre $3.447 y $3.533,50; la TRM vigente bajó a $3.495,77. Un peso más fuerte resta pesos al precio interno del café."
+    },
+    {
+      "date": "2026-11-30",
+      "id": "n173",
       "regiones": [
         "cesar",
         "magdalena",
@@ -23,34 +45,12 @@
         "cundinamarca",
         "norte-santander"
       ],
-      "tag": "Clima",
-      "date": "2026-11-30",
+      "scope": "co",
       "source": "La FM (IDEAM)",
-      "url": "https://www.lafm.com.co/sociedad/ideam-alerta-por-menos-lluvias-en-diciembre-2026-y-mas-riesgos-de-incendios-418790",
+      "summary": "El mapa de diciembre del IDEAM muestra déficits de 90–100% en sectores de Cesar, Magdalena, La Guajira y Cundinamarca, tras dos semanas de noviembre con faltantes de 80–100% en el Caribe y Norte de Santander. Favorece el secado de la cosecha pero aumenta el riesgo de grano pequeño, broca e incendios en zonas cafeteras del norte.",
+      "tag": "Clima",
       "title": "IDEAM prevé un diciembre más seco de lo normal en casi todo el país",
-      "summary": "El mapa de diciembre del IDEAM muestra déficits de 90–100% en sectores de Cesar, Magdalena, La Guajira y Cundinamarca, tras dos semanas de noviembre con faltantes de 80–100% en el Caribe y Norte de Santander. Favorece el secado de la cosecha pero aumenta el riesgo de grano pequeño, broca e incendios en zonas cafeteras del norte."
-    },
-    {
-      "date": "2026-11-30",
-      "id": "n170",
-      "regiones": [],
-      "scope": "co",
-      "source": "Federación Nacional de Cafeteros",
-      "summary": "La FNC fijó el precio de referencia del 30-nov en $2.130.000 por carga (factor 94), con la bolsa de NY en 268,20 ¢/lb y una tasa de 3.497. El retroceso de más de 7 centavos en Nueva York se trasladó casi entero al precio interno.",
-      "tag": "Precios",
-      "title": "Precio interno cae $45.000 y queda en $2.130.000 por carga",
-      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
-    },
-    {
-      "date": "2026-11-30",
-      "id": "n169",
-      "regiones": [],
-      "scope": "co",
-      "source": "Noticias RCN",
-      "summary": "El dólar terminó el lunes en $3.495,56, tras moverse entre $3.473 y $3.521, ligeramente bajo la TRM de $3.498,46. Un peso más fuerte reduce el precio interno en pesos para la misma cotización en Nueva York.",
-      "tag": "Divisas",
-      "title": "El dólar cierra noviembre en $3.495,56, por debajo de $3.500",
-      "url": "https://www.noticiasrcn.com/economia/precio-dolar-en-colombia-hoy-30-de-noviembre-de-2026-1087064"
+      "url": "https://www.lafm.com.co/sociedad/ideam-alerta-por-menos-lluvias-en-diciembre-2026-y-mas-riesgos-de-incendios-418790"
     },
     {
       "date": "2026-11-30",
@@ -147,6 +147,16 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
     },
     {
+      "id": "n174",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-11-25",
+      "source": "Coffee Geography (Vicofa)",
+      "url": "https://coffeegeography.com/2026/11/25/vietnams-coffee-exports-surpass-6-billion-in-eight-months/",
+      "title": "Vietnam exporta 1,7 millones de toneladas de café en ocho meses",
+      "summary": "Según Vicofa, los embarques vietnamitas crecieron más de 10% en volumen pero su valor bajó 11,2% por precios menores; la robusta subió 11,4% en volumen y la asociación espera un alza de 8–10% en 2026 con la nueva cosecha. Más oferta de robusta presiona a la baja el mercado global."
+    },
+    {
       "date": "2026-11-24",
       "id": "n148",
       "regiones": [],
@@ -179,19 +189,6 @@
     },
     {
       "date": "2026-11-23",
-      "id": "n127",
-      "regiones": [
-        "quindio"
-      ],
-      "scope": "co",
-      "source": "Crónica del Quindío",
-      "summary": "La Secretaría de Agricultura reporta 17.519 ha de café en el Quindío, frente a más de 60.000 en su mejor momento, con 5.300 productores, casi todos de menos de 5 ha. Con más de 42 exportadores comprando en el departamento, la oferta local es pequeña y muy competida.",
-      "tag": "Producción",
-      "title": "El área cafetera del Quindío cae a 17.519 hectáreas",
-      "url": "https://cronicadelquindio.com/quindio/el-cafe-y-las-distintas-apuestas-para-sobrevivir-en-el-quindio/"
-    },
-    {
-      "date": "2026-11-23",
       "id": "n149",
       "regiones": [],
       "scope": "co",
@@ -215,16 +212,16 @@
       "url": "https://www.elheraldo.co/colombia/2026/11/23/ya-se-reiniciaron-operaciones-en-el-muelle-13-en-buenaventura-ministra-elsa-noguera/"
     },
     {
-      "id": "n172",
-      "scope": "co",
-      "regiones": [],
-      "tag": "Divisas",
       "date": "2026-11-22",
+      "id": "n172",
+      "regiones": [],
+      "scope": "co",
       "source": "IFM Noticias",
-      "url": "https://ifmnoticias.com/economicas/el-banco-de-la-republica-afronta-su-ultima-junta-del-ano-con-la-tasa-anclada-en-/",
+      "summary": "La encuesta de expectativas del Emisor ubica la inflación de fin de año cerca de 6,7% (6,30% en octubre) y anticipa posibles alzas de hasta 50 pb a comienzos de 2027. Tasas altas sostienen el atractivo del peso y encarecen el crédito para compras y retención de café.",
+      "tag": "Divisas",
       "title": "Analistas esperan que el Banco de la República deje la tasa en 12,25% el 18 de diciembre",
-      "summary": "La encuesta de expectativas del Emisor ubica la inflación de fin de año cerca de 6,7% (6,30% en octubre) y anticipa posibles alzas de hasta 50 pb a comienzos de 2027. Tasas altas sostienen el atractivo del peso y encarecen el crédito para compras y retención de café."
+      "url": "https://ifmnoticias.com/economicas/el-banco-de-la-republica-afronta-su-ultima-junta-del-ano-con-la-tasa-anclada-en-/"
     }
   ],
-  "updatedAt": "2026-12-01T11:50:04Z"
+  "updatedAt": "2026-12-01T19:48:24Z"
 }
