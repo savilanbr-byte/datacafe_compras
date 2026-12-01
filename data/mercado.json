@@ -51,15 +51,15 @@
       "value": 5.559
     },
     "cot": {
-      "asOf": "2026-11-17",
-      "change": -1909,
+      "asOf": "2026-11-24",
+      "change": -3333,
       "dec": 0,
       "label": "Fondos (managed money) neto",
-      "note": "Largos 29.982 · cortos 20.959. Neto comprado, baja de 1.909 (posiciones al martes 17-nov).",
+      "note": "Largos 28.915 · cortos 23.225. Neto comprado, baja de 3.333 (posiciones al martes 24-nov).",
       "source": "CFTC COT",
       "unit": "contratos",
       "url": "https://www.cftc.gov/dea/futures/ag_lf.htm",
-      "value": 9023
+      "value": 5690
     },
     "expo": {
       "asOf": "2026-10-31",
@@ -187,24 +187,24 @@
       "contract": "Ene-27",
       "dec": 1,
       "label": "Robusta Londres (ICE)",
-      "note": "Cierre 30-nov según Investing.com; +34 vs 2.938 del 27-nov.",
+      "note": "Cierre 30-nov según Investing.com; +34 vs 2.938 del 27-nov. Intradía 1-dic: 2.984 (+12).",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee",
       "value": 2972
     },
     "trm": {
-      "asOf": "2026-11-28",
-      "change": -132.43,
+      "asOf": "2026-12-01",
+      "change": -2.69,
       "chgDec": 2,
       "dec": 2,
       "label": "TRM",
-      "note": "Vigente del 28 al 30 de noviembre",
+      "note": "Vigente el 1 de diciembre",
       "source": "Superfinanciera",
       "unit": "COP/USD",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasa-de-Cambio-Representativa-del-Mercado-TRM/32sa-8pi3",
-      "value": 3498.46
+      "value": 3495.77
     }
   },
-  "updatedAt": "2026-11-30T19:47:11Z"
+  "updatedAt": "2026-12-01T11:50:04Z"
 }
