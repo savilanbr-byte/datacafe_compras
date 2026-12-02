@@ -22,18 +22,22 @@
   },
   "forecastSource": {
     "name": "MET Norway",
-    "period": "2 al 8 de diciembre",
+    "period": "3 al 9 de diciembre",
     "url": "https://api.met.no/"
   },
   "ideam": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "headline": "Diciembre más seco de lo normal en casi todo el país; déficits de 90–100% en el Caribe y Cundinamarca",
     "items": [
+      "Comunicado especial n.º 130 (1-dic): lluvias fuertes al inicio de diciembre en Antioquia, Caldas, Risaralda, Tolima, Huila, Cauca, Nariño y Valle; tiempo seco en el Caribe y la Orinoquía, con hasta 41 °C en Valledupar.",
       "Mapa de diciembre (30-nov): anomalía de lluvia negativa en casi todo el territorio; déficits de 90–100% en sectores de Cesar, Magdalena, La Guajira, Cundinamarca, Arauca y Casanare.",
-      "Las dos últimas semanas de noviembre tuvieron faltantes de 80–100% en partes del Caribe, Norte de Santander, Cundinamarca y Bogotá; solo el Pacífico nariñense llovió más de 60% sobre lo normal.",
-      "El Niño seguiría hasta febrero de 2027 o más (61% de probabilidad hasta mayo); el IDEAM pide planes de contingencia por incendios y ahorro de agua. Próxima actualización ENSO el 10 de diciembre."
+      "El Niño seguiría hasta febrero de 2027 o más (61% de probabilidad hasta mayo); diciembre y enero concentrarían la mayor intensidad. Próxima actualización ENSO el 10 de diciembre."
     ],
     "links": [
+      {
+        "t": "El Tiempo: comunicado especial 130 del IDEAM (1-dic)",
+        "url": "https://www.eltiempo.com/amp/vida/medio-ambiente/clima-en-colombia-del-1-al-4-de-diciembre-ideam-advierte-sobre-lluvias-fuertes-temperaturas-de-hasta-41-c-y-alertas-en-varias-regiones-3605853"
+      },
       {
         "t": "La FM: IDEAM alerta por menos lluvias en diciembre (30-nov)",
         "url": "https://www.lafm.com.co/sociedad/ideam-alerta-por-menos-lluvias-en-diciembre-2026-y-mas-riesgos-de-incendios-418790"
@@ -61,8 +65,8 @@
     ]
   },
   "impactos": [
-    "Del 2 al 8 de diciembre MET Norway prevé lluvia diaria en el centro y sur andino: Armenia 170 mm, La Unión (Nariño) 143 mm, Sevilla 122 mm, Santa Rosa de Cabal 118 mm, Viotá 113 mm y Chinchiná 107 mm; lo más seco es Pueblo Bello (7 mm), Minca (23 mm), Salazar (29 mm) y San Gil (34 mm).",
-    "El IDEAM, en cambio, espera un diciembre más seco de lo normal en casi todo el país: toma esta semana lluviosa del modelo global como un episodio corto, no como el fin del déficit de El Niño.",
+    "Del 3 al 9 de diciembre MET Norway prevé lluvia casi diaria en el occidente y sur andino: La Unión (Nariño) 230 mm, Andes 126 mm, Armenia 125 mm, Santa Rosa de Cabal 125 mm, Sevilla 124 mm, Viotá 124 mm y Chinchiná 113 mm; lo más seco es Pueblo Bello (6 mm), Salazar (20 mm), Minca (28 mm) y San Gil (39 mm).",
+    "El IDEAM confirma lluvias fuertes en la zona cafetera estos primeros días (comunicado 130), pero mantiene un diciembre más seco de lo normal en casi todo el país: trata esta racha húmeda como un episodio corto dentro de El Niño.",
     "En Caldas, Risaralda y Quindío la principal llega a su pico del 7 al 13 de diciembre con lluvias diarias: riesgo de secado lento y pergamino húmedo; revisa humedad y factor en lo que llegue estas dos semanas.",
     "En el norte (Cesar, Magdalena, Norte de Santander, Santander) el tiempo seco favorece el secado de la cosecha en curso, pero el calor y la falta de agua elevan la broca y el riesgo de grano pequeño.",
     "En el sur (Huila, Cauca, Nariño, sur del Tolima) la principal 2027 llenará grano con un diciembre–enero deficitario y más caliente: vigila pasilla, broca y rendimiento en los lotes de inicios de 2027."
@@ -70,109 +74,109 @@
   "regions": [
     {
       "dept": "Huila",
-      "p7": 68.9,
+      "p7": 70.3,
       "place": "Pitalito",
-      "tmax": 27,
-      "tmin": 19
+      "tmax": 26.6,
+      "tmin": 18.6
     },
     {
       "dept": "Antioquia",
-      "p7": 67.6,
+      "p7": 125.9,
       "place": "Andes",
-      "tmax": 24.9,
-      "tmin": 19
+      "tmax": 25.1,
+      "tmin": 18.9
     },
     {
       "dept": "Tolima",
-      "p7": 64,
+      "p7": 68.7,
       "place": "Planadas",
-      "tmax": 26.3,
-      "tmin": 20.2
+      "tmax": 25.8,
+      "tmin": 19.9
     },
     {
       "dept": "Cauca",
-      "p7": 79.8,
+      "p7": 70.9,
       "place": "Popayán",
-      "tmax": 21.8,
+      "tmax": 22.3,
       "tmin": 17.1
     },
     {
       "dept": "Nariño",
-      "p7": 142.5,
+      "p7": 230.4,
       "place": "La Unión",
       "tmax": 20.9,
       "tmin": 16.4
     },
     {
       "dept": "Caldas",
-      "p7": 107.1,
+      "p7": 112.8,
       "place": "Chinchiná",
-      "tmax": 25,
+      "tmax": 24.9,
       "tmin": 18.1
     },
     {
       "dept": "Quindío",
-      "p7": 170.4,
+      "p7": 125.4,
       "place": "Armenia",
-      "tmax": 22.8,
+      "tmax": 23.1,
       "tmin": 17.8
     },
     {
       "dept": "Risaralda",
-      "p7": 117.8,
+      "p7": 124.6,
       "place": "Santa Rosa de Cabal",
-      "tmax": 22.6,
+      "tmax": 22.5,
       "tmin": 16.6
     },
     {
       "dept": "Valle del Cauca",
-      "p7": 121.7,
+      "p7": 124.3,
       "place": "Sevilla",
-      "tmax": 23.4,
-      "tmin": 16.6
+      "tmax": 23.2,
+      "tmin": 16.3
     },
     {
       "dept": "Cundinamarca",
-      "p7": 112.8,
+      "p7": 123.9,
       "place": "Viotá",
-      "tmax": 27.6,
-      "tmin": 21.6
+      "tmax": 27.1,
+      "tmin": 21.7
     },
     {
       "dept": "Boyacá",
-      "p7": 44.7,
+      "p7": 50.0,
       "place": "Moniquirá",
       "tmax": 25.1,
-      "tmin": 15.9
+      "tmin": 15.3
     },
     {
       "dept": "Santander",
-      "p7": 34.2,
+      "p7": 38.8,
       "place": "San Gil",
-      "tmax": 26.3,
+      "tmax": 26.1,
       "tmin": 19.1
     },
     {
       "dept": "Norte de Santander",
-      "p7": 28.7,
+      "p7": 20.1,
       "place": "Salazar",
-      "tmax": 27.1,
-      "tmin": 17.7
+      "tmax": 27.6,
+      "tmin": 17.8
     },
     {
       "dept": "Cesar",
-      "p7": 7,
+      "p7": 6.1,
       "place": "Pueblo Bello",
       "tmax": 27.2,
       "tmin": 17.9
     },
     {
       "dept": "Magdalena",
-      "p7": 23.4,
+      "p7": 27.9,
       "place": "Minca",
-      "tmax": 27.1,
-      "tmin": 20
+      "tmax": 27.4,
+      "tmin": 19.2
     }
   ],
-  "updatedAt": "2026-12-01T19:48:24Z"
+  "updatedAt": "2026-12-02T11:49:47Z"
 }

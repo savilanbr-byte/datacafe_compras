@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "n177",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-02",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
+      "title": "Inventarios certificados de arábica en ICE suben a 298.370 sacos con café brasileño",
+      "summary": "El arábica marzo cerró el 1 de diciembre en 263,45 ¢/lb (−1,8%) y el robusta enero en US$2.927/t, presionados por la certificación de nuevos lotes de Brasil que llevó los inventarios ICE a 298.370 sacos. Más existencias en bolsa restan soporte al diferencial y al precio interno."
+    },
+    {
       "date": "2026-12-01",
       "id": "n171",
       "regiones": [
@@ -25,15 +35,26 @@
       "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
     },
     {
+      "date": "2026-12-01",
       "id": "n175",
+      "regiones": [],
+      "scope": "co",
+      "source": "Noticias RCN",
+      "summary": "El dólar spot terminó el 1 de diciembre en $3.490,61, después de moverse entre $3.447 y $3.533,50; la TRM vigente bajó a $3.495,77. Un peso más fuerte resta pesos al precio interno del café.",
+      "tag": "Divisas",
+      "title": "El dólar cierra en $3.490,61 tras una jornada muy volátil",
+      "url": "https://www.noticiasrcn.com/economia/precio-dolar-en-colombia-hoy-1-de-diciembre-de-2026-1087504"
+    },
+    {
+      "id": "n176",
       "scope": "co",
       "regiones": [],
-      "tag": "Divisas",
+      "tag": "Eventos",
       "date": "2026-12-01",
-      "source": "Noticias RCN",
-      "url": "https://www.noticiasrcn.com/economia/precio-dolar-en-colombia-hoy-1-de-diciembre-de-2026-1087504",
-      "title": "El dólar cierra en $3.490,61 tras una jornada muy volátil",
-      "summary": "El dólar spot terminó el 1 de diciembre en $3.490,61, después de moverse entre $3.447 y $3.533,50; la TRM vigente bajó a $3.495,77. Un peso más fuerte resta pesos al precio interno del café."
+      "source": "La Patria",
+      "url": "https://www.lapatria.com/economia/el-44-de-lo-que-cuesta-producir-una-carga-de-cafe-se-va-en-la-recoleccion-del-grano",
+      "title": "Arranca el 95.º Congreso Cafetero: la FNC propone controlar la compra de café mojado",
+      "summary": "En el día cero del Congreso (1 al 4 de diciembre), Germán Bahamón dijo que la recolección pesa el 44% del costo de producir una carga y que la FNC llevará al Comité Nacional medidas de control a la compra de café húmedo para proteger la calidad. Para el comprador, anticipa posibles reglas más estrictas sobre humedad del pergamino."
     },
     {
       "date": "2026-11-30",
@@ -74,16 +95,6 @@
     },
     {
       "date": "2026-11-27",
-      "id": "n161",
-      "scope": "mundo",
-      "source": "ADM Investor Services",
-      "summary": "Las existencias certificadas de arábica subieron 10.168 sacos el miércoles 25-nov hasta 283.036, el nivel más alto desde el 28 de julio y siete sesiones seguidas al alza, aunque siguen siendo históricamente bajas. Más café disponible en bolsa resta presión a los diferenciales y favorece a quien compra.",
-      "tag": "Mercado",
-      "title": "Inventarios certificados de arábica en ICE suben a 283.036 sacos",
-      "url": "https://www.admis.com/cocoa-climbs-on-supply-concerns/"
-    },
-    {
-      "date": "2026-11-27",
       "id": "n162",
       "scope": "mundo",
       "source": "SAFRAS & Mercado",
@@ -91,6 +102,16 @@
       "tag": "Precios",
       "title": "Mayor oferta mundial hunde el café en bolsa en noviembre; robusta cae 10,8%",
       "url": "https://safras.com.br/maior-oferta-global-de-cafe-pressiona-bolsas-em-novembro-mas-dolar-e-retracao-dos-produtores-sustentam-mercado-brasileiro/"
+    },
+    {
+      "id": "n178",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-11-27",
+      "source": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40450955/vietnam-coffee-prices-extend-slide-on-harvest-pressure",
+      "title": "Vietnam lleva 15–16% de la cosecha y el robusta local cae a mínimos desde enero de 2024",
+      "summary": "El grano en las Tierras Altas Centrales bajó a 69.200–70.000 dong/kg frente a 74.200–75.000 una semana antes; los caficultores retendrían oferta por debajo de 70.000–72.000 dong. La presión de la cosecha vietnamita pesa sobre el robusta y el arábica."
     },
     {
       "date": "2026-11-26",
@@ -127,17 +148,6 @@
     },
     {
       "date": "2026-11-25",
-      "id": "n159",
-      "regiones": [],
-      "scope": "co",
-      "source": "Opanoticias",
-      "summary": "Las cooperativas reciben microlotes lavados, naturales y honey hasta el 15 de enero de 2027 y Almacafé hasta el 19 de enero; la evaluación central será del 22 al 26 de febrero de 2027. Para los compradores de especiales, es una vitrina para identificar lotes y productores de alto puntaje antes de la subasta.",
-      "tag": "Cafés especiales",
-      "title": "Abre la convocatoria del 12.º concurso Colombia, Tierra de Diversidad",
-      "url": "https://opanoticias.com/huila-busca-conquistar-nuevos-mercados-con-sus-cafes-especiales/456865"
-    },
-    {
-      "date": "2026-11-25",
       "id": "n168",
       "scope": "mundo",
       "source": "USTR",
@@ -147,14 +157,14 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
     },
     {
+      "date": "2026-11-25",
       "id": "n174",
       "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-11-25",
       "source": "Coffee Geography (Vicofa)",
-      "url": "https://coffeegeography.com/2026/11/25/vietnams-coffee-exports-surpass-6-billion-in-eight-months/",
+      "summary": "Según Vicofa, los embarques vietnamitas crecieron más de 10% en volumen pero su valor bajó 11,2% por precios menores; la robusta subió 11,4% en volumen y la asociación espera un alza de 8–10% en 2026 con la nueva cosecha. Más oferta de robusta presiona a la baja el mercado global.",
+      "tag": "Exportaciones",
       "title": "Vietnam exporta 1,7 millones de toneladas de café en ocho meses",
-      "summary": "Según Vicofa, los embarques vietnamitas crecieron más de 10% en volumen pero su valor bajó 11,2% por precios menores; la robusta subió 11,4% en volumen y la asociación espera un alza de 8–10% en 2026 con la nueva cosecha. Más oferta de robusta presiona a la baja el mercado global."
+      "url": "https://coffeegeography.com/2026/11/25/vietnams-coffee-exports-surpass-6-billion-in-eight-months/"
     },
     {
       "date": "2026-11-24",
@@ -210,18 +220,7 @@
       "tag": "Logística",
       "title": "Buenaventura reactiva el Muelle 13 tras meses suspendido",
       "url": "https://www.elheraldo.co/colombia/2026/11/23/ya-se-reiniciaron-operaciones-en-el-muelle-13-en-buenaventura-ministra-elsa-noguera/"
-    },
-    {
-      "date": "2026-11-22",
-      "id": "n172",
-      "regiones": [],
-      "scope": "co",
-      "source": "IFM Noticias",
-      "summary": "La encuesta de expectativas del Emisor ubica la inflación de fin de año cerca de 6,7% (6,30% en octubre) y anticipa posibles alzas de hasta 50 pb a comienzos de 2027. Tasas altas sostienen el atractivo del peso y encarecen el crédito para compras y retención de café.",
-      "tag": "Divisas",
-      "title": "Analistas esperan que el Banco de la República deje la tasa en 12,25% el 18 de diciembre",
-      "url": "https://ifmnoticias.com/economicas/el-banco-de-la-republica-afronta-su-ultima-junta-del-ano-con-la-tasa-anclada-en-/"
     }
   ],
-  "updatedAt": "2026-12-01T19:48:24Z"
+  "updatedAt": "2026-12-02T11:49:47Z"
 }
