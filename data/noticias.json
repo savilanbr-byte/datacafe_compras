@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "id": "n179",
+      "scope": "co",
+      "regiones": [],
+      "tag": "Eventos",
+      "date": "2026-12-02",
+      "source": "Agronegocios",
+      "url": "https://www.agronegocios.co/agricultura/palabras-de-german-bahamon-gerente-general-de-fedecafe-en-la-instalacion-del-congreso-nacional-cafetero-de-2026-4538904",
+      "title": "Bahamón abre el Congreso Cafetero: las empresas de la FNC ya rinden tanto como la contribución",
+      "summary": "En la instalación del 95.º Congreso, el gerente de la FNC dijo que Buencafé triplica sus utilidades prepandemia, que Almacafé multiplica por 30 las de 2022 y que la austeridad liberó $87.000 millones. Reconoció como retos la revaluación del peso, la menor producción y la crisis en bolsa."
+    },
+    {
+      "id": "n180",
+      "scope": "co",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-02",
+      "source": "Wilkinson PC",
+      "url": "https://www.wilkinsonpc.com.co/noticias/dolar-en-colombia-baja-23-y-cierra-en-promedio-de-3-468-este-2-de-diciembre-2026.html",
+      "title": "El dólar baja unos $23 y promedia $3.468 en Colombia",
+      "summary": "El peso se fortaleció el 2 de diciembre, con el dólar entre $3.433 y $3.498 y Brent por encima de US$96, mientras el mercado sigue el trámite de la ley de financiamiento. Un peso más fuerte resta pesos al precio interno del café para el mismo nivel de bolsa."
+    },
+    {
       "id": "n177",
       "scope": "mundo",
       "tag": "Mercado",
@@ -9,6 +31,17 @@
       "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
       "title": "Inventarios certificados de arábica en ICE suben a 298.370 sacos con café brasileño",
       "summary": "El arábica marzo cerró el 1 de diciembre en 263,45 ¢/lb (−1,8%) y el robusta enero en US$2.927/t, presionados por la certificación de nuevos lotes de Brasil que llevó los inventarios ICE a 298.370 sacos. Más existencias en bolsa restan soporte al diferencial y al precio interno."
+    },
+    {
+      "date": "2026-12-02",
+      "id": "n170",
+      "regiones": [],
+      "scope": "co",
+      "source": "Federación Nacional de Cafeteros",
+      "summary": "La FNC fijó el 2 de diciembre la carga de pergamino en $2.115.000 (+$45.000), con el arábica de Nueva York en 266,60 ¢/lb y un dólar de referencia de $3.477. El rebote en bolsa compensa la caída del peso, pero el precio sigue cerca de mínimos del año.",
+      "tag": "Precios",
+      "title": "Precio interno sube $45.000 y llega a $2.115.000 por carga",
+      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
     },
     {
       "date": "2026-12-01",
@@ -22,28 +55,6 @@
       "tag": "Insumos",
       "title": "Risaralda repartirá hasta 8.910 bultos de fertilizante a 2.400 pequeños caficultores",
       "url": "https://ecos1360.com/mas-de-2-400-pequenos-caficultores-de-risaralda-recibiran-apoyo/"
-    },
-    {
-      "date": "2026-12-01",
-      "id": "n170",
-      "regiones": [],
-      "scope": "co",
-      "source": "Federación Nacional de Cafeteros",
-      "summary": "La FNC fijó el 1 de diciembre el precio de referencia en $2.070.000 por carga de pergamino seco, $60.000 menos que el día anterior, con la bolsa de Nueva York en 263,45 ¢/lb. Abarata la compra de pergamino en finca.",
-      "tag": "Precios",
-      "title": "Precio interno cae $60.000 y queda en $2.070.000 por carga",
-      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
-    },
-    {
-      "date": "2026-12-01",
-      "id": "n175",
-      "regiones": [],
-      "scope": "co",
-      "source": "Noticias RCN",
-      "summary": "El dólar spot terminó el 1 de diciembre en $3.490,61, después de moverse entre $3.447 y $3.533,50; la TRM vigente bajó a $3.495,77. Un peso más fuerte resta pesos al precio interno del café.",
-      "tag": "Divisas",
-      "title": "El dólar cierra en $3.490,61 tras una jornada muy volátil",
-      "url": "https://www.noticiasrcn.com/economia/precio-dolar-en-colombia-hoy-1-de-diciembre-de-2026-1087504"
     },
     {
       "id": "n176",
@@ -199,17 +210,6 @@
     },
     {
       "date": "2026-11-23",
-      "id": "n149",
-      "regiones": [],
-      "scope": "co",
-      "source": "Minuto60",
-      "summary": "Los contratos firmados el 14-nov en Santa Marta mantienen a la FNC como administradora de ambos fondos, que vencían el 11 de diciembre; la contribución cafetera sigue en US$0,06 por libra exportada. Despeja la incertidumbre sobre la garantía de compra y la operación de la FNC.",
-      "tag": "Regulación",
-      "title": "Renovados por 10 años los contratos del Fondo Nacional del Café y el de Estabilización",
-      "url": "https://www.minuto60.com/economia/german-bahamon-petro-posiblemente-quiso-tomarse-federacion/19405"
-    },
-    {
-      "date": "2026-11-23",
       "id": "n150",
       "regiones": [
         "valle"
@@ -222,5 +222,5 @@
       "url": "https://www.elheraldo.co/colombia/2026/11/23/ya-se-reiniciaron-operaciones-en-el-muelle-13-en-buenaventura-ministra-elsa-noguera/"
     }
   ],
-  "updatedAt": "2026-12-02T11:49:47Z"
+  "updatedAt": "2026-12-02T19:52:00Z"
 }
