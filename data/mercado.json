@@ -8,7 +8,7 @@
       },
       {
         "contract": "May-27",
-        "value": 261.0
+        "value": 261
       },
       {
         "contract": "Jul-27",
@@ -84,15 +84,15 @@
       "value": 2115000
     },
     "icestocks": {
-      "asOf": "2026-12-01",
-      "change": 4487,
+      "asOf": "2026-12-02",
+      "change": 11203,
       "dec": 0,
       "label": "Inventarios certificados ICE",
-      "note": "298.370 sacos tras certificarse nuevos lotes brasileños (+4.487 frente a los 293.883 del 30-nov, máximo de 4 meses). 269.464 sacos pendientes de clasificación al 30-nov, lo más en 3,75 años.",
-      "source": "ICE · Comunicaffe",
+      "note": "309.573 sacos el 2-dic, máximo de 4,25 meses (+11.203 frente a 298.370 del 1-dic); mínimo de 27 años fue 186.414 el 16-nov. 269.464 sacos pendientes de clasificación al 30-nov.",
+      "source": "ICE · Barchart (WiseVoter)",
       "unit": "sacos",
-      "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
-      "value": 298370
+      "url": "https://wisevoter.com/world/2026/12/02/arabica-coffee-futures-close-higher-inventories-rise",
+      "value": 309573
     },
     "icoComp": {
       "asOf": "2026-12-01",
@@ -112,7 +112,7 @@
       "contract": "Mar-27",
       "dec": 2,
       "label": "KC C1",
-      "note": "Cierre (settlement) 2-dic del contrato frente Mar-27 según la tabla de contratos de Investing.com; la página histórica muestra último 266,45. Dic-26 en periodo de entrega (270,35). Variación vs 1-dic (263,45). Coincide con la Bolsa NY que publica la FNC.",
+      "note": "Cierre (settlement) 2-dic del contrato frente Mar-27; variación vs 1-dic (263,45). Coincide con la Bolsa NY que publica la FNC. Intradía 3-dic hacia 267–269.",
       "source": "Investing.com",
       "unit": "¢/lb",
       "url": "https://www.investing.com/commodities/us-coffee-c-historical-data",
@@ -129,7 +129,7 @@
       "source": "Investing.com",
       "unit": "¢/lb",
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "value": 261.0
+      "value": 261
     },
     "kc3": {
       "asOf": "2026-12-02",
@@ -187,24 +187,24 @@
       "contract": "Ene-27",
       "dec": 1,
       "label": "Robusta Londres (ICE)",
-      "note": "Cierre 2-dic según Investing.com; +25 vs 2.919 del 1-dic.",
+      "note": "Cierre 2-dic según Investing.com; +25 vs 2.919 del 1-dic. Intradía 3-dic: 2.930 (−14).",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee",
       "value": 2944
     },
     "trm": {
-      "asOf": "2026-12-02",
-      "change": -5.17,
+      "asOf": "2026-12-03",
+      "change": -22.23,
       "chgDec": 2,
       "dec": 2,
       "label": "TRM",
-      "note": "Vigente el 2 de diciembre",
+      "note": "Vigente el 3 de diciembre",
       "source": "Superfinanciera",
       "unit": "COP/USD",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasa-de-Cambio-Representativa-del-Mercado-TRM/32sa-8pi3",
-      "value": 3490.6
+      "value": 3468.37
     }
   },
-  "updatedAt": "2026-12-02T19:52:00Z"
+  "updatedAt": "2026-12-03T11:49:41Z"
 }

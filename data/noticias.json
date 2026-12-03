@@ -1,36 +1,46 @@
 {
   "items": [
     {
-      "id": "n179",
-      "scope": "co",
-      "regiones": [],
-      "tag": "Eventos",
-      "date": "2026-12-02",
-      "source": "Agronegocios",
-      "url": "https://www.agronegocios.co/agricultura/palabras-de-german-bahamon-gerente-general-de-fedecafe-en-la-instalacion-del-congreso-nacional-cafetero-de-2026-4538904",
-      "title": "Bahamón abre el Congreso Cafetero: las empresas de la FNC ya rinden tanto como la contribución",
-      "summary": "En la instalación del 95.º Congreso, el gerente de la FNC dijo que Buencafé triplica sus utilidades prepandemia, que Almacafé multiplica por 30 las de 2022 y que la austeridad liberó $87.000 millones. Reconoció como retos la revaluación del peso, la menor producción y la crisis en bolsa."
+      "id": "n182",
+      "scope": "mundo",
+      "tag": "Precios",
+      "date": "2026-12-03",
+      "source": "Comunicaffe (Cepea)",
+      "url": "https://www.comunicaffe.com/liquidity-is-low-arabica-prices-rise-while-robusta-continues-to-decline-cepea/",
+      "title": "Cepea: arábica sube 3,6% en noviembre en Brasil y el robusta cae 9,9%",
+      "summary": "El indicador Cepea del arábica cerró noviembre en R$1.655 por saca y el del robusta en R$876, cerca del costo estimado de R$700; el USDA elevó la cosecha brasileña 26/27 a 72,5 M sacos. El calor de fines de noviembre en São Paulo y Minas es el riesgo a vigilar para el cuajado de la cosecha 27/28."
     },
     {
-      "id": "n180",
-      "scope": "co",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-02",
-      "source": "Wilkinson PC",
-      "url": "https://www.wilkinsonpc.com.co/noticias/dolar-en-colombia-baja-23-y-cierra-en-promedio-de-3-468-este-2-de-diciembre-2026.html",
-      "title": "El dólar baja unos $23 y promedia $3.468 en Colombia",
-      "summary": "El peso se fortaleció el 2 de diciembre, con el dólar entre $3.433 y $3.498 y Brent por encima de US$96, mientras el mercado sigue el trámite de la ley de financiamiento. Un peso más fuerte resta pesos al precio interno del café para el mismo nivel de bolsa."
-    },
-    {
-      "id": "n177",
+      "id": "n181",
       "scope": "mundo",
       "tag": "Mercado",
       "date": "2026-12-02",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-fall-in-first-trading-session-of-december-as-brazilian-specialty-robusta-commands-700-per-kilo/",
-      "title": "Inventarios certificados de arábica en ICE suben a 298.370 sacos con café brasileño",
-      "summary": "El arábica marzo cerró el 1 de diciembre en 263,45 ¢/lb (−1,8%) y el robusta enero en US$2.927/t, presionados por la certificación de nuevos lotes de Brasil que llevó los inventarios ICE a 298.370 sacos. Más existencias en bolsa restan soporte al diferencial y al precio interno."
+      "source": "WiseVoter (Barchart)",
+      "url": "https://wisevoter.com/world/2026/12/02/arabica-coffee-futures-close-higher-inventories-rise",
+      "title": "Inventarios de arábica en ICE suben a 309.573 sacos, máximo de 4,25 meses",
+      "summary": "El 2-dic el arábica marzo cerró +3,15 ¢ (+1,2%) pese a que las existencias certificadas siguieron creciendo con café brasileño, desde el mínimo de 186.414 sacos del 16-nov. Más oferta entregable en Nueva York tiende a frenar los repuntes del contrato C y del precio interno."
+    },
+    {
+      "date": "2026-12-02",
+      "id": "n179",
+      "regiones": [],
+      "scope": "co",
+      "source": "Agronegocios",
+      "summary": "En la instalación del 95.º Congreso, el gerente de la FNC dijo que Buencafé triplica sus utilidades prepandemia, que Almacafé multiplica por 30 las de 2022 y que la austeridad liberó $87.000 millones. Reconoció como retos la revaluación del peso, la menor producción y la crisis en bolsa.",
+      "tag": "Eventos",
+      "title": "Bahamón abre el Congreso Cafetero: las empresas de la FNC ya rinden tanto como la contribución",
+      "url": "https://www.agronegocios.co/agricultura/palabras-de-german-bahamon-gerente-general-de-fedecafe-en-la-instalacion-del-congreso-nacional-cafetero-de-2026-4538904"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "n180",
+      "regiones": [],
+      "scope": "co",
+      "source": "Wilkinson PC",
+      "summary": "El peso se fortaleció el 2 de diciembre, con el dólar entre $3.433 y $3.498 y Brent por encima de US$96, mientras el mercado sigue el trámite de la ley de financiamiento. Un peso más fuerte resta pesos al precio interno del café para el mismo nivel de bolsa.",
+      "tag": "Divisas",
+      "title": "El dólar baja unos $23 y promedia $3.468 en Colombia",
+      "url": "https://www.wilkinsonpc.com.co/noticias/dolar-en-colombia-baja-23-y-cierra-en-promedio-de-3-468-este-2-de-diciembre-2026.html"
     },
     {
       "date": "2026-12-02",
@@ -57,15 +67,15 @@
       "url": "https://ecos1360.com/mas-de-2-400-pequenos-caficultores-de-risaralda-recibiran-apoyo/"
     },
     {
-      "id": "n176",
-      "scope": "co",
-      "regiones": [],
-      "tag": "Eventos",
       "date": "2026-12-01",
+      "id": "n176",
+      "regiones": [],
+      "scope": "co",
       "source": "La Patria",
-      "url": "https://www.lapatria.com/economia/el-44-de-lo-que-cuesta-producir-una-carga-de-cafe-se-va-en-la-recoleccion-del-grano",
+      "summary": "En el día cero del Congreso (1 al 4 de diciembre), Germán Bahamón dijo que la recolección pesa el 44% del costo de producir una carga y que la FNC llevará al Comité Nacional medidas de control a la compra de café húmedo para proteger la calidad. Para el comprador, anticipa posibles reglas más estrictas sobre humedad del pergamino.",
+      "tag": "Eventos",
       "title": "Arranca el 95.º Congreso Cafetero: la FNC propone controlar la compra de café mojado",
-      "summary": "En el día cero del Congreso (1 al 4 de diciembre), Germán Bahamón dijo que la recolección pesa el 44% del costo de producir una carga y que la FNC llevará al Comité Nacional medidas de control a la compra de café húmedo para proteger la calidad. Para el comprador, anticipa posibles reglas más estrictas sobre humedad del pergamino."
+      "url": "https://www.lapatria.com/economia/el-44-de-lo-que-cuesta-producir-una-carga-de-cafe-se-va-en-la-recoleccion-del-grano"
     },
     {
       "date": "2026-11-30",
@@ -115,14 +125,14 @@
       "url": "https://safras.com.br/maior-oferta-global-de-cafe-pressiona-bolsas-em-novembro-mas-dolar-e-retracao-dos-produtores-sustentam-mercado-brasileiro/"
     },
     {
+      "date": "2026-11-27",
       "id": "n178",
       "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-11-27",
       "source": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40450955/vietnam-coffee-prices-extend-slide-on-harvest-pressure",
+      "summary": "El grano en las Tierras Altas Centrales bajó a 69.200–70.000 dong/kg frente a 74.200–75.000 una semana antes; los caficultores retendrían oferta por debajo de 70.000–72.000 dong. La presión de la cosecha vietnamita pesa sobre el robusta y el arábica.",
+      "tag": "Producción",
       "title": "Vietnam lleva 15–16% de la cosecha y el robusta local cae a mínimos desde enero de 2024",
-      "summary": "El grano en las Tierras Altas Centrales bajó a 69.200–70.000 dong/kg frente a 74.200–75.000 una semana antes; los caficultores retendrían oferta por debajo de 70.000–72.000 dong. La presión de la cosecha vietnamita pesa sobre el robusta y el arábica."
+      "url": "https://www.brecorder.com/news/40450955/vietnam-coffee-prices-extend-slide-on-harvest-pressure"
     },
     {
       "date": "2026-11-26",
@@ -168,16 +178,6 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
     },
     {
-      "date": "2026-11-25",
-      "id": "n174",
-      "scope": "mundo",
-      "source": "Coffee Geography (Vicofa)",
-      "summary": "Según Vicofa, los embarques vietnamitas crecieron más de 10% en volumen pero su valor bajó 11,2% por precios menores; la robusta subió 11,4% en volumen y la asociación espera un alza de 8–10% en 2026 con la nueva cosecha. Más oferta de robusta presiona a la baja el mercado global.",
-      "tag": "Exportaciones",
-      "title": "Vietnam exporta 1,7 millones de toneladas de café en ocho meses",
-      "url": "https://coffeegeography.com/2026/11/25/vietnams-coffee-exports-surpass-6-billion-in-eight-months/"
-    },
-    {
       "date": "2026-11-24",
       "id": "n148",
       "regiones": [],
@@ -187,16 +187,6 @@
       "tag": "Exportaciones",
       "title": "USDA recorta en 760.000 sacos su pronóstico de exportaciones de Colombia",
       "url": "https://dailycoffeenews.com/2026/11/24/usda-cuts-colombia-coffee-export-forecast-by-760000-bags/"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "n163",
-      "scope": "mundo",
-      "source": "Portal do Agronegócio",
-      "summary": "Según Secex, en 13 días hábiles de noviembre Brasil exportó 2,81 M de sacos, con promedio diario de 216.400 sacos (+16,3% anual), y el precio medio cayó 18,4% a US$345,36 por saco. El flujo fuerte de café brasileño más barato compite con el colombiano en los destinos y presiona los diferenciales.",
-      "tag": "Exportaciones",
-      "title": "Brasil acelera embarques de café en noviembre con precio de exportación 18% menor",
-      "url": "https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-cai-1-6-em-nova-york-e-mercado-brasileiro-deve-ter-poucos-negocios"
     },
     {
       "date": "2026-11-24",
@@ -222,5 +212,5 @@
       "url": "https://www.elheraldo.co/colombia/2026/11/23/ya-se-reiniciaron-operaciones-en-el-muelle-13-en-buenaventura-ministra-elsa-noguera/"
     }
   ],
-  "updatedAt": "2026-12-02T19:52:00Z"
+  "updatedAt": "2026-12-03T11:49:41Z"
 }
