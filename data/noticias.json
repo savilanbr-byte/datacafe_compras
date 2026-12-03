@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "id": "n184",
+      "scope": "co",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-03",
+      "source": "Wilkinson PC",
+      "url": "https://www.wilkinsonpc.com.co/noticias/dolar-en-colombia-rebota-50-y-promedia-3-517-en-el-mercado-spot-este-3-de-diciembre-2026.html",
+      "title": "El dólar rebota unos $50 y promedia $3.517 en Colombia",
+      "summary": "El 3 de diciembre el dólar cerró en $3.519,50 (máximo $3.547) con US$1.090 millones negociados, por cautela ante la Ley de Rescate económico, el petróleo y la Fed. Un dólar más alto empuja al alza el precio interno del café a partir del viernes."
+    },
+    {
+      "id": "n183",
+      "scope": "co",
+      "regiones": [],
+      "tag": "Agricultura",
+      "date": "2026-12-03",
+      "source": "El Espectador",
+      "url": "https://www.elespectador.com/economia/gobierno-anuncia-cambios-en-los-creditos-para-los-caficultores/",
+      "title": "MinAgricultura simplifica el crédito cafetero y abre alivios a deudores",
+      "summary": "Ante el Congreso Cafetero, el ministro Dangond anunció que los productores se clasificarán por ingresos y no por el valor del predio, con menos categorías y destinos de crédito, y normalización y reperfilamiento de deudas; el Banco Agrario financia cerca del 90% del crédito cafetero (219.000 productores, cartera de más de $2,6 billones). También habrá apoyo en fertilización ante El Niño."
+    },
+    {
       "id": "n182",
       "scope": "mundo",
       "tag": "Precios",
@@ -9,6 +31,17 @@
       "url": "https://www.comunicaffe.com/liquidity-is-low-arabica-prices-rise-while-robusta-continues-to-decline-cepea/",
       "title": "Cepea: arábica sube 3,6% en noviembre en Brasil y el robusta cae 9,9%",
       "summary": "El indicador Cepea del arábica cerró noviembre en R$1.655 por saca y el del robusta en R$876, cerca del costo estimado de R$700; el USDA elevó la cosecha brasileña 26/27 a 72,5 M sacos. El calor de fines de noviembre en São Paulo y Minas es el riesgo a vigilar para el cuajado de la cosecha 27/28."
+    },
+    {
+      "date": "2026-12-03",
+      "id": "n170",
+      "regiones": [],
+      "scope": "co",
+      "source": "Federación Nacional de Cafeteros",
+      "summary": "La FNC fijó el 3 de diciembre la carga de pergamino en $2.170.000 (+$55.000), con el arábica de Nueva York en 271,80 ¢/lb y un dólar de referencia de $3.520. Dos alzas seguidas en bolsa y el rebote del dólar suman $100.000 en dos días.",
+      "tag": "Precios",
+      "title": "Precio interno sube $55.000 y llega a $2.170.000 por carga",
+      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
     },
     {
       "id": "n181",
@@ -30,28 +63,6 @@
       "tag": "Eventos",
       "title": "Bahamón abre el Congreso Cafetero: las empresas de la FNC ya rinden tanto como la contribución",
       "url": "https://www.agronegocios.co/agricultura/palabras-de-german-bahamon-gerente-general-de-fedecafe-en-la-instalacion-del-congreso-nacional-cafetero-de-2026-4538904"
-    },
-    {
-      "date": "2026-12-02",
-      "id": "n180",
-      "regiones": [],
-      "scope": "co",
-      "source": "Wilkinson PC",
-      "summary": "El peso se fortaleció el 2 de diciembre, con el dólar entre $3.433 y $3.498 y Brent por encima de US$96, mientras el mercado sigue el trámite de la ley de financiamiento. Un peso más fuerte resta pesos al precio interno del café para el mismo nivel de bolsa.",
-      "tag": "Divisas",
-      "title": "El dólar baja unos $23 y promedia $3.468 en Colombia",
-      "url": "https://www.wilkinsonpc.com.co/noticias/dolar-en-colombia-baja-23-y-cierra-en-promedio-de-3-468-este-2-de-diciembre-2026.html"
-    },
-    {
-      "date": "2026-12-02",
-      "id": "n170",
-      "regiones": [],
-      "scope": "co",
-      "source": "Federación Nacional de Cafeteros",
-      "summary": "La FNC fijó el 2 de diciembre la carga de pergamino en $2.115.000 (+$45.000), con el arábica de Nueva York en 266,60 ¢/lb y un dólar de referencia de $3.477. El rebote en bolsa compensa la caída del peso, pero el precio sigue cerca de mínimos del año.",
-      "tag": "Precios",
-      "title": "Precio interno sube $45.000 y llega a $2.115.000 por carga",
-      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
     },
     {
       "date": "2026-12-01",
@@ -212,5 +223,5 @@
       "url": "https://www.elheraldo.co/colombia/2026/11/23/ya-se-reiniciaron-operaciones-en-el-muelle-13-en-buenaventura-ministra-elsa-noguera/"
     }
   ],
-  "updatedAt": "2026-12-03T11:49:41Z"
+  "updatedAt": "2026-12-03T19:47:38Z"
 }
