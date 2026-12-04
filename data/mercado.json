@@ -84,15 +84,15 @@
       "value": 2170000
     },
     "icestocks": {
-      "asOf": "2026-12-02",
-      "change": 11203,
+      "asOf": "2026-12-03",
+      "change": 17512,
       "dec": 0,
       "label": "Inventarios certificados ICE",
-      "note": "309.573 sacos el 2-dic, máximo de 4,25 meses (+11.203 frente a 298.370 del 1-dic); mínimo de 27 años fue 186.414 el 16-nov. 269.464 sacos pendientes de clasificación al 30-nov.",
-      "source": "ICE · Barchart (WiseVoter)",
+      "note": "327.085 sacos el 3-dic, máximo de más de 4 meses (+17.512 frente a 309.573 del 2-dic); mínimo de 27 años fue 186.414 el 16-nov.",
+      "source": "ICE · Comunicaffe",
       "unit": "sacos",
-      "url": "https://wisevoter.com/world/2026/12/02/arabica-coffee-futures-close-higher-inventories-rise",
-      "value": 309573
+      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
+      "value": 327085
     },
     "icoComp": {
       "asOf": "2026-12-02",
@@ -112,7 +112,7 @@
       "contract": "Mar-27",
       "dec": 2,
       "label": "KC C1",
-      "note": "Cierre (settlement) 3-dic del contrato frente Mar-27; variación vs 2-dic (266,60). Coincide con la Bolsa NY que publica la FNC; rango del día 264,60–274,70.",
+      "note": "Cierre (settlement) 3-dic del contrato frente Mar-27; variación vs 2-dic (266,60). Coincide con la Bolsa NY que publica la FNC; rango del día 264,60–274,70. Intradía 4-dic: ~268,7 (−1,1%).",
       "source": "Investing.com",
       "unit": "¢/lb",
       "url": "https://www.investing.com/commodities/us-coffee-c-historical-data",
@@ -187,24 +187,24 @@
       "contract": "Ene-27",
       "dec": 1,
       "label": "Robusta Londres (ICE)",
-      "note": "Cierre 3-dic según Investing.com; −24 vs 2.944 del 2-dic.",
+      "note": "Cierre 3-dic según Investing.com; −24 vs 2.944 del 2-dic. Intradía 4-dic (06:28 Bogotá): 2.892 (−0,96%).",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee",
       "value": 2920
     },
     "trm": {
-      "asOf": "2026-12-03",
-      "change": -22.23,
+      "asOf": "2026-12-04",
+      "change": 49.06,
       "chgDec": 2,
       "dec": 2,
       "label": "TRM",
-      "note": "Vigente el 3 de diciembre",
+      "note": "Vigente el 4 de diciembre",
       "source": "Superfinanciera",
       "unit": "COP/USD",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasa-de-Cambio-Representativa-del-Mercado-TRM/32sa-8pi3",
-      "value": 3468.37
+      "value": 3517.43
     }
   },
-  "updatedAt": "2026-12-03T19:47:38Z"
+  "updatedAt": "2026-12-04T11:48:51Z"
 }

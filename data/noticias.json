@@ -1,36 +1,70 @@
 {
   "items": [
     {
-      "id": "n184",
-      "scope": "co",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-03",
-      "source": "Wilkinson PC",
-      "url": "https://www.wilkinsonpc.com.co/noticias/dolar-en-colombia-rebota-50-y-promedia-3-517-en-el-mercado-spot-este-3-de-diciembre-2026.html",
-      "title": "El dólar rebota unos $50 y promedia $3.517 en Colombia",
-      "summary": "El 3 de diciembre el dólar cerró en $3.519,50 (máximo $3.547) con US$1.090 millones negociados, por cautela ante la Ley de Rescate económico, el petróleo y la Fed. Un dólar más alto empuja al alza el precio interno del café a partir del viernes."
+      "id": "n186",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-04",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
+      "title": "Vietnam exporta 102.000 t en noviembre (+15%) y el robusta cede en Londres",
+      "summary": "Entre enero y noviembre Vietnam despachó 1,67 Mt (27,8 M sacos, +18,3%) pero ingresó 5,3% menos; el robusta de enero cayó 1,1% a US$2.920/t el 3-dic, mientras el arábica de marzo subió casi 2% a 271,80 ¢/lb y los inventarios certificados de ICE llegaron a 327.085 sacos."
     },
     {
-      "id": "n183",
+      "id": "n187",
       "scope": "co",
-      "regiones": [],
+      "regiones": [
+        "caldas"
+      ],
       "tag": "Agricultura",
       "date": "2026-12-03",
-      "source": "El Espectador",
-      "url": "https://www.elespectador.com/economia/gobierno-anuncia-cambios-en-los-creditos-para-los-caficultores/",
-      "title": "MinAgricultura simplifica el crédito cafetero y abre alivios a deudores",
-      "summary": "Ante el Congreso Cafetero, el ministro Dangond anunció que los productores se clasificarán por ingresos y no por el valor del predio, con menos categorías y destinos de crédito, y normalización y reperfilamiento de deudas; el Banco Agrario financia cerca del 90% del crédito cafetero (219.000 productores, cartera de más de $2,6 billones). También habrá apoyo en fertilización ante El Niño."
+      "source": "La Patria",
+      "url": "https://www.lapatria.com/economia/en-este-municipio-cafetero-de-caldas-buscan-7-mil-recolectores-para-trabajar-en-2-mil",
+      "title": "Chinchiná busca 7.000 recolectores para el pico de cosecha de la semana 50",
+      "summary": "El municipio caldense necesita más de 7.000 recolectores para unas 2.000 fincas; el pico se espera del 7 al 13 de diciembre, mucho más tarde que las semanas 38–40 habituales, y casi todo el café se recoge a mano. Espera más oferta de pergamino caldense en las próximas dos semanas, con presión sobre jornales y calidad del secado."
     },
     {
+      "id": "n185",
+      "scope": "co",
+      "regiones": [],
+      "tag": "Producción",
+      "date": "2026-12-03",
+      "source": "Vanguardia",
+      "url": "https://www.vanguardia.com/economia/2026/12/03/buencafe-juan-valdez-y-almacafe-triplicaron-sus-utilidades-asi-crecieron-en-los-ultimos-anos/",
+      "title": "La FNC presenta Fronterra, variedad para sembrar café entre 800 y 1.200 metros",
+      "summary": "En el 95.º Congreso Cafetero la Federación mostró Fronterra (antes Umbral), pensada para recuperar zonas bajas que el calor sacó de la caficultura; la entrega amplia de semilla se prevé para 2027. Es una apuesta de largo plazo: no cambia la oferta de la cosecha actual."
+    },
+    {
+      "date": "2026-12-03",
+      "id": "n184",
+      "regiones": [],
+      "scope": "co",
+      "source": "Wilkinson PC",
+      "summary": "El 3 de diciembre el dólar cerró en $3.519,50 (máximo $3.547) con US$1.090 millones negociados, por cautela ante la Ley de Rescate económico, el petróleo y la Fed. Un dólar más alto empuja al alza el precio interno del café a partir del viernes.",
+      "tag": "Divisas",
+      "title": "El dólar rebota unos $50 y promedia $3.517 en Colombia",
+      "url": "https://www.wilkinsonpc.com.co/noticias/dolar-en-colombia-rebota-50-y-promedia-3-517-en-el-mercado-spot-este-3-de-diciembre-2026.html"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "n183",
+      "regiones": [],
+      "scope": "co",
+      "source": "El Espectador",
+      "summary": "Ante el Congreso Cafetero, el ministro Dangond anunció que los productores se clasificarán por ingresos y no por el valor del predio, con menos categorías y destinos de crédito, y normalización y reperfilamiento de deudas; el Banco Agrario financia cerca del 90% del crédito cafetero (219.000 productores, cartera de más de $2,6 billones). También habrá apoyo en fertilización ante El Niño.",
+      "tag": "Agricultura",
+      "title": "MinAgricultura simplifica el crédito cafetero y abre alivios a deudores",
+      "url": "https://www.elespectador.com/economia/gobierno-anuncia-cambios-en-los-creditos-para-los-caficultores/"
+    },
+    {
+      "date": "2026-12-03",
       "id": "n182",
       "scope": "mundo",
-      "tag": "Precios",
-      "date": "2026-12-03",
       "source": "Comunicaffe (Cepea)",
-      "url": "https://www.comunicaffe.com/liquidity-is-low-arabica-prices-rise-while-robusta-continues-to-decline-cepea/",
+      "summary": "El indicador Cepea del arábica cerró noviembre en R$1.655 por saca y el del robusta en R$876, cerca del costo estimado de R$700; el USDA elevó la cosecha brasileña 26/27 a 72,5 M sacos. El calor de fines de noviembre en São Paulo y Minas es el riesgo a vigilar para el cuajado de la cosecha 27/28.",
+      "tag": "Precios",
       "title": "Cepea: arábica sube 3,6% en noviembre en Brasil y el robusta cae 9,9%",
-      "summary": "El indicador Cepea del arábica cerró noviembre en R$1.655 por saca y el del robusta en R$876, cerca del costo estimado de R$700; el USDA elevó la cosecha brasileña 26/27 a 72,5 M sacos. El calor de fines de noviembre en São Paulo y Minas es el riesgo a vigilar para el cuajado de la cosecha 27/28."
+      "url": "https://www.comunicaffe.com/liquidity-is-low-arabica-prices-rise-while-robusta-continues-to-decline-cepea/"
     },
     {
       "date": "2026-12-03",
@@ -44,14 +78,14 @@
       "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
     },
     {
+      "date": "2026-12-02",
       "id": "n181",
       "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-02",
       "source": "WiseVoter (Barchart)",
-      "url": "https://wisevoter.com/world/2026/12/02/arabica-coffee-futures-close-higher-inventories-rise",
+      "summary": "El 2-dic el arábica marzo cerró +3,15 ¢ (+1,2%) pese a que las existencias certificadas siguieron creciendo con café brasileño, desde el mínimo de 186.414 sacos del 16-nov. Más oferta entregable en Nueva York tiende a frenar los repuntes del contrato C y del precio interno.",
+      "tag": "Mercado",
       "title": "Inventarios de arábica en ICE suben a 309.573 sacos, máximo de 4,25 meses",
-      "summary": "El 2-dic el arábica marzo cerró +3,15 ¢ (+1,2%) pese a que las existencias certificadas siguieron creciendo con café brasileño, desde el mínimo de 186.414 sacos del 16-nov. Más oferta entregable en Nueva York tiende a frenar los repuntes del contrato C y del precio interno."
+      "url": "https://wisevoter.com/world/2026/12/02/arabica-coffee-futures-close-higher-inventories-rise"
     },
     {
       "date": "2026-12-02",
@@ -76,17 +110,6 @@
       "tag": "Insumos",
       "title": "Risaralda repartirá hasta 8.910 bultos de fertilizante a 2.400 pequeños caficultores",
       "url": "https://ecos1360.com/mas-de-2-400-pequenos-caficultores-de-risaralda-recibiran-apoyo/"
-    },
-    {
-      "date": "2026-12-01",
-      "id": "n176",
-      "regiones": [],
-      "scope": "co",
-      "source": "La Patria",
-      "summary": "En el día cero del Congreso (1 al 4 de diciembre), Germán Bahamón dijo que la recolección pesa el 44% del costo de producir una carga y que la FNC llevará al Comité Nacional medidas de control a la compra de café húmedo para proteger la calidad. Para el comprador, anticipa posibles reglas más estrictas sobre humedad del pergamino.",
-      "tag": "Eventos",
-      "title": "Arranca el 95.º Congreso Cafetero: la FNC propone controlar la compra de café mojado",
-      "url": "https://www.lapatria.com/economia/el-44-de-lo-que-cuesta-producir-una-carga-de-cafe-se-va-en-la-recoleccion-del-grano"
     },
     {
       "date": "2026-11-30",
@@ -127,16 +150,6 @@
     },
     {
       "date": "2026-11-27",
-      "id": "n162",
-      "scope": "mundo",
-      "source": "SAFRAS & Mercado",
-      "summary": "En noviembre el arábica marzo bajó 2,5% (de 276,80 a 270,00 c/lb al 25-nov) y el robusta enero se desplomó 10,8% hasta US$2.857/t. SAFRAS estima la cosecha brasileña 2026/27 en 73,85 M de sacos y Vicofa la de Vietnam en 2,1 M t (+5%), lo que sostiene un sesgo bajista para el café verde en los próximos meses.",
-      "tag": "Precios",
-      "title": "Mayor oferta mundial hunde el café en bolsa en noviembre; robusta cae 10,8%",
-      "url": "https://safras.com.br/maior-oferta-global-de-cafe-pressiona-bolsas-em-novembro-mas-dolar-e-retracao-dos-produtores-sustentam-mercado-brasileiro/"
-    },
-    {
-      "date": "2026-11-27",
       "id": "n178",
       "scope": "mundo",
       "source": "Business Recorder (Reuters)",
@@ -144,19 +157,6 @@
       "tag": "Producción",
       "title": "Vietnam lleva 15–16% de la cosecha y el robusta local cae a mínimos desde enero de 2024",
       "url": "https://www.brecorder.com/news/40450955/vietnam-coffee-prices-extend-slide-on-harvest-pressure"
-    },
-    {
-      "date": "2026-11-26",
-      "id": "n158",
-      "regiones": [
-        "huila"
-      ],
-      "scope": "co",
-      "source": "Opanoticias",
-      "summary": "Gobernación y Comité de Cafeteros del Huila firmaron un convenio por más de $3.880 millones ($3.104 millones de regalías) para entregar 4.720 toneladas de enmiendas y 472 toneladas de fertilizante en 17 municipios, entre ellos Pitalito, Garzón, Acevedo y Gigante. Puede mejorar la productividad y la calidad de la próxima cosecha en el sur y el centro del Huila.",
-      "tag": "Insumos",
-      "title": "Huila entregará enmiendas y fertilizantes a 4.720 pequeños caficultores",
-      "url": "https://opanoticias.com/4720-pequenos-caficultores-del-huila-recibiran-apoyo-para-mejorar-sus-cultivos/456917"
     },
     {
       "date": "2026-11-26",
@@ -208,20 +208,7 @@
       "tag": "Producción",
       "title": "La sequía de El Niño retrasa la cosecha de café en Nicaragua",
       "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/"
-    },
-    {
-      "date": "2026-11-23",
-      "id": "n150",
-      "regiones": [
-        "valle"
-      ],
-      "scope": "co",
-      "source": "El Heraldo",
-      "summary": "La ministra de Transporte confirmó que el muelle volvió a operar después de varios meses detenido por la instalación de equipos electromecánicos. Suma capacidad en el principal puerto de salida del café del suroccidente.",
-      "tag": "Logística",
-      "title": "Buenaventura reactiva el Muelle 13 tras meses suspendido",
-      "url": "https://www.elheraldo.co/colombia/2026/11/23/ya-se-reiniciaron-operaciones-en-el-muelle-13-en-buenaventura-ministra-elsa-noguera/"
     }
   ],
-  "updatedAt": "2026-12-03T19:47:38Z"
+  "updatedAt": "2026-12-04T11:48:51Z"
 }
