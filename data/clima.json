@@ -74,109 +74,109 @@
   "regions": [
     {
       "dept": "Huila",
-      "place": "Pitalito",
       "p7": 52.3,
+      "place": "Pitalito",
       "tmax": 26.6,
       "tmin": 18.5
     },
     {
       "dept": "Antioquia",
+      "p7": 159,
       "place": "Andes",
-      "p7": 159.0,
       "tmax": 24.8,
       "tmin": 19.1
     },
     {
       "dept": "Tolima",
-      "place": "Planadas",
       "p7": 86.9,
+      "place": "Planadas",
       "tmax": 26.2,
       "tmin": 19.9
     },
     {
       "dept": "Cauca",
-      "place": "Popayán",
       "p7": 69.5,
-      "tmax": 23.0,
+      "place": "Popayán",
+      "tmax": 23,
       "tmin": 16.3
     },
     {
       "dept": "Nariño",
-      "place": "La Unión",
       "p7": 113.4,
+      "place": "La Unión",
       "tmax": 21.3,
       "tmin": 16.3
     },
     {
       "dept": "Caldas",
-      "place": "Chinchiná",
       "p7": 199.7,
+      "place": "Chinchiná",
       "tmax": 25.4,
       "tmin": 18.1
     },
     {
       "dept": "Quindío",
-      "place": "Armenia",
       "p7": 95.4,
+      "place": "Armenia",
       "tmax": 23.4,
       "tmin": 17.6
     },
     {
       "dept": "Risaralda",
-      "place": "Santa Rosa de Cabal",
       "p7": 165.7,
+      "place": "Santa Rosa de Cabal",
       "tmax": 22.8,
       "tmin": 16.7
     },
     {
       "dept": "Valle del Cauca",
-      "place": "Sevilla",
       "p7": 78.7,
+      "place": "Sevilla",
       "tmax": 23.5,
       "tmin": 16.6
     },
     {
       "dept": "Cundinamarca",
-      "place": "Viotá",
       "p7": 80.3,
+      "place": "Viotá",
       "tmax": 27.4,
       "tmin": 21.9
     },
     {
       "dept": "Boyacá",
-      "place": "Moniquirá",
       "p7": 71.8,
+      "place": "Moniquirá",
       "tmax": 24.9,
       "tmin": 16.1
     },
     {
       "dept": "Santander",
-      "place": "San Gil",
       "p7": 57.8,
+      "place": "San Gil",
       "tmax": 25.7,
       "tmin": 19.5
     },
     {
       "dept": "Norte de Santander",
-      "place": "Salazar",
       "p7": 22.6,
+      "place": "Salazar",
       "tmax": 27.1,
       "tmin": 19.3
     },
     {
       "dept": "Cesar",
-      "place": "Pueblo Bello",
       "p7": 8.1,
+      "place": "Pueblo Bello",
       "tmax": 26.5,
-      "tmin": 18.0
+      "tmin": 18
     },
     {
       "dept": "Magdalena",
-      "place": "Minca",
       "p7": 15.3,
+      "place": "Minca",
       "tmax": 27.1,
       "tmin": 20.3
     }
   ],
-  "updatedAt": "2026-12-04T11:48:51Z"
+  "updatedAt": "2026-12-04T19:47:22Z"
 }

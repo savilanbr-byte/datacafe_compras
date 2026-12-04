@@ -1,49 +1,82 @@
 {
   "items": [
     {
-      "id": "n186",
-      "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-12-04",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
-      "title": "Vietnam exporta 102.000 t en noviembre (+15%) y el robusta cede en Londres",
-      "summary": "Entre enero y noviembre Vietnam despachó 1,67 Mt (27,8 M sacos, +18,3%) pero ingresó 5,3% menos; el robusta de enero cayó 1,1% a US$2.920/t el 3-dic, mientras el arábica de marzo subió casi 2% a 271,80 ¢/lb y los inventarios certificados de ICE llegaron a 327.085 sacos."
-    },
-    {
-      "id": "n187",
+      "id": "n188",
       "scope": "co",
-      "regiones": [
-        "caldas"
-      ],
+      "regiones": [],
       "tag": "Agricultura",
-      "date": "2026-12-03",
-      "source": "La Patria",
-      "url": "https://www.lapatria.com/economia/en-este-municipio-cafetero-de-caldas-buscan-7-mil-recolectores-para-trabajar-en-2-mil",
-      "title": "Chinchiná busca 7.000 recolectores para el pico de cosecha de la semana 50",
-      "summary": "El municipio caldense necesita más de 7.000 recolectores para unas 2.000 fincas; el pico se espera del 7 al 13 de diciembre, mucho más tarde que las semanas 38–40 habituales, y casi todo el café se recoge a mano. Espera más oferta de pergamino caldense en las próximas dos semanas, con presión sobre jornales y calidad del secado."
+      "date": "2026-12-04",
+      "source": "El Nuevo Día",
+      "url": "https://www.elnuevodia.com.co/colombia/estos-son-los-anuncios-del-presidente-abelardo-de-la-espriella-para-los-cafeteros-del-pais",
+      "title": "El Presidente ordena al Banco Agrario normalizar la cartera vencida de los cafeteros",
+      "summary": "En el cierre del Congreso Cafetero, De la Espriella anunció un programa del Banco Agrario para pequeños y medianos caficultores con obligaciones vencidas por $149.570 millones, y pidió a las entidades públicas comprar café 100% colombiano. Aliviar deudas puede reducir ventas forzadas de café en finca."
     },
     {
-      "id": "n185",
+      "id": "n189",
       "scope": "co",
       "regiones": [],
       "tag": "Producción",
-      "date": "2026-12-03",
-      "source": "Vanguardia",
-      "url": "https://www.vanguardia.com/economia/2026/12/03/buencafe-juan-valdez-y-almacafe-triplicaron-sus-utilidades-asi-crecieron-en-los-ultimos-anos/",
-      "title": "La FNC presenta Fronterra, variedad para sembrar café entre 800 y 1.200 metros",
-      "summary": "En el 95.º Congreso Cafetero la Federación mostró Fronterra (antes Umbral), pensada para recuperar zonas bajas que el calor sacó de la caficultura; la entrega amplia de semilla se prevé para 2027. Es una apuesta de largo plazo: no cambia la oferta de la cosecha actual."
+      "date": "2026-12-04",
+      "source": "El Heraldo (EFE)",
+      "url": "https://www.elheraldo.co/economia/2026/12/04/cafeteros-piden-creditos-por-283-millones-de-dolares-anuales-para-cafetales/",
+      "title": "La FNC pide $100.000 millones al año en crédito ICR para renovar cafetales",
+      "summary": "Bahamón propuso una línea anual de Finagro con incentivo ICR (unos US$28,3 millones) para renovar y sembrar, tras una producción de 12,56 M sacos en 2025/26 frente a 14,74 M; el Gobierno pidió estudiar crédito con tasa subsidiada, garantía FAG e ICR de hasta 30%. Es una apuesta para recuperar oferta en próximos años."
+    },
+    {
+      "id": "n190",
+      "scope": "co",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-04",
+      "source": "El Universal (La República)",
+      "url": "https://www.eluniversal.com.co/economica/2026/12/04/dolar-en-colombia-vuelve-a-superar-los-3500-estas-son-las-razones-del-alza/",
+      "title": "El dólar vuelve a superar $3.500 por apuestas de alza de la Fed y ruido fiscal",
+      "summary": "El dólar abrió el 4-dic en $3.517,66, $49 sobre la TRM previa, y tocó $3.547, presionado por la expectativa de un alza de 25 pb de la Fed el 9-dic y la incertidumbre fiscal pese al avance de la Ley de Rescate. Un peso más débil sostiene el precio interno aunque el contrato C baje."
+    },
+    {
+      "date": "2026-12-04",
+      "id": "n186",
+      "scope": "mundo",
+      "source": "Comunicaffe",
+      "summary": "Entre enero y noviembre Vietnam despachó 1,67 Mt (27,8 M sacos, +18,3%) pero ingresó 5,3% menos; el robusta de enero cayó 1,1% a US$2.920/t el 3-dic, mientras el arábica de marzo subió casi 2% a 271,80 ¢/lb y los inventarios certificados de ICE llegaron a 327.085 sacos.",
+      "tag": "Exportaciones",
+      "title": "Vietnam exporta 102.000 t en noviembre (+15%) y el robusta cede en Londres",
+      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "n170",
+      "regiones": [],
+      "scope": "co",
+      "source": "Federación Nacional de Cafeteros",
+      "summary": "La FNC fijó el 4-dic el precio de referencia en $2.130.000 por carga de pergamino seco (factor 94), $40.000 menos que el jueves, con la Bolsa de NY en 267,95 ¢/lb y un dólar de referencia de $3.500. La pasilla se paga a $97.920 por carga.",
+      "tag": "Precios",
+      "title": "Precio interno baja $40.000 y queda en $2.130.000 por carga",
+      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
     },
     {
       "date": "2026-12-03",
-      "id": "n184",
+      "id": "n187",
+      "regiones": [
+        "caldas"
+      ],
+      "scope": "co",
+      "source": "La Patria",
+      "summary": "El municipio caldense necesita más de 7.000 recolectores para unas 2.000 fincas; el pico se espera del 7 al 13 de diciembre, mucho más tarde que las semanas 38–40 habituales, y casi todo el café se recoge a mano. Espera más oferta de pergamino caldense en las próximas dos semanas, con presión sobre jornales y calidad del secado.",
+      "tag": "Agricultura",
+      "title": "Chinchiná busca 7.000 recolectores para el pico de cosecha de la semana 50",
+      "url": "https://www.lapatria.com/economia/en-este-municipio-cafetero-de-caldas-buscan-7-mil-recolectores-para-trabajar-en-2-mil"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "n185",
       "regiones": [],
       "scope": "co",
-      "source": "Wilkinson PC",
-      "summary": "El 3 de diciembre el dólar cerró en $3.519,50 (máximo $3.547) con US$1.090 millones negociados, por cautela ante la Ley de Rescate económico, el petróleo y la Fed. Un dólar más alto empuja al alza el precio interno del café a partir del viernes.",
-      "tag": "Divisas",
-      "title": "El dólar rebota unos $50 y promedia $3.517 en Colombia",
-      "url": "https://www.wilkinsonpc.com.co/noticias/dolar-en-colombia-rebota-50-y-promedia-3-517-en-el-mercado-spot-este-3-de-diciembre-2026.html"
+      "source": "Vanguardia",
+      "summary": "En el 95.º Congreso Cafetero la Federación mostró Fronterra (antes Umbral), pensada para recuperar zonas bajas que el calor sacó de la caficultura; la entrega amplia de semilla se prevé para 2027. Es una apuesta de largo plazo: no cambia la oferta de la cosecha actual.",
+      "tag": "Producción",
+      "title": "La FNC presenta Fronterra, variedad para sembrar café entre 800 y 1.200 metros",
+      "url": "https://www.vanguardia.com/economia/2026/12/03/buencafe-juan-valdez-y-almacafe-triplicaron-sus-utilidades-asi-crecieron-en-los-ultimos-anos/"
     },
     {
       "date": "2026-12-03",
@@ -65,17 +98,6 @@
       "tag": "Precios",
       "title": "Cepea: arábica sube 3,6% en noviembre en Brasil y el robusta cae 9,9%",
       "url": "https://www.comunicaffe.com/liquidity-is-low-arabica-prices-rise-while-robusta-continues-to-decline-cepea/"
-    },
-    {
-      "date": "2026-12-03",
-      "id": "n170",
-      "regiones": [],
-      "scope": "co",
-      "source": "Federación Nacional de Cafeteros",
-      "summary": "La FNC fijó el 3 de diciembre la carga de pergamino en $2.170.000 (+$55.000), con el arábica de Nueva York en 271,80 ¢/lb y un dólar de referencia de $3.520. Dos alzas seguidas en bolsa y el rebote del dólar suman $100.000 en dos días.",
-      "tag": "Precios",
-      "title": "Precio interno sube $55.000 y llega a $2.170.000 por carga",
-      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
     },
     {
       "date": "2026-12-02",
@@ -198,17 +220,7 @@
       "tag": "Exportaciones",
       "title": "USDA recorta en 760.000 sacos su pronóstico de exportaciones de Colombia",
       "url": "https://dailycoffeenews.com/2026/11/24/usda-cuts-colombia-coffee-export-forecast-by-760000-bags/"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "n164",
-      "scope": "mundo",
-      "source": "Infobae",
-      "summary": "La maduración va atrasada y se espera hasta las primeras semanas de diciembre; el gobierno proyecta unos 3 M de quintales oro, y a los cortadores se les paga 100-120 córdobas por lata. El atraso de la oferta centroamericana puede dar algo de espacio a los cafés lavados colombianos en diciembre-enero.",
-      "tag": "Producción",
-      "title": "La sequía de El Niño retrasa la cosecha de café en Nicaragua",
-      "url": "https://www.infobae.com/nicaragua/2026/11/24/sequia-retrasa-la-cosecha-de-cafe-2026-2027-en-nicaragua-y-reduce-la-demanda-de-cortadores/"
     }
   ],
-  "updatedAt": "2026-12-04T11:48:51Z"
+  "updatedAt": "2026-12-04T19:47:22Z"
 }
