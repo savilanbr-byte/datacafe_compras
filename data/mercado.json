@@ -51,22 +51,22 @@
       "value": 5.704
     },
     "cot": {
-      "asOf": "2026-11-24",
-      "change": -3333,
+      "asOf": "2026-12-01",
+      "change": -1332,
       "dec": 0,
       "label": "Fondos (managed money) neto",
-      "note": "Largos 28.915 · cortos 23.225. Neto comprado, baja de 3.333 (posiciones al martes 24-nov).",
+      "note": "Largos 27.344 · cortos 22.986. Neto comprado, baja de 1.332 (posiciones al martes 1-dic).",
       "source": "CFTC COT",
       "unit": "contratos",
       "url": "https://www.cftc.gov/dea/futures/ag_lf.htm",
-      "value": 5690
+      "value": 4358
     },
     "expo": {
       "asOf": "2026-10-31",
       "changePct": -11,
       "dec": 2,
       "label": "Exportaciones año cafetero 25/26",
-      "note": "Octubre: +6% (1,119 M sacos)",
+      "note": "Octubre: +6% (1,119 M sacos). Noviembre: 1,07 M sacos (−12%); enero–noviembre 10,66 M (−12%), según la FNC.",
       "source": "FNC · Agronegocios",
       "unit": "M sacos",
       "url": "https://www.agronegocios.co/agricultura/produccion-cafetera-con-corte-a-octubre-de-2026-4519174",
@@ -84,15 +84,15 @@
       "value": 2130000
     },
     "icestocks": {
-      "asOf": "2026-12-03",
-      "change": 17512,
+      "asOf": "2026-12-04",
+      "change": 8627,
       "dec": 0,
       "label": "Inventarios certificados ICE",
-      "note": "327.085 sacos el 3-dic, máximo de más de 4 meses (+17.512 frente a 309.573 del 2-dic); mínimo de 27 años fue 186.414 el 16-nov.",
-      "source": "ICE · Comunicaffe",
+      "note": "335.712 sacos el 4-dic (+8.627 frente al 3-dic; +50.443 en la semana); 269.464 sacos en fila para certificación al 30-nov. Mínimo de 27 años fue 186.414 el 16-nov.",
+      "source": "ICE · Escritório Carvalhaes",
       "unit": "sacos",
-      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
-      "value": 327085
+      "url": "https://revistadeagronegocios.com.br/escritorio-carvalhaes-boletim-93-49/",
+      "value": 335712
     },
     "icoComp": {
       "asOf": "2026-12-03",
@@ -169,42 +169,42 @@
       "value": 339
     },
     "prod": {
-      "asOf": "2026-10-31",
-      "changePct": -15,
+      "asOf": "2026-11-30",
+      "changePct": -13,
       "dec": 2,
-      "label": "Producción año cafetero 25/26",
-      "note": "Octubre: 1,114 M sacos (−8%)",
-      "source": "FNC · Agronegocios",
+      "label": "Producción últimos 12 meses",
+      "note": "Noviembre: 1,09 M sacos (−13%); enero–noviembre 11,15 M (−10%)",
+      "source": "FNC · Prensa Latina",
       "unit": "M sacos",
-      "url": "https://www.agronegocios.co/agricultura/produccion-cafetera-con-corte-a-octubre-de-2026-4519174",
-      "value": 12.56
+      "url": "https://www.prensa-latina.cu/2026/12/04/produccion-cafetera-en-colombia-cayo-13-por-ciento-en-noviembre/",
+      "value": 12.39
     },
     "robusta": {
-      "asOf": "2026-12-04",
-      "change": -20,
-      "changePct": -0.68,
+      "asOf": "2026-12-07",
+      "change": -52,
+      "changePct": -1.79,
       "chgDec": 0,
       "contract": "Ene-27",
       "dec": 1,
       "label": "Robusta Londres (ICE)",
-      "note": "Cierre 4-dic según Investing.com; −20 vs 2.920 del 3-dic.",
+      "note": "Intradía 7-dic (mañana en Bogotá); −52 vs cierre de 2.900 del 4-dic.",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee",
-      "value": 2900
+      "value": 2848
     },
     "trm": {
-      "asOf": "2026-12-04",
-      "change": 49.06,
+      "asOf": "2026-12-05",
+      "change": 5.69,
       "chgDec": 2,
       "dec": 2,
       "label": "TRM",
-      "note": "Vigente el 4 de diciembre",
+      "note": "Vigente del 5 al 7 de diciembre",
       "source": "Superfinanciera",
       "unit": "COP/USD",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasa-de-Cambio-Representativa-del-Mercado-TRM/32sa-8pi3",
-      "value": 3517.43
+      "value": 3523.12
     }
   },
-  "updatedAt": "2026-12-04T19:47:22Z"
+  "updatedAt": "2026-12-07T11:53:16Z"
 }

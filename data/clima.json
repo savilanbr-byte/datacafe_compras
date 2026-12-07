@@ -3,12 +3,16 @@
     "asOf": "2026-11-12",
     "facts": [
       {
-        "l": "Anomalía Niño 3.4 (octubre)",
+        "l": "Anomalía Niño 3.4 (NOAA, 12-nov)",
         "v": "+2,5 °C"
       },
       {
         "l": "Fuerte a muy fuerte hasta ene–mar 2027",
         "v": ">79%"
+      },
+      {
+        "l": "IDEAM: anomalía sep–nov, récord desde 1950",
+        "v": "+2,7 °C"
       },
       {
         "l": "IDEAM: persiste hasta mayo 2027",
@@ -22,161 +26,157 @@
   },
   "forecastSource": {
     "name": "MET Norway",
-    "period": "5 al 11 de diciembre",
-    "url": "https://api.met.no/"
+    "url": "https://api.met.no/",
+    "period": "8 al 14 de diciembre"
   },
   "ideam": {
-    "asOf": "2026-12-01",
-    "headline": "Diciembre más seco de lo normal en casi todo el país; déficits de 90–100% en el Caribe y Cundinamarca",
+    "headline": "IDEAM: diciembre y enero, los meses más críticos de El Niño; noviembre cerró con déficits de 80–100% en varias regiones",
+    "asOf": "2026-12-06",
     "items": [
-      "Comunicado especial n.º 130 (1-dic): lluvias fuertes al inicio de diciembre en Antioquia, Caldas, Risaralda, Tolima, Huila, Cauca, Nariño y Valle; tiempo seco en el Caribe y la Orinoquía, con hasta 41 °C en Valledupar.",
-      "Mapa de diciembre (30-nov): anomalía de lluvia negativa en casi todo el territorio; déficits de 90–100% en sectores de Cesar, Magdalena, La Guajira, Cundinamarca, Arauca y Casanare.",
-      "El Niño seguiría hasta febrero de 2027 o más (61% de probabilidad hasta mayo); diciembre y enero concentrarían la mayor intensidad. Próxima actualización ENSO el 10 de diciembre."
+      "Noviembre (1–29) cerró con 80–100% menos lluvia de lo normal en Cundinamarca, Norte de Santander, el Caribe y la Orinoquía; los embalses terminaron en 74,7%, bajo la meta de 80%.",
+      "Diciembre: lluvias bajo lo normal en el Eje Cafetero, Valle, Cundinamarca, Huila, Cauca y Nariño; por encima de lo normal en Antioquia, Tolima y sectores de Santander, Norte de Santander y Boyacá. Temperaturas +1 a +2 °C en diciembre y hasta +3 °C en enero–febrero.",
+      "Pese a la señal mensual seca, el fin de semana del 5–6 de diciembre trajo lluvias fuertes en Antioquia, Caldas, Risaralda, Quindío, Valle, Cauca, Nariño y el norte del Tolima. Próxima actualización ENSO el 10 de diciembre."
     ],
     "links": [
       {
-        "t": "El Tiempo: comunicado especial 130 del IDEAM (1-dic)",
-        "url": "https://www.eltiempo.com/amp/vida/medio-ambiente/clima-en-colombia-del-1-al-4-de-diciembre-ideam-advierte-sobre-lluvias-fuertes-temperaturas-de-hasta-41-c-y-alertas-en-varias-regiones-3605853"
+        "t": "El Tiempo: noviembre cerró con muy pocas lluvias y 2027 arranca crítico por El Niño (6-dic)",
+        "url": "https://www.eltiempo.com/vida/medio-ambiente/ideam-advierte-que-noviembre-cerro-con-muy-pocas-lluvias-y-anticipa-un-comienzo-de-2027-critico-por-el-nino-estas-son-las-zonas-afectadas-3607093"
       },
       {
-        "t": "La FM: IDEAM alerta por menos lluvias en diciembre (30-nov)",
-        "url": "https://www.lafm.com.co/sociedad/ideam-alerta-por-menos-lluvias-en-diciembre-2026-y-mas-riesgos-de-incendios-418790"
+        "t": "Semana: regiones con lluvias y tiempo seco el fin de semana, según el IDEAM (5-dic)",
+        "url": "https://www.semana.com/nacion/articulo/planea-salir-este-fin-de-semana-estas-son-las-regiones-donde-se-esperan-lluvias-y-tiempo-seco-segun-el-ideam/202641/"
+      },
+      {
+        "t": "El Tiempo: panorama climático de diciembre según el IDEAM (2-dic)",
+        "url": "https://www.eltiempo.com/clima/ideam-revela-el-panorama-climatico-que-tendra-colombia-en-diciembre-estas-son-las-regiones-que-tendran-cambios-en-las-lluvias-3605966"
+      },
+      {
+        "t": "IFM Noticias: IDEAM confirma anomalía récord de +2,7 °C en el Pacífico (5-dic)",
+        "url": "https://ifmnoticias.com/gobierno/el-nino-rompe-su-record-historico-el-ideam-confirma-una-anomalia-de-2-7-c-en-el-/"
       },
       {
         "t": "IDEAM: Fenómeno de El Niño",
         "url": "https://www.ideam.gov.co/fenomeno-del-nino"
       },
       {
-        "t": "IDEAM: Informe de predicción climática (18-nov, PDF)",
-        "url": "https://bart.ideam.gov.co/wrfideam/new_modelo/CPT/informe/Informe.pdf"
-      },
-      {
         "t": "IDEAM: El Niño, 61% de probabilidad hasta mayo 2027 (12-nov)",
         "url": "https://www.ideam.gov.co/sala-de-prensa/noticia/actualizacion-del-fenomeno-de-el-nino-existe-el-61-de-propabilidad-de-que-persista-hasta-mayo-2027"
-      },
-      {
-        "t": "El Espectador: pronóstico IDEAM (23-nov)",
-        "url": "https://www.elespectador.com/ambiente/pronostico-del-ideam-el-nino-mantiene-a-colombia-con-menos-lluvias-de-las-esperadas/"
-      },
-      {
-        "t": "Colombia.com: El Niño iría hasta mayo de 2027",
-        "url": "https://www.colombia.com/actualidad/nacionales/ideam-anuncia-que-el-fenomeno-del-nino-iria-hasta-mayo-de-2027-612357"
       }
     ]
   },
   "impactos": [
-    "Del 5 al 11 de diciembre MET Norway prevé lluvia casi diaria en el centro-occidente: Chinchiná 200 mm, Santa Rosa de Cabal 166 mm, Andes 159 mm, La Unión (Nariño) 113 mm y Armenia 95 mm; el sur recibe menos (Pitalito 52 mm, Popayán 70 mm) y el norte sigue seco: Pueblo Bello 8 mm, Minca 15 mm y Salazar 23 mm.",
-    "El IDEAM confirma lluvias fuertes en la zona cafetera estos primeros días (comunicado 130), pero mantiene un diciembre más seco de lo normal en casi todo el país: trata esta racha húmeda como un episodio corto dentro de El Niño.",
-    "En Caldas, Risaralda y Quindío la principal llega a su pico del 7 al 13 de diciembre (en Chinchiná faltan más de 7.000 recolectores) justo con la semana más lluviosa: riesgo de secado lento y pergamino húmedo; revisa humedad y factor en lo que llegue.",
-    "En el norte (Cesar, Magdalena, Norte de Santander, Santander) el tiempo seco favorece el secado de la cosecha en curso, pero el calor y la falta de agua elevan la broca y el riesgo de grano pequeño.",
-    "En el sur (Huila, Cauca, Nariño, sur del Tolima) la principal 2027 llenará grano con un diciembre–enero deficitario y más caliente: vigila pasilla, broca y rendimiento en los lotes de inicios de 2027."
+    "Del 8 al 14 de diciembre MET Norway prevé lluvias diarias pero más moderadas que la semana pasada: La Unión (Nariño) 81 mm, Santa Rosa de Cabal 79 mm y Chinchiná 69 mm; el resto de la zona andina recibe 35–51 mm y el norte sigue seco (Pueblo Bello 11 mm, Minca 15 mm, Salazar 17 mm).",
+    "En Caldas, Risaralda y Quindío la principal está en su pico (semana 50) con lluvia casi diaria: el secado sigue siendo lento; exige humedad de 10–12% y revisa factor en las entregas.",
+    "El IDEAM ve diciembre y enero como los meses más críticos de El Niño, con déficit de lluvia en el Eje Cafetero, Huila, Cauca y Nariño y hasta +3 °C en enero–febrero: espera más broca y grano pequeño en la cosecha de inicios de 2027 en el sur.",
+    "En el norte (Cesar, Magdalena, Norte de Santander) el tiempo seco favorece el secado de lo que se recoge, pero el estrés hídrico puede bajar rendimiento y elevar la pasilla.",
+    "Después del pico de diciembre el volumen del centro bajará; un enero seco y caliente adelantaría la floración de la mitaca y es la señal que conviene vigilar para compras del primer semestre."
   ],
   "regions": [
     {
       "dept": "Huila",
-      "p7": 52.3,
       "place": "Pitalito",
-      "tmax": 26.6,
-      "tmin": 18.5
+      "p7": 37.6,
+      "tmax": 26.8,
+      "tmin": 19.0
     },
     {
       "dept": "Antioquia",
-      "p7": 159,
       "place": "Andes",
-      "tmax": 24.8,
-      "tmin": 19.1
+      "p7": 35.5,
+      "tmax": 27.6,
+      "tmin": 18.3
     },
     {
       "dept": "Tolima",
-      "p7": 86.9,
       "place": "Planadas",
-      "tmax": 26.2,
-      "tmin": 19.9
+      "p7": 37.7,
+      "tmax": 28.9,
+      "tmin": 19.7
     },
     {
       "dept": "Cauca",
-      "p7": 69.5,
       "place": "Popayán",
-      "tmax": 23,
-      "tmin": 16.3
+      "p7": 40.3,
+      "tmax": 23.3,
+      "tmin": 16.5
     },
     {
       "dept": "Nariño",
-      "p7": 113.4,
       "place": "La Unión",
-      "tmax": 21.3,
-      "tmin": 16.3
+      "p7": 81.3,
+      "tmax": 21.6,
+      "tmin": 16.2
     },
     {
       "dept": "Caldas",
-      "p7": 199.7,
       "place": "Chinchiná",
-      "tmax": 25.4,
-      "tmin": 18.1
+      "p7": 68.5,
+      "tmax": 26.9,
+      "tmin": 17.9
     },
     {
       "dept": "Quindío",
-      "p7": 95.4,
       "place": "Armenia",
-      "tmax": 23.4,
-      "tmin": 17.6
+      "p7": 50.0,
+      "tmax": 24.2,
+      "tmin": 17.8
     },
     {
       "dept": "Risaralda",
-      "p7": 165.7,
       "place": "Santa Rosa de Cabal",
-      "tmax": 22.8,
-      "tmin": 16.7
+      "p7": 79.3,
+      "tmax": 24.3,
+      "tmin": 16.8
     },
     {
       "dept": "Valle del Cauca",
-      "p7": 78.7,
       "place": "Sevilla",
-      "tmax": 23.5,
+      "p7": 41.1,
+      "tmax": 24.7,
       "tmin": 16.6
     },
     {
       "dept": "Cundinamarca",
-      "p7": 80.3,
       "place": "Viotá",
-      "tmax": 27.4,
-      "tmin": 21.9
+      "p7": 49.5,
+      "tmax": 29.3,
+      "tmin": 22.4
     },
     {
       "dept": "Boyacá",
-      "p7": 71.8,
       "place": "Moniquirá",
-      "tmax": 24.9,
-      "tmin": 16.1
+      "p7": 51.3,
+      "tmax": 26.3,
+      "tmin": 15.3
     },
     {
       "dept": "Santander",
-      "p7": 57.8,
       "place": "San Gil",
-      "tmax": 25.7,
-      "tmin": 19.5
+      "p7": 46.2,
+      "tmax": 26.8,
+      "tmin": 19.4
     },
     {
       "dept": "Norte de Santander",
-      "p7": 22.6,
       "place": "Salazar",
-      "tmax": 27.1,
-      "tmin": 19.3
+      "p7": 16.5,
+      "tmax": 27.6,
+      "tmin": 19.1
     },
     {
       "dept": "Cesar",
-      "p7": 8.1,
       "place": "Pueblo Bello",
-      "tmax": 26.5,
-      "tmin": 18
+      "p7": 10.7,
+      "tmax": 27.1,
+      "tmin": 18.5
     },
     {
       "dept": "Magdalena",
-      "p7": 15.3,
       "place": "Minca",
-      "tmax": 27.1,
-      "tmin": 20.3
+      "p7": 15.0,
+      "tmax": 28.1,
+      "tmin": 20.9
     }
   ],
-  "updatedAt": "2026-12-04T19:47:22Z"
+  "updatedAt": "2026-12-07T11:53:16Z"
 }
