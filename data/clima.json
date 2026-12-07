@@ -26,12 +26,12 @@
   },
   "forecastSource": {
     "name": "MET Norway",
-    "url": "https://api.met.no/",
-    "period": "8 al 14 de diciembre"
+    "period": "8 al 14 de diciembre",
+    "url": "https://api.met.no/"
   },
   "ideam": {
-    "headline": "IDEAM: diciembre y enero, los meses más críticos de El Niño; noviembre cerró con déficits de 80–100% en varias regiones",
     "asOf": "2026-12-06",
+    "headline": "IDEAM: diciembre y enero, los meses más críticos de El Niño; noviembre cerró con déficits de 80–100% en varias regiones",
     "items": [
       "Noviembre (1–29) cerró con 80–100% menos lluvia de lo normal en Cundinamarca, Norte de Santander, el Caribe y la Orinoquía; los embalses terminaron en 74,7%, bajo la meta de 80%.",
       "Diciembre: lluvias bajo lo normal en el Eje Cafetero, Valle, Cundinamarca, Huila, Cauca y Nariño; por encima de lo normal en Antioquia, Tolima y sectores de Santander, Norte de Santander y Boyacá. Temperaturas +1 a +2 °C en diciembre y hasta +3 °C en enero–febrero.",
@@ -74,109 +74,109 @@
   "regions": [
     {
       "dept": "Huila",
-      "place": "Pitalito",
       "p7": 37.6,
+      "place": "Pitalito",
       "tmax": 26.8,
-      "tmin": 19.0
+      "tmin": 19
     },
     {
       "dept": "Antioquia",
-      "place": "Andes",
       "p7": 35.5,
+      "place": "Andes",
       "tmax": 27.6,
       "tmin": 18.3
     },
     {
       "dept": "Tolima",
-      "place": "Planadas",
       "p7": 37.7,
+      "place": "Planadas",
       "tmax": 28.9,
       "tmin": 19.7
     },
     {
       "dept": "Cauca",
-      "place": "Popayán",
       "p7": 40.3,
+      "place": "Popayán",
       "tmax": 23.3,
       "tmin": 16.5
     },
     {
       "dept": "Nariño",
-      "place": "La Unión",
       "p7": 81.3,
+      "place": "La Unión",
       "tmax": 21.6,
       "tmin": 16.2
     },
     {
       "dept": "Caldas",
-      "place": "Chinchiná",
       "p7": 68.5,
+      "place": "Chinchiná",
       "tmax": 26.9,
       "tmin": 17.9
     },
     {
       "dept": "Quindío",
+      "p7": 50,
       "place": "Armenia",
-      "p7": 50.0,
       "tmax": 24.2,
       "tmin": 17.8
     },
     {
       "dept": "Risaralda",
-      "place": "Santa Rosa de Cabal",
       "p7": 79.3,
+      "place": "Santa Rosa de Cabal",
       "tmax": 24.3,
       "tmin": 16.8
     },
     {
       "dept": "Valle del Cauca",
-      "place": "Sevilla",
       "p7": 41.1,
+      "place": "Sevilla",
       "tmax": 24.7,
       "tmin": 16.6
     },
     {
       "dept": "Cundinamarca",
-      "place": "Viotá",
       "p7": 49.5,
+      "place": "Viotá",
       "tmax": 29.3,
       "tmin": 22.4
     },
     {
       "dept": "Boyacá",
-      "place": "Moniquirá",
       "p7": 51.3,
+      "place": "Moniquirá",
       "tmax": 26.3,
       "tmin": 15.3
     },
     {
       "dept": "Santander",
-      "place": "San Gil",
       "p7": 46.2,
+      "place": "San Gil",
       "tmax": 26.8,
       "tmin": 19.4
     },
     {
       "dept": "Norte de Santander",
-      "place": "Salazar",
       "p7": 16.5,
+      "place": "Salazar",
       "tmax": 27.6,
       "tmin": 19.1
     },
     {
       "dept": "Cesar",
-      "place": "Pueblo Bello",
       "p7": 10.7,
+      "place": "Pueblo Bello",
       "tmax": 27.1,
       "tmin": 18.5
     },
     {
       "dept": "Magdalena",
+      "p7": 15,
       "place": "Minca",
-      "p7": 15.0,
       "tmax": 28.1,
       "tmin": 20.9
     }
   ],
-  "updatedAt": "2026-12-07T11:53:16Z"
+  "updatedAt": "2026-12-07T19:47:12Z"
 }

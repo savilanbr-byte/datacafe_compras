@@ -1,34 +1,34 @@
 {
   "curve": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-07",
     "points": [
       {
         "contract": "Mar-27",
-        "value": 267.95
+        "value": 269.4
       },
       {
         "contract": "May-27",
-        "value": 262.4
+        "value": 263.2
       },
       {
         "contract": "Jul-27",
-        "value": 257.9
+        "value": 258.05
       },
       {
         "contract": "Sep-27",
-        "value": 253.8
+        "value": 253.35
       },
       {
         "contract": "Dic-27",
-        "value": 248.9
+        "value": 248.25
       }
     ]
   },
   "fncRef": {
-    "asOf": "2026-12-04",
-    "kc": 267.95,
+    "asOf": "2026-12-07",
+    "kc": 269.4,
     "pasillaCOP": 97920,
-    "trm": 3500
+    "trm": 3498.1
   },
   "items": {
     "anuncios": {
@@ -40,15 +40,15 @@
       "value": null
     },
     "brl": {
-      "asOf": "2026-12-04",
-      "change": 0.081,
+      "asOf": "2026-12-07",
+      "change": -0.016,
       "chgDec": 3,
       "dec": 3,
       "label": "Real brasileño",
       "source": "BCE · Frankfurter",
       "unit": "BRL/USD",
       "url": "https://frankfurter.dev",
-      "value": 5.704
+      "value": 5.688
     },
     "cot": {
       "asOf": "2026-12-01",
@@ -73,15 +73,15 @@
       "value": 11.85
     },
     "fnc": {
-      "asOf": "2026-12-04",
-      "change": -40000,
+      "asOf": "2026-12-07",
+      "change": 5000,
       "dec": 0,
       "label": "Precio interno FNC",
       "note": "Carga de 125 kg pergamino seco, factor 94",
       "source": "FNC",
       "unit": "COP/carga",
       "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/",
-      "value": 2130000
+      "value": 2135000
     },
     "icestocks": {
       "asOf": "2026-12-04",
@@ -95,78 +95,78 @@
       "value": 335712
     },
     "icoComp": {
-      "asOf": "2026-12-03",
-      "change": 3,
-      "changePct": 1.25,
+      "asOf": "2026-12-04",
+      "change": -3,
+      "changePct": -1.2,
       "dec": 0,
       "label": "Indicador compuesto OIC",
       "source": "OIC · La República",
       "unit": "¢/lb",
       "url": "https://www.larepublica.co/indicadores-economicos/commodities/cafe",
-      "value": 243
+      "value": 240
     },
     "kc1": {
-      "asOf": "2026-12-04",
-      "change": -3.85,
+      "asOf": "2026-12-07",
+      "change": 1.45,
       "chgDec": 2,
       "contract": "Mar-27",
       "dec": 2,
       "label": "KC C1",
-      "note": "Cierre (settlement) 4-dic del contrato frente Mar-27; variación vs 3-dic (271,80). Coincide con la Bolsa NY que publica la FNC; rango del día 267,02–272,17.",
+      "note": "Cierre 7-dic (13:30 ET) del contrato frente Mar-27 según la tabla de contratos de Investing.com; +1,45 vs 4-dic (267,95). Coincide con la Bolsa NY que publica la FNC. La página histórica de Investing.com está congelada en 13-nov.",
       "source": "Investing.com",
       "unit": "¢/lb",
-      "url": "https://www.investing.com/commodities/us-coffee-c-historical-data",
-      "value": 267.95
+      "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
+      "value": 269.4
     },
     "kc2": {
-      "asOf": "2026-12-04",
-      "change": -3.45,
+      "asOf": "2026-12-07",
+      "change": 0.8,
       "chgDec": 2,
       "contract": "May-27",
       "dec": 2,
       "label": "KC C2",
-      "note": "Cierre 4-dic",
+      "note": "Cierre 7-dic (13:30 ET)",
       "source": "Investing.com",
       "unit": "¢/lb",
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "value": 262.4
+      "value": 263.2
     },
     "kc3": {
-      "asOf": "2026-12-04",
-      "change": -3.35,
+      "asOf": "2026-12-07",
+      "change": 0.15,
       "chgDec": 2,
       "contract": "Jul-27",
       "dec": 2,
       "label": "KC C3",
-      "note": "Cierre 4-dic",
+      "note": "Cierre 7-dic (13:30 ET)",
       "source": "Investing.com",
       "unit": "¢/lb",
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "value": 257.9
+      "value": 258.05
     },
     "kc4": {
-      "asOf": "2026-12-04",
-      "change": -3.25,
+      "asOf": "2026-12-07",
+      "change": -0.45,
       "chgDec": 2,
       "contract": "Sep-27",
       "dec": 2,
       "label": "KC C4",
-      "note": "Cierre 4-dic",
+      "note": "Cierre 7-dic (13:30 ET)",
       "source": "Investing.com",
       "unit": "¢/lb",
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "value": 253.8
+      "value": 253.35
     },
     "milds": {
-      "asOf": "2026-12-03",
-      "change": 5,
-      "changePct": 1.56,
+      "asOf": "2026-12-04",
+      "change": -4,
+      "changePct": -1.15,
       "dec": 0,
       "label": "Colombian Milds (OIC)",
       "source": "OIC · La República",
       "unit": "¢/lb",
       "url": "https://www.larepublica.co/indicadores-economicos/commodities/cafe",
-      "value": 339
+      "value": 335
     },
     "prod": {
       "asOf": "2026-11-30",
@@ -181,17 +181,17 @@
     },
     "robusta": {
       "asOf": "2026-12-07",
-      "change": -52,
-      "changePct": -1.79,
+      "change": -120,
+      "changePct": -4.14,
       "chgDec": 0,
       "contract": "Ene-27",
       "dec": 1,
       "label": "Robusta Londres (ICE)",
-      "note": "Intradía 7-dic (mañana en Bogotá); −52 vs cierre de 2.900 del 4-dic.",
+      "note": "Cierre 7-dic; −120 vs 2.900 del 4-dic.",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee",
-      "value": 2848
+      "value": 2780
     },
     "trm": {
       "asOf": "2026-12-05",
@@ -206,5 +206,5 @@
       "value": 3523.12
     }
   },
-  "updatedAt": "2026-12-07T11:53:16Z"
+  "updatedAt": "2026-12-07T19:47:12Z"
 }
