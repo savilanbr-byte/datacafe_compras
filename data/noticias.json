@@ -1,24 +1,37 @@
 {
   "items": [
     {
+      "date": "2026-12-08",
       "id": "n203",
       "scope": "mundo",
-      "tag": "Divisas",
-      "date": "2026-12-08",
       "source": "Press Digital (agencias)",
-      "url": "https://www.pressdigital.es/articulo/economia/2026-12-08/6124278-mercados-descuentan-subida-25-puntos-tipos-interes-fed-ultima-reunion-ano",
+      "summary": "Con la inflación PCE en 3,8% anual y el PIB del tercer trimestre revisado a 4,3%, se espera que la Reserva Federal suba su tasa al rango de 4%–4,25%, pese a la pérdida de 6.000 empleos en noviembre. Un dólar más fuerte tras la decisión presionaría al alza el peso colombiano y, con él, el precio interno del café.",
+      "tag": "Divisas",
       "title": "El mercado da por hecha una subida de 0,25 puntos de la Fed este 9 de diciembre",
-      "summary": "Con la inflación PCE en 3,8% anual y el PIB del tercer trimestre revisado a 4,3%, se espera que la Reserva Federal suba su tasa al rango de 4%–4,25%, pese a la pérdida de 6.000 empleos en noviembre. Un dólar más fuerte tras la decisión presionaría al alza el peso colombiano y, con él, el precio interno del café."
+      "url": "https://www.pressdigital.es/articulo/economia/2026-12-08/6124278-mercados-descuentan-subida-25-puntos-tipos-interes-fed-ultima-reunion-ano"
     },
     {
-      "date": "2026-12-07",
+      "id": "n204",
+      "scope": "co",
+      "regiones": [
+        "caldas"
+      ],
+      "tag": "Agricultura",
+      "date": "2026-12-08",
+      "source": "La Veintitrés",
+      "url": "https://laveintitres.com/caldas-tendra-una-central-de-beneficio-cafetero-para-atender-a-cerca-de-10-000-productores",
+      "title": "Caldas tendrá una central de beneficio en Cenicafé para unos 10.000 caficultores",
+      "summary": "La central, en Chinchiná, atenderá a cerca de 9.930 productores de Manizales, Villamaría, Chinchiná y Palestina, con capacidad para unos 162 millones de kilos de café cereza. Puede dar más uniformidad al pergamino de la zona centro de Caldas."
+    },
+    {
+      "date": "2026-12-08",
       "id": "n170",
       "regiones": [],
       "scope": "co",
       "source": "Federación Nacional de Cafeteros",
-      "summary": "La FNC fijó el 7 de diciembre el precio de referencia en $2.135.000 por carga de pergamino seco (+$5.000 frente al 4-dic), con la bolsa de Nueva York en 269,40 ¢/lb y un dólar de $3.498. La pasilla quedó en $97.920 por carga; el leve rebote del arábica compensó el peso más fuerte.",
+      "summary": "La FNC fijó el 8 de diciembre la referencia en $2.137.000 por carga de pergamino seco, con la Bolsa de NY en 269,95 ¢/lb y una tasa de cambio de $3.498. El alza es leve porque el arábica apenas subió y el peso sigue revaluado.",
       "tag": "Precios",
-      "title": "Precio interno sube $5.000 y queda en $2.135.000 por carga",
+      "title": "Precio interno sube $2.000 y queda en $2.137.000 por carga",
       "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
     },
     {
@@ -50,21 +63,6 @@
       "tag": "Divisas",
       "title": "La TRM baja 3,1% en la semana y se espera un dólar entre $3.450 y $3.600",
       "url": "https://www.infobae.com/colombia/2026/12/06/que-pasara-con-el-dolar-en-colombia-en-la-segunda-semana-de-diciembre-de-2026-en-medio-del-dia-de-las-velitas-expertos-dan-detalles/"
-    },
-    {
-      "date": "2026-12-05",
-      "id": "n193",
-      "regiones": [
-        "quindio",
-        "caldas",
-        "tolima"
-      ],
-      "scope": "co",
-      "source": "Ecos del Combeima",
-      "summary": "El 95.º Congreso fijó renovar 80.000 ha con incentivo (ICR) de hasta 30%, ampliar 32% la capacidad de Buencafé y estudiar tres centrales de beneficio en Quindío, Caldas y Tolima. El beneficio centralizado podría cambiar a mediano plazo dónde y cómo se compra el pergamino.",
-      "tag": "Eventos",
-      "title": "El Congreso Cafetero cierra con meta de renovar 80.000 hectáreas",
-      "url": "https://www.ecosdelcombeima.com/index.php/economia/nota-198835-gobierno-respalda-autonomia-financiera-de-los-cafegteros-y-apoya-una-hoja-de"
     },
     {
       "date": "2026-12-05",
@@ -207,6 +205,17 @@
       "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/02/fertilizer-prices-remain-mixed-5-8"
     },
     {
+      "id": "n205",
+      "scope": "co",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-02",
+      "source": "El Espectador",
+      "url": "https://www.elespectador.com/economia/como-les-fue-a-los-cafeteros-en-2026-los-numeros-que-retratan-su-presente/",
+      "title": "La revaluación le restó cerca de $4 billones al ingreso cafetero en 2026",
+      "summary": "Según el gerente de la FNC, la TRM bajó 7,76% en un año y el valor de la cosecha pasó de $24 a $22 billones, con producción de 12,56 millones de sacos (−14,8%) y exportaciones de 11,8 millones (−11%). Un peso fuerte limita el precio interno aunque la bolsa se sostenga."
+    },
+    {
       "date": "2026-11-25",
       "id": "n168",
       "scope": "mundo",
@@ -217,5 +226,5 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
     }
   ],
-  "updatedAt": "2026-12-08T11:49:13Z"
+  "updatedAt": "2026-12-08T19:46:41Z"
 }

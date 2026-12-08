@@ -90,14 +90,14 @@
       "dept": "Tolima",
       "p7": 39.9,
       "place": "Planadas",
-      "tmax": 29.0,
+      "tmax": 29,
       "tmin": 20.1
     },
     {
       "dept": "Cauca",
       "p7": 62.8,
       "place": "Popayán",
-      "tmax": 23.0,
+      "tmax": 23,
       "tmin": 16.8
     },
     {
@@ -111,7 +111,7 @@
       "dept": "Caldas",
       "p7": 71.7,
       "place": "Chinchiná",
-      "tmax": 27.0,
+      "tmax": 27,
       "tmin": 18.3
     },
     {
@@ -123,7 +123,7 @@
     },
     {
       "dept": "Risaralda",
-      "p7": 63.0,
+      "p7": 63,
       "place": "Santa Rosa de Cabal",
       "tmax": 24.5,
       "tmin": 16.8
@@ -133,7 +133,7 @@
       "p7": 37.9,
       "place": "Sevilla",
       "tmax": 24.4,
-      "tmin": 17.0
+      "tmin": 17
     },
     {
       "dept": "Cundinamarca",
@@ -178,5 +178,5 @@
       "tmin": 20.8
     }
   ],
-  "updatedAt": "2026-12-08T11:49:13Z"
+  "updatedAt": "2026-12-08T19:46:41Z"
 }
