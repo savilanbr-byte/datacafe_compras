@@ -180,31 +180,31 @@
       "value": 12.39
     },
     "robusta": {
-      "asOf": "2026-12-07",
-      "change": -120,
-      "changePct": -4.14,
+      "asOf": "2026-12-08",
+      "change": -21,
+      "changePct": -0.76,
       "chgDec": 0,
       "contract": "Ene-27",
       "dec": 1,
       "label": "Robusta Londres (ICE)",
-      "note": "Cierre 7-dic; −120 vs 2.900 del 4-dic.",
+      "note": "Intradía 8-dic; −21 vs cierre de 2.780 del 7-dic.",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee",
-      "value": 2780
+      "value": 2759
     },
     "trm": {
-      "asOf": "2026-12-05",
-      "change": 5.69,
+      "asOf": "2026-12-08",
+      "change": -32.6,
       "chgDec": 2,
       "dec": 2,
       "label": "TRM",
-      "note": "Vigente del 5 al 7 de diciembre",
+      "note": "Vigente del 8 al 9 de diciembre",
       "source": "Superfinanciera",
       "unit": "COP/USD",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasa-de-Cambio-Representativa-del-Mercado-TRM/32sa-8pi3",
-      "value": 3523.12
+      "value": 3490.52
     }
   },
-  "updatedAt": "2026-12-07T19:47:12Z"
+  "updatedAt": "2026-12-08T11:49:13Z"
 }

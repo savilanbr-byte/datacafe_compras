@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "n203",
+      "scope": "mundo",
+      "tag": "Divisas",
+      "date": "2026-12-08",
+      "source": "Press Digital (agencias)",
+      "url": "https://www.pressdigital.es/articulo/economia/2026-12-08/6124278-mercados-descuentan-subida-25-puntos-tipos-interes-fed-ultima-reunion-ano",
+      "title": "El mercado da por hecha una subida de 0,25 puntos de la Fed este 9 de diciembre",
+      "summary": "Con la inflación PCE en 3,8% anual y el PIB del tercer trimestre revisado a 4,3%, se espera que la Reserva Federal suba su tasa al rango de 4%–4,25%, pese a la pérdida de 6.000 empleos en noviembre. Un dólar más fuerte tras la decisión presionaría al alza el peso colombiano y, con él, el precio interno del café."
+    },
+    {
       "date": "2026-12-07",
       "id": "n170",
       "regiones": [],
@@ -133,16 +143,6 @@
       "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-4-dezembro-2026/"
     },
     {
-      "date": "2026-12-04",
-      "id": "n200",
-      "scope": "mundo",
-      "source": "Reuters (vía WHBL)",
-      "summary": "Las nóminas cayeron frente a una ganancia esperada de 90.000 y el desempleo bajó a 4%; los inversionistas mantienen la apuesta de un alza el 8–9 de diciembre y el índice dólar quedó en 104,86. Un dólar global firme presiona materias primas y monedas emergentes.",
-      "tag": "Divisas",
-      "title": "EE. UU. pierde 6.000 empleos en noviembre, pero el mercado aún espera alza de la Fed",
-      "url": "https://whbl.com/2026/12/04/soft-november-jobs-report-complicates-fed-math/"
-    },
-    {
       "date": "2026-12-03",
       "id": "n187",
       "regiones": [
@@ -207,16 +207,6 @@
       "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/02/fertilizer-prices-remain-mixed-5-8"
     },
     {
-      "date": "2026-11-27",
-      "id": "n178",
-      "scope": "mundo",
-      "source": "Business Recorder (Reuters)",
-      "summary": "El grano en las Tierras Altas Centrales bajó a 69.200–70.000 dong/kg frente a 74.200–75.000 una semana antes; los caficultores retendrían oferta por debajo de 70.000–72.000 dong. La presión de la cosecha vietnamita pesa sobre el robusta y el arábica.",
-      "tag": "Producción",
-      "title": "Vietnam lleva 15–16% de la cosecha y el robusta local cae a mínimos desde enero de 2024",
-      "url": "https://www.brecorder.com/news/40450955/vietnam-coffee-prices-extend-slide-on-harvest-pressure"
-    },
-    {
       "date": "2026-11-25",
       "id": "n168",
       "scope": "mundo",
@@ -227,5 +217,5 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
     }
   ],
-  "updatedAt": "2026-12-07T19:47:12Z"
+  "updatedAt": "2026-12-08T11:49:13Z"
 }
