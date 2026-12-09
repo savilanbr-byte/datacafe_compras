@@ -84,15 +84,15 @@
       "value": 2137000
     },
     "icestocks": {
-      "asOf": "2026-12-04",
-      "change": 8627,
+      "asOf": "2026-12-08",
+      "change": 39629,
       "dec": 0,
       "label": "Inventarios certificados ICE",
-      "note": "335.712 sacos el 4-dic (+8.627 frente al 3-dic; +50.443 en la semana); 269.464 sacos en fila para certificación al 30-nov. Mínimo de 27 años fue 186.414 el 16-nov.",
-      "source": "ICE · Escritório Carvalhaes",
+      "note": "375.341 sacos en el reporte de la sesión del 8-dic (+39.629 frente a 335.712 del 4-dic); otros 180.343 sacos pendientes de certificación. Mínimo de 27 años fue 186.414 el 16-nov.",
+      "source": "ICE · Comunicaffe",
       "unit": "sacos",
-      "url": "https://revistadeagronegocios.com.br/escritorio-carvalhaes-boletim-93-49/",
-      "value": 335712
+      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
+      "value": 375341
     },
     "icoComp": {
       "asOf": "2026-12-07",
@@ -180,18 +180,18 @@
       "value": 12.39
     },
     "robusta": {
-      "asOf": "2026-12-08",
-      "change": -57,
-      "changePct": -2.05,
+      "asOf": "2026-12-09",
+      "change": 53,
+      "changePct": 1.95,
       "chgDec": 0,
       "contract": "Ene-27",
       "dec": 1,
       "label": "Robusta Londres (ICE)",
-      "note": "Cierre 8-dic; −57 vs 2.780 del 7-dic.",
+      "note": "Intradía 9-dic (06:45, hora del sitio); +53 vs cierre de 2.723 del 8-dic.",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee",
-      "value": 2723
+      "value": 2776
     },
     "trm": {
       "asOf": "2026-12-08",
@@ -206,5 +206,5 @@
       "value": 3490.52
     }
   },
-  "updatedAt": "2026-12-08T19:46:41Z"
+  "updatedAt": "2026-12-09T11:49:24Z"
 }

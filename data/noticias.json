@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "n206",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-09",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
+      "title": "Inventarios certificados de arábica en ICE suben a 375.341 sacos y el robusta toca nuevo mínimo",
+      "summary": "Las existencias certificadas siguen creciendo (375.341 sacos y 180.343 más en espera de certificación) mientras el robusta de marzo cae 1,8% a US$2.728/t por la oferta de Vietnam, cuyas exportaciones suben 18% en 11 meses. Más café certificado en Nueva York resta presión alcista a los diferenciales de arábica lavado."
+    },
+    {
       "date": "2026-12-08",
       "id": "n203",
       "scope": "mundo",
@@ -11,17 +21,17 @@
       "url": "https://www.pressdigital.es/articulo/economia/2026-12-08/6124278-mercados-descuentan-subida-25-puntos-tipos-interes-fed-ultima-reunion-ano"
     },
     {
+      "date": "2026-12-08",
       "id": "n204",
-      "scope": "co",
       "regiones": [
         "caldas"
       ],
-      "tag": "Agricultura",
-      "date": "2026-12-08",
+      "scope": "co",
       "source": "La Veintitrés",
-      "url": "https://laveintitres.com/caldas-tendra-una-central-de-beneficio-cafetero-para-atender-a-cerca-de-10-000-productores",
+      "summary": "La central, en Chinchiná, atenderá a cerca de 9.930 productores de Manizales, Villamaría, Chinchiná y Palestina, con capacidad para unos 162 millones de kilos de café cereza. Puede dar más uniformidad al pergamino de la zona centro de Caldas.",
+      "tag": "Agricultura",
       "title": "Caldas tendrá una central de beneficio en Cenicafé para unos 10.000 caficultores",
-      "summary": "La central, en Chinchiná, atenderá a cerca de 9.930 productores de Manizales, Villamaría, Chinchiná y Palestina, con capacidad para unos 162 millones de kilos de café cereza. Puede dar más uniformidad al pergamino de la zona centro de Caldas."
+      "url": "https://laveintitres.com/caldas-tendra-una-central-de-beneficio-cafetero-para-atender-a-cerca-de-10-000-productores"
     },
     {
       "date": "2026-12-08",
@@ -166,26 +176,6 @@
     },
     {
       "date": "2026-12-03",
-      "id": "n182",
-      "scope": "mundo",
-      "source": "Comunicaffe (Cepea)",
-      "summary": "El indicador Cepea del arábica cerró noviembre en R$1.655 por saca y el del robusta en R$876, cerca del costo estimado de R$700; el USDA elevó la cosecha brasileña 26/27 a 72,5 M sacos. El calor de fines de noviembre en São Paulo y Minas es el riesgo a vigilar para el cuajado de la cosecha 27/28.",
-      "tag": "Precios",
-      "title": "Cepea: arábica sube 3,6% en noviembre en Brasil y el robusta cae 9,9%",
-      "url": "https://www.comunicaffe.com/liquidity-is-low-arabica-prices-rise-while-robusta-continues-to-decline-cepea/"
-    },
-    {
-      "date": "2026-12-03",
-      "id": "n196",
-      "scope": "mundo",
-      "source": "Safras & Mercado",
-      "summary": "Al 30 de noviembre había 269.464 sacos en fila para clasificación y el stock certificado de origen Brasil llegó a 207.535 sacos, máximo en 16,5 meses. La cola anticipa más inventario certificado en las próximas semanas, factor bajista para el arábica.",
-      "tag": "Mercado",
-      "title": "Casi 270.000 sacos esperan certificación en ICE, el mayor volumen en casi 4 años",
-      "url": "https://safras.com.br/cafe-da-continuidade-a-recuperacao-das-cotacoes-em-ny-apesar-dos-sinais-de-ampla-oferta"
-    },
-    {
-      "date": "2026-12-03",
       "id": "n201",
       "scope": "mundo",
       "source": "Drewry",
@@ -193,6 +183,17 @@
       "tag": "Logística",
       "title": "Los fletes de contenedores suben 7% tras cinco semanas de caídas",
       "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry"
+    },
+    {
+      "id": "n207",
+      "scope": "co",
+      "regiones": [],
+      "tag": "Agricultura",
+      "date": "2026-12-03",
+      "source": "Agronegocios",
+      "url": "https://www.agronegocios.co/agricultura/dangond-anuncia-reperfilamiento-de-deudas-e-incentivo-de-30-para-la-renovacion-cafetera-4539765",
+      "title": "MinAgricultura reforma el crédito agropecuario: FAG cubrirá hasta 80% y habrá plazos más largos para deudores",
+      "summary": "El ministro Dangond anunció en el Congreso Cafetero que el FAG garantizará hasta 80% de los créditos y que los productores en dificultades tendrán más plazo; el Banco Agrario concentra cerca del 90% del crédito cafetero, con más de 219.000 deudores y una cartera superior a $2,6 billones. Más liquidez en finca puede moderar las ventas apresuradas de café."
     },
     {
       "date": "2026-12-02",
@@ -205,15 +206,15 @@
       "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/02/fertilizer-prices-remain-mixed-5-8"
     },
     {
-      "id": "n205",
-      "scope": "co",
-      "regiones": [],
-      "tag": "Divisas",
       "date": "2026-12-02",
+      "id": "n205",
+      "regiones": [],
+      "scope": "co",
       "source": "El Espectador",
-      "url": "https://www.elespectador.com/economia/como-les-fue-a-los-cafeteros-en-2026-los-numeros-que-retratan-su-presente/",
+      "summary": "Según el gerente de la FNC, la TRM bajó 7,76% en un año y el valor de la cosecha pasó de $24 a $22 billones, con producción de 12,56 millones de sacos (−14,8%) y exportaciones de 11,8 millones (−11%). Un peso fuerte limita el precio interno aunque la bolsa se sostenga.",
+      "tag": "Divisas",
       "title": "La revaluación le restó cerca de $4 billones al ingreso cafetero en 2026",
-      "summary": "Según el gerente de la FNC, la TRM bajó 7,76% en un año y el valor de la cosecha pasó de $24 a $22 billones, con producción de 12,56 millones de sacos (−14,8%) y exportaciones de 11,8 millones (−11%). Un peso fuerte limita el precio interno aunque la bolsa se sostenga."
+      "url": "https://www.elespectador.com/economia/como-les-fue-a-los-cafeteros-en-2026-los-numeros-que-retratan-su-presente/"
     },
     {
       "date": "2026-11-25",
@@ -226,5 +227,5 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
     }
   ],
-  "updatedAt": "2026-12-08T19:46:41Z"
+  "updatedAt": "2026-12-09T11:49:24Z"
 }
