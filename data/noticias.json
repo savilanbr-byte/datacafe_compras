@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "id": "n208",
+      "scope": "mundo",
+      "tag": "Divisas",
+      "date": "2026-12-09",
+      "source": "La Opinión",
+      "url": "https://laopinion.com/2026/12/09/fed-aumenta-tasas-de-interes-en-su-ultima-reunion-en-2026/",
+      "title": "La Fed sube su tasa 0,25 puntos, al rango de 4%–4,25%, y anticipa dos alzas más en 2027",
+      "summary": "Con votación unánime de 12-0, la Reserva Federal hizo su segunda alza del año alegando inflación elevada, y sus miembros prevén al menos dos aumentos más en 2027. Un dólar global más firme tiende a debilitar el peso y el real, lo que sostiene el precio interno en pesos pero presiona el arábica en Nueva York."
+    },
+    {
+      "id": "n209",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-09",
+      "source": "Wisevoter (con datos de Barchart)",
+      "url": "https://wisevoter.com/world/2026/12/09/arabica-robusta-coffee-prices-rise-index-fund-buying",
+      "title": "Arábica sube 1,9% por compras esperadas de fondos índice en el rebalanceo anual",
+      "summary": "El marzo de arábica ganó 5,10 ¢/lb el 9 de diciembre y el robusta enero 2,5%, ante el rebalanceo de índices de materias primas, por el que Sucafina estima compras pasivas de 8.000 a 11.000 contratos. Los inventarios ICE (375.341 sacos, máximo de 5 meses) y 269.464 sacos en clasificación limitan el alcance del rebote."
+    },
+    {
       "id": "n206",
       "scope": "mundo",
       "tag": "Mercado",
@@ -11,14 +31,15 @@
       "summary": "Las existencias certificadas siguen creciendo (375.341 sacos y 180.343 más en espera de certificación) mientras el robusta de marzo cae 1,8% a US$2.728/t por la oferta de Vietnam, cuyas exportaciones suben 18% en 11 meses. Más café certificado en Nueva York resta presión alcista a los diferenciales de arábica lavado."
     },
     {
-      "date": "2026-12-08",
-      "id": "n203",
-      "scope": "mundo",
-      "source": "Press Digital (agencias)",
-      "summary": "Con la inflación PCE en 3,8% anual y el PIB del tercer trimestre revisado a 4,3%, se espera que la Reserva Federal suba su tasa al rango de 4%–4,25%, pese a la pérdida de 6.000 empleos en noviembre. Un dólar más fuerte tras la decisión presionaría al alza el peso colombiano y, con él, el precio interno del café.",
-      "tag": "Divisas",
-      "title": "El mercado da por hecha una subida de 0,25 puntos de la Fed este 9 de diciembre",
-      "url": "https://www.pressdigital.es/articulo/economia/2026-12-08/6124278-mercados-descuentan-subida-25-puntos-tipos-interes-fed-ultima-reunion-ano"
+      "date": "2026-12-09",
+      "id": "n170",
+      "regiones": [],
+      "scope": "co",
+      "source": "Federación Nacional de Cafeteros",
+      "summary": "La FNC fijó el 9 de diciembre la referencia en $2.163.000 por carga de pergamino seco, con la Bolsa de NY en 275 ¢/lb y una tasa de cambio de $3.494. El repunte del arábica (+5 ¢/lb) explica casi todo el alza; la pasilla quedó en $97.920 por carga.",
+      "tag": "Precios",
+      "title": "Precio interno sube $26.000 y queda en $2.163.000 por carga",
+      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
     },
     {
       "date": "2026-12-08",
@@ -32,17 +53,6 @@
       "tag": "Agricultura",
       "title": "Caldas tendrá una central de beneficio en Cenicafé para unos 10.000 caficultores",
       "url": "https://laveintitres.com/caldas-tendra-una-central-de-beneficio-cafetero-para-atender-a-cerca-de-10-000-productores"
-    },
-    {
-      "date": "2026-12-08",
-      "id": "n170",
-      "regiones": [],
-      "scope": "co",
-      "source": "Federación Nacional de Cafeteros",
-      "summary": "La FNC fijó el 8 de diciembre la referencia en $2.137.000 por carga de pergamino seco, con la Bolsa de NY en 269,95 ¢/lb y una tasa de cambio de $3.498. El alza es leve porque el arábica apenas subió y el peso sigue revaluado.",
-      "tag": "Precios",
-      "title": "Precio interno sube $2.000 y queda en $2.137.000 por carga",
-      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
     },
     {
       "date": "2026-12-06",
@@ -73,16 +83,6 @@
       "tag": "Divisas",
       "title": "La TRM baja 3,1% en la semana y se espera un dólar entre $3.450 y $3.600",
       "url": "https://www.infobae.com/colombia/2026/12/06/que-pasara-con-el-dolar-en-colombia-en-la-segunda-semana-de-diciembre-de-2026-en-medio-del-dia-de-las-velitas-expertos-dan-detalles/"
-    },
-    {
-      "date": "2026-12-05",
-      "id": "n195",
-      "scope": "mundo",
-      "source": "Escritório Carvalhaes",
-      "summary": "Marzo-27 cerró el 4 de diciembre en 267,95 ¢/lb (−2,76% semanal) y los stocks certificados sumaron 50.443 sacos en la semana. Inventarios en alza son presión bajista sobre el contrato C y, por esa vía, sobre el precio interno.",
-      "tag": "Mercado",
-      "title": "El arábica pierde 2,8% en la semana y los inventarios ICE llegan a 335.712 sacos",
-      "url": "https://revistadeagronegocios.com.br/escritorio-carvalhaes-boletim-93-49/"
     },
     {
       "date": "2026-12-04",
@@ -227,5 +227,5 @@
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
     }
   ],
-  "updatedAt": "2026-12-09T11:49:24Z"
+  "updatedAt": "2026-12-09T19:47:28Z"
 }
