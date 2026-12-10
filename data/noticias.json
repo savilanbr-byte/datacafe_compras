@@ -1,14 +1,36 @@
 {
   "items": [
     {
+      "date": "2026-12-10",
       "id": "n210",
       "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-10",
       "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-climb-on-commodity-index-rebalancing-new-york-certified-stocks-reach-five-month-highs-while-eudr-looms/",
+      "summary": "El marzo cerró el 9-dic en 275 ¢/lb (+5,05) y el robusta subió ~2%; los inventarios certificados tocaron un máximo de 5,5 meses, aunque 345.999 sacos están en Europa sin papeles EUDR completos. Las lluvias en Minas Gerais alivian la nueva cosecha brasileña, lo que limita el rebote del precio interno.",
+      "tag": "Mercado",
       "title": "Arábica sube 1,9% a 275 ¢/lb por el rebalanceo de índices y los inventarios ICE llegan a 381.903 sacos",
-      "summary": "El marzo cerró el 9-dic en 275 ¢/lb (+5,05) y el robusta subió ~2%; los inventarios certificados tocaron un máximo de 5,5 meses, aunque 345.999 sacos están en Europa sin papeles EUDR completos. Las lluvias en Minas Gerais alivian la nueva cosecha brasileña, lo que limita el rebote del precio interno."
+      "url": "https://www.comunicaffe.com/coffee-futures-climb-on-commodity-index-rebalancing-new-york-certified-stocks-reach-five-month-highs-while-eudr-looms/"
+    },
+    {
+      "id": "n214",
+      "scope": "co",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-10",
+      "source": "Noticias RCN",
+      "url": "https://www.noticiasrcn.com/economia/precio-del-dolar-en-colombia-en-el-cierre-de-hoy-10-de-diciembre-de-2026-1090481",
+      "title": "El dólar cierra en $3.527,60 y sube frente a la TRM de $3.486,37",
+      "summary": "La divisa abrió el jueves en $3.510 y cerró en $3.527,60, con promedio de $3.531,50, un día después del alza de tasas de la Fed. Un peso más débil eleva el precio interno del café en pesos y la TRM de mañana."
+    },
+    {
+      "date": "2026-12-10",
+      "id": "n170",
+      "regiones": [],
+      "scope": "co",
+      "source": "Federación Nacional de Cafeteros",
+      "summary": "La FNC fijó el precio de referencia del 10 de diciembre en $2.180.000 por carga de pergamino seco, con la Bolsa de Nueva York en 275,55 ¢/lb y una tasa de cambio de $3.527,60. El dólar más caro compensó la leve alza del arábica y sostiene el precio para comprar en finca.",
+      "tag": "Precios",
+      "title": "Precio interno sube $17.000 y queda en $2.180.000 por carga",
+      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
     },
     {
       "date": "2026-12-09",
@@ -21,25 +43,14 @@
       "url": "https://laopinion.com/2026/12/09/fed-aumenta-tasas-de-interes-en-su-ultima-reunion-en-2026/"
     },
     {
-      "date": "2026-12-09",
-      "id": "n170",
-      "regiones": [],
-      "scope": "co",
-      "source": "Federación Nacional de Cafeteros",
-      "summary": "La FNC fijó el 9 de diciembre la referencia en $2.163.000 por carga de pergamino seco, con la Bolsa de NY en 275 ¢/lb y una tasa de cambio de $3.494. El repunte del arábica (+5 ¢/lb) explica casi todo el alza; la pasilla quedó en $97.920 por carga.",
-      "tag": "Precios",
-      "title": "Precio interno sube $26.000 y queda en $2.163.000 por carga",
-      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
-    },
-    {
+      "date": "2026-12-08",
       "id": "n211",
       "scope": "mundo",
-      "tag": "Producción",
-      "date": "2026-12-08",
       "source": "Comunicaffe (USDA)",
-      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
+      "summary": "La producción subiría 4,7% (32 millones de robusta) y las exportaciones llegarían a 30,5 millones de sacos. Más robusta disponible presiona los blends y resta soporte al arábica.",
+      "tag": "Producción",
       "title": "USDA prevé cosecha récord de 33,2 millones de sacos en Vietnam para 2026/27",
-      "summary": "La producción subiría 4,7% (32 millones de robusta) y las exportaciones llegarían a 30,5 millones de sacos. Más robusta disponible presiona los blends y resta soporte al arábica."
+      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/"
     },
     {
       "date": "2026-12-08",
@@ -55,17 +66,17 @@
       "url": "https://laveintitres.com/caldas-tendra-una-central-de-beneficio-cafetero-para-atender-a-cerca-de-10-000-productores"
     },
     {
+      "date": "2026-12-07",
       "id": "n212",
-      "scope": "co",
       "regiones": [
         "huila"
       ],
-      "tag": "Cafés especiales",
-      "date": "2026-12-07",
+      "scope": "co",
       "source": "Agronegocios",
-      "url": "https://www.agronegocios.co/agricultura/derlin-roa-caficultora-huilense-es-la-nueva-campeona-mundial-de-aeropress-2026-4542593",
+      "summary": "Nacida en La Plata y con finca en Garzón, ganó el 6-dic en Ciudad de México, según la FNC. Refuerza la visibilidad de los cafés especiales del Huila ante compradores de micro-lotes.",
+      "tag": "Cafés especiales",
       "title": "La caficultora huilense Derlin Roa gana el Campeonato Mundial de AeroPress 2026",
-      "summary": "Nacida en La Plata y con finca en Garzón, ganó el 6-dic en Ciudad de México, según la FNC. Refuerza la visibilidad de los cafés especiales del Huila ante compradores de micro-lotes."
+      "url": "https://www.agronegocios.co/agricultura/derlin-roa-caficultora-huilense-es-la-nueva-campeona-mundial-de-aeropress-2026-4542593"
     },
     {
       "date": "2026-12-06",
@@ -85,17 +96,6 @@
       "tag": "Mercado",
       "title": "Unión de Cafeteros anuncia movilización hacia un paro nacional en 2027",
       "url": "https://www.infobae.com/colombia/2026/12/07/colombia-produjo-menos-cafe-en-noviembre-de-2026-y-enciende-las-alarmas-en-el-sector-se-anuncian-movilizaciones-en-2027-ante-la-crisis/"
-    },
-    {
-      "date": "2026-12-06",
-      "id": "n198",
-      "regiones": [],
-      "scope": "co",
-      "source": "Infobae",
-      "summary": "La TRM pasó de $3.630,89 a $3.517,43 y el dólar cerró el viernes en $3.523; la semana estará marcada por la Fed (9-dic) y la junta del BanRep del 18-dic, con la tasa en 12,25%. Un peso más fuerte recorta el precio interno de la carga.",
-      "tag": "Divisas",
-      "title": "La TRM baja 3,1% en la semana y se espera un dólar entre $3.450 y $3.600",
-      "url": "https://www.infobae.com/colombia/2026/12/06/que-pasara-con-el-dolar-en-colombia-en-la-segunda-semana-de-diciembre-de-2026-en-medio-del-dia-de-las-velitas-expertos-dan-detalles/"
     },
     {
       "date": "2026-12-04",
@@ -219,16 +219,16 @@
       "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/02/fertilizer-prices-remain-mixed-5-8"
     },
     {
-      "id": "n213",
-      "scope": "co",
-      "regiones": [],
-      "tag": "Regulación",
       "date": "2026-11-27",
+      "id": "n213",
+      "regiones": [],
+      "scope": "co",
       "source": "Semana",
-      "url": "https://www.semana.com/economia/macroeconomia/articulo/mauricio-gomez-mincomercio-confirma-que-colombia-firmara-en-diciembre-el-acuerdo-con-ee-uu-para-eliminar-aranceles/202655/",
+      "summary": "El gravamen de la Sección 301 afecta el 20,8% de lo exportado a EE. UU., pero el café está exento. La firma daría más certidumbre al principal destino del café colombiano (cuatro de cada diez sacos).",
+      "tag": "Regulación",
       "title": "MinComercio dice que Colombia firmará en diciembre el acuerdo con EE. UU. para quitar el arancel de 12,5%",
-      "summary": "El gravamen de la Sección 301 afecta el 20,8% de lo exportado a EE. UU., pero el café está exento. La firma daría más certidumbre al principal destino del café colombiano (cuatro de cada diez sacos)."
+      "url": "https://www.semana.com/economia/macroeconomia/articulo/mauricio-gomez-mincomercio-confirma-que-colombia-firmara-en-diciembre-el-acuerdo-con-ee-uu-para-eliminar-aranceles/202655/"
     }
   ],
-  "updatedAt": "2026-12-10T11:58:00Z"
+  "updatedAt": "2026-12-10T19:46:00Z"
 }

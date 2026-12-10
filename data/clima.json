@@ -76,12 +76,12 @@
       "dept": "Huila",
       "p7": 22.7,
       "place": "Pitalito",
-      "tmax": 28.0,
+      "tmax": 28,
       "tmin": 19.2
     },
     {
       "dept": "Antioquia",
-      "p7": 30.0,
+      "p7": 30,
       "place": "Andes",
       "tmax": 28.3,
       "tmin": 19.3
@@ -95,7 +95,7 @@
     },
     {
       "dept": "Cauca",
-      "p7": 69.0,
+      "p7": 69,
       "place": "Popayán",
       "tmax": 23.1,
       "tmin": 16.9
@@ -154,7 +154,7 @@
       "p7": 30.8,
       "place": "San Gil",
       "tmax": 27.5,
-      "tmin": 20.0
+      "tmin": 20
     },
     {
       "dept": "Norte de Santander",
@@ -165,10 +165,10 @@
     },
     {
       "dept": "Cesar",
-      "p7": 12.0,
+      "p7": 12,
       "place": "Pueblo Bello",
       "tmax": 27.9,
-      "tmin": 19.0
+      "tmin": 19
     },
     {
       "dept": "Magdalena",
@@ -178,5 +178,5 @@
       "tmin": 21.5
     }
   ],
-  "updatedAt": "2026-12-10T11:58:00Z"
+  "updatedAt": "2026-12-10T19:46:00Z"
 }
