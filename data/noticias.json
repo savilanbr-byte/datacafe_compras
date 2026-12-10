@@ -1,34 +1,24 @@
 {
   "items": [
     {
+      "id": "n210",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-10",
+      "source": "Comunicaffe",
+      "url": "https://www.comunicaffe.com/coffee-futures-climb-on-commodity-index-rebalancing-new-york-certified-stocks-reach-five-month-highs-while-eudr-looms/",
+      "title": "Arábica sube 1,9% a 275 ¢/lb por el rebalanceo de índices y los inventarios ICE llegan a 381.903 sacos",
+      "summary": "El marzo cerró el 9-dic en 275 ¢/lb (+5,05) y el robusta subió ~2%; los inventarios certificados tocaron un máximo de 5,5 meses, aunque 345.999 sacos están en Europa sin papeles EUDR completos. Las lluvias en Minas Gerais alivian la nueva cosecha brasileña, lo que limita el rebote del precio interno."
+    },
+    {
+      "date": "2026-12-09",
       "id": "n208",
       "scope": "mundo",
-      "tag": "Divisas",
-      "date": "2026-12-09",
       "source": "La Opinión",
-      "url": "https://laopinion.com/2026/12/09/fed-aumenta-tasas-de-interes-en-su-ultima-reunion-en-2026/",
+      "summary": "Con votación unánime de 12-0, la Reserva Federal hizo su segunda alza del año alegando inflación elevada, y sus miembros prevén al menos dos aumentos más en 2027. Un dólar global más firme tiende a debilitar el peso y el real, lo que sostiene el precio interno en pesos pero presiona el arábica en Nueva York.",
+      "tag": "Divisas",
       "title": "La Fed sube su tasa 0,25 puntos, al rango de 4%–4,25%, y anticipa dos alzas más en 2027",
-      "summary": "Con votación unánime de 12-0, la Reserva Federal hizo su segunda alza del año alegando inflación elevada, y sus miembros prevén al menos dos aumentos más en 2027. Un dólar global más firme tiende a debilitar el peso y el real, lo que sostiene el precio interno en pesos pero presiona el arábica en Nueva York."
-    },
-    {
-      "id": "n209",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-09",
-      "source": "Wisevoter (con datos de Barchart)",
-      "url": "https://wisevoter.com/world/2026/12/09/arabica-robusta-coffee-prices-rise-index-fund-buying",
-      "title": "Arábica sube 1,9% por compras esperadas de fondos índice en el rebalanceo anual",
-      "summary": "El marzo de arábica ganó 5,10 ¢/lb el 9 de diciembre y el robusta enero 2,5%, ante el rebalanceo de índices de materias primas, por el que Sucafina estima compras pasivas de 8.000 a 11.000 contratos. Los inventarios ICE (375.341 sacos, máximo de 5 meses) y 269.464 sacos en clasificación limitan el alcance del rebote."
-    },
-    {
-      "id": "n206",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-09",
-      "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
-      "title": "Inventarios certificados de arábica en ICE suben a 375.341 sacos y el robusta toca nuevo mínimo",
-      "summary": "Las existencias certificadas siguen creciendo (375.341 sacos y 180.343 más en espera de certificación) mientras el robusta de marzo cae 1,8% a US$2.728/t por la oferta de Vietnam, cuyas exportaciones suben 18% en 11 meses. Más café certificado en Nueva York resta presión alcista a los diferenciales de arábica lavado."
+      "url": "https://laopinion.com/2026/12/09/fed-aumenta-tasas-de-interes-en-su-ultima-reunion-en-2026/"
     },
     {
       "date": "2026-12-09",
@@ -42,6 +32,16 @@
       "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
     },
     {
+      "id": "n211",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-08",
+      "source": "Comunicaffe (USDA)",
+      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/",
+      "title": "USDA prevé cosecha récord de 33,2 millones de sacos en Vietnam para 2026/27",
+      "summary": "La producción subiría 4,7% (32 millones de robusta) y las exportaciones llegarían a 30,5 millones de sacos. Más robusta disponible presiona los blends y resta soporte al arábica."
+    },
+    {
       "date": "2026-12-08",
       "id": "n204",
       "regiones": [
@@ -53,6 +53,19 @@
       "tag": "Agricultura",
       "title": "Caldas tendrá una central de beneficio en Cenicafé para unos 10.000 caficultores",
       "url": "https://laveintitres.com/caldas-tendra-una-central-de-beneficio-cafetero-para-atender-a-cerca-de-10-000-productores"
+    },
+    {
+      "id": "n212",
+      "scope": "co",
+      "regiones": [
+        "huila"
+      ],
+      "tag": "Cafés especiales",
+      "date": "2026-12-07",
+      "source": "Agronegocios",
+      "url": "https://www.agronegocios.co/agricultura/derlin-roa-caficultora-huilense-es-la-nueva-campeona-mundial-de-aeropress-2026-4542593",
+      "title": "La caficultora huilense Derlin Roa gana el Campeonato Mundial de AeroPress 2026",
+      "summary": "Nacida en La Plata y con finca en Garzón, ganó el 6-dic en Ciudad de México, según la FNC. Refuerza la visibilidad de los cafés especiales del Huila ante compradores de micro-lotes."
     },
     {
       "date": "2026-12-06",
@@ -185,15 +198,15 @@
       "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry"
     },
     {
-      "id": "n207",
-      "scope": "co",
-      "regiones": [],
-      "tag": "Agricultura",
       "date": "2026-12-03",
+      "id": "n207",
+      "regiones": [],
+      "scope": "co",
       "source": "Agronegocios",
-      "url": "https://www.agronegocios.co/agricultura/dangond-anuncia-reperfilamiento-de-deudas-e-incentivo-de-30-para-la-renovacion-cafetera-4539765",
+      "summary": "El ministro Dangond anunció en el Congreso Cafetero que el FAG garantizará hasta 80% de los créditos y que los productores en dificultades tendrán más plazo; el Banco Agrario concentra cerca del 90% del crédito cafetero, con más de 219.000 deudores y una cartera superior a $2,6 billones. Más liquidez en finca puede moderar las ventas apresuradas de café.",
+      "tag": "Agricultura",
       "title": "MinAgricultura reforma el crédito agropecuario: FAG cubrirá hasta 80% y habrá plazos más largos para deudores",
-      "summary": "El ministro Dangond anunció en el Congreso Cafetero que el FAG garantizará hasta 80% de los créditos y que los productores en dificultades tendrán más plazo; el Banco Agrario concentra cerca del 90% del crédito cafetero, con más de 219.000 deudores y una cartera superior a $2,6 billones. Más liquidez en finca puede moderar las ventas apresuradas de café."
+      "url": "https://www.agronegocios.co/agricultura/dangond-anuncia-reperfilamiento-de-deudas-e-incentivo-de-30-para-la-renovacion-cafetera-4539765"
     },
     {
       "date": "2026-12-02",
@@ -206,26 +219,16 @@
       "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/02/fertilizer-prices-remain-mixed-5-8"
     },
     {
-      "date": "2026-12-02",
-      "id": "n205",
-      "regiones": [],
+      "id": "n213",
       "scope": "co",
-      "source": "El Espectador",
-      "summary": "Según el gerente de la FNC, la TRM bajó 7,76% en un año y el valor de la cosecha pasó de $24 a $22 billones, con producción de 12,56 millones de sacos (−14,8%) y exportaciones de 11,8 millones (−11%). Un peso fuerte limita el precio interno aunque la bolsa se sostenga.",
-      "tag": "Divisas",
-      "title": "La revaluación le restó cerca de $4 billones al ingreso cafetero en 2026",
-      "url": "https://www.elespectador.com/economia/como-les-fue-a-los-cafeteros-en-2026-los-numeros-que-retratan-su-presente/"
-    },
-    {
-      "date": "2026-11-25",
-      "id": "n168",
-      "scope": "mundo",
-      "source": "USTR",
-      "summary": "La USTR propone aranceles de hasta 35% a Vietnam, 25% a India y 18% a Indonesia, con algunas mercancías exentas aún por detallar; recibe comentarios hasta el 5-ene-2027 y hará audiencias desde el 25-ene. Colombia no está en la lista y Brasil va en un proceso aparte. Si el café de esos orígenes no queda exento, el arábica colombiano ganaría competitividad en EE. UU.",
+      "regiones": [],
       "tag": "Regulación",
-      "title": "EE. UU. propone aranceles Sección 301 a 14 economías, entre ellas Vietnam e Indonesia",
-      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+      "date": "2026-11-27",
+      "source": "Semana",
+      "url": "https://www.semana.com/economia/macroeconomia/articulo/mauricio-gomez-mincomercio-confirma-que-colombia-firmara-en-diciembre-el-acuerdo-con-ee-uu-para-eliminar-aranceles/202655/",
+      "title": "MinComercio dice que Colombia firmará en diciembre el acuerdo con EE. UU. para quitar el arancel de 12,5%",
+      "summary": "El gravamen de la Sección 301 afecta el 20,8% de lo exportado a EE. UU., pero el café está exento. La firma daría más certidumbre al principal destino del café colombiano (cuatro de cada diez sacos)."
     }
   ],
-  "updatedAt": "2026-12-09T19:47:28Z"
+  "updatedAt": "2026-12-10T11:58:00Z"
 }

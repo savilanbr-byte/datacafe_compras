@@ -4,7 +4,7 @@
     "points": [
       {
         "contract": "Mar-27",
-        "value": 275.0
+        "value": 275
       },
       {
         "contract": "May-27",
@@ -26,7 +26,7 @@
   },
   "fncRef": {
     "asOf": "2026-12-09",
-    "kc": 275.0,
+    "kc": 275,
     "pasillaCOP": 97920,
     "trm": 3494
   },
@@ -84,15 +84,15 @@
       "value": 2163000
     },
     "icestocks": {
-      "asOf": "2026-12-08",
-      "change": 39629,
+      "asOf": "2026-12-09",
+      "change": 6562,
       "dec": 0,
       "label": "Inventarios certificados ICE",
-      "note": "375.341 sacos en el reporte de la sesión del 8-dic (+39.629 frente a 335.712 del 4-dic); otros 180.343 sacos pendientes de certificación. Mínimo de 27 años fue 186.414 el 16-nov.",
+      "note": "381.903 sacos al 9-dic (+6.562 frente a 375.341 del 8-dic), máximo de 5,5 meses; 345.999 son \"transition bags\" en bodegas europeas sin documentación EUDR completa. Mínimo de 27 años fue 186.414 el 16-nov.",
       "source": "ICE · Comunicaffe",
       "unit": "sacos",
-      "url": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
-      "value": 375341
+      "url": "https://www.comunicaffe.com/coffee-futures-climb-on-commodity-index-rebalancing-new-york-certified-stocks-reach-five-month-highs-while-eudr-looms/",
+      "value": 381903
     },
     "icoComp": {
       "asOf": "2026-12-08",
@@ -116,11 +116,11 @@
       "source": "Investing.com",
       "unit": "¢/lb",
       "url": "https://www.investing.com/commodities/us-coffee-c-historical-data",
-      "value": 275.0
+      "value": 275
     },
     "kc2": {
       "asOf": "2026-12-09",
-      "change": 5.0,
+      "change": 5,
       "chgDec": 2,
       "contract": "May-27",
       "dec": 2,
@@ -194,17 +194,17 @@
       "value": 2777
     },
     "trm": {
-      "asOf": "2026-12-08",
-      "change": -32.6,
+      "asOf": "2026-12-10",
+      "change": -4.15,
       "chgDec": 2,
       "dec": 2,
       "label": "TRM",
-      "note": "Vigente del 8 al 9 de diciembre",
+      "note": "Vigente el 10 de diciembre",
       "source": "Superfinanciera",
       "unit": "COP/USD",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasa-de-Cambio-Representativa-del-Mercado-TRM/32sa-8pi3",
-      "value": 3490.52
+      "value": 3486.37
     }
   },
-  "updatedAt": "2026-12-09T19:47:28Z"
+  "updatedAt": "2026-12-10T11:58:00Z"
 }
