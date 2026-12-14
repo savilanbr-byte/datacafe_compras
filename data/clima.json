@@ -1,33 +1,33 @@
 {
   "enso": {
-    "status": "El Niño · fuerte a muy fuerte",
-    "headline": "NOAA (10-dic): El Niño fuerte a muy fuerte es probable hasta ene–mar 2027 (>81%) y luego se debilitaría en la primavera boreal; la probabilidad de un evento histórico baja a ~1 en 4.",
     "asOf": "2026-12-10",
-    "source": "NOAA CPC · IDEAM",
-    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
     "facts": [
       {
-        "v": "+2,3 °C",
-        "l": "Niño 3.4 en noviembre (NOAA, 10-dic)"
+        "l": "Niño 3.4 en noviembre (NOAA, 10-dic)",
+        "v": "+2,3 °C"
       },
       {
-        "v": ">81%",
-        "l": "Fuerte a muy fuerte hasta ene–mar 2027"
+        "l": "Fuerte a muy fuerte hasta ene–mar 2027",
+        "v": ">81%"
       },
       {
-        "v": "~25%",
-        "l": "Evento histórico en nov–ene"
+        "l": "Evento histórico en nov–ene",
+        "v": "~25%"
       },
       {
-        "v": "61%",
-        "l": "IDEAM: persiste hasta mayo 2027"
+        "l": "IDEAM: persiste hasta mayo 2027",
+        "v": "61%"
       }
-    ]
+    ],
+    "headline": "NOAA (10-dic): El Niño fuerte a muy fuerte es probable hasta ene–mar 2027 (>81%) y luego se debilitaría en la primavera boreal; la probabilidad de un evento histórico baja a ~1 en 4.",
+    "source": "NOAA CPC · IDEAM",
+    "status": "El Niño · fuerte a muy fuerte",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
   },
   "forecastSource": {
     "name": "MET Norway",
-    "url": "https://api.met.no/",
-    "period": "15 al 21 de diciembre"
+    "period": "15 al 21 de diciembre",
+    "url": "https://api.met.no/"
   },
   "ideam": {
     "asOf": "2026-12-07",
@@ -74,7 +74,7 @@
   "regions": [
     {
       "dept": "Huila",
-      "p7": 55.0,
+      "p7": 55,
       "place": "Pitalito",
       "tmax": 25.8,
       "tmin": 18.8
@@ -116,7 +116,7 @@
     },
     {
       "dept": "Quindío",
-      "p7": 65.0,
+      "p7": 65,
       "place": "Armenia",
       "tmax": 24.2,
       "tmin": 18.1
@@ -151,7 +151,7 @@
     },
     {
       "dept": "Santander",
-      "p7": 16.0,
+      "p7": 16,
       "place": "San Gil",
       "tmax": 28.1,
       "tmin": 20.3
@@ -165,7 +165,7 @@
     },
     {
       "dept": "Cesar",
-      "p7": 2.0,
+      "p7": 2,
       "place": "Pueblo Bello",
       "tmax": 28.3,
       "tmin": 19.7
@@ -174,9 +174,9 @@
       "dept": "Magdalena",
       "p7": 1.9,
       "place": "Minca",
-      "tmax": 29.0,
+      "tmax": 29,
       "tmin": 21.2
     }
   ],
-  "updatedAt": "2026-12-14T11:50:58Z"
+  "updatedAt": "2026-12-14T19:47:22Z"
 }

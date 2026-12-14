@@ -1,47 +1,47 @@
 {
   "items": [
     {
+      "date": "2026-12-14",
       "id": "n216",
       "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-14",
       "source": "Comunicaffe",
-      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/",
+      "summary": "El viernes 11-dic el robusta cerró en US$2.647/t (−3,5%) por la gran cosecha de Vietnam y el arábica perdió 0,9% a 273,10 ¢/lb; los inventarios certificados de Nueva York llegaron a un máximo de seis meses. Safras & Mercado reporta 61% de la cosecha 2026/27 de Brasil vendida, por debajo del promedio.",
+      "tag": "Mercado",
       "title": "Robusta cae a mínimo de tres años y los inventarios ICE de arábica suben a 413.877 sacos",
-      "summary": "El viernes 11-dic el robusta cerró en US$2.647/t (−3,5%) por la gran cosecha de Vietnam y el arábica perdió 0,9% a 273,10 ¢/lb; los inventarios certificados de Nueva York llegaron a un máximo de seis meses. Safras & Mercado reporta 61% de la cosecha 2026/27 de Brasil vendida, por debajo del promedio."
+      "url": "https://www.comunicaffe.com/coffee-futures-london-falls-to-three-year-low-new-york-also-weakens-but-volatility-set-to-remain-high/"
     },
     {
-      "id": "n221",
+      "id": "n222",
       "scope": "co",
       "regiones": [],
-      "tag": "Regulación",
-      "date": "2026-12-13",
-      "source": "El Tiempo",
-      "url": "https://www.eltiempo.com/politica/congreso/la-carrera-contrarreloj-para-la-aprobacion-de-la-reforma-tributaria-ponentes-afinan-la-ponencia-para-segundo-debate-3609070",
-      "title": "Reforma tributaria llega a plenarias sin cambios al IVA de insumos agropecuarios",
-      "summary": "La ponencia para segundo debate retiró los cambios al IVA de los insumos del campo; el Partido de la U pide quitar el IVA al café tostado y molido. Las plenarias se esperan esta semana y podrían requerir sesiones extra hasta el 18 o 23 de diciembre."
+      "tag": "Divisas",
+      "date": "2026-12-14",
+      "source": "Valora Analitik",
+      "url": "https://www.valoraanalitik.com/dolar-en-colombia-cierra-al-alza-en-3-50849-tras-una-sesion-de-bajo-volumen-y-escasos-catalizadores/",
+      "title": "El dólar sube $19 y cierra el lunes en $3.508,49",
+      "summary": "En una sesión de bajo volumen el peso cedió frente a un dólar global más fuerte (DXY +0,41%, a 105,94) y un rebote del Brent a US$85; el rango fue $3.485–$3.518. Un dólar algo más alto amortigua la caída de Nueva York en el precio interno."
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "id": "n170",
       "regiones": [],
       "scope": "co",
       "source": "Federación Nacional de Cafeteros",
-      "summary": "La FNC fijó el 11-dic la carga de pergamino en $2.140.000 con el contrato C en 273,10 ¢/lb y el dólar en $3.489. Pierde parte del alza del 10-dic; la pasilla de referencia sigue en $97.920 por carga.",
+      "summary": "La FNC fijó el 14 de diciembre la carga de pergamino seco en $2.130.000, con el contrato marzo en Nueva York a 270,70 ¢/lb y tasa de 3.507; la pasilla quedó en $97.920 por carga. Es el nivel más bajo de diciembre y abarata la compra en plena cosecha.",
       "tag": "Precios",
-      "title": "Precio interno baja $40.000 y queda en $2.140.000 por carga",
+      "title": "Precio interno baja $10.000 y queda en $2.130.000 por carga",
       "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
     },
     {
-      "id": "n218",
-      "scope": "co",
+      "date": "2026-12-13",
+      "id": "n221",
       "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-11",
-      "source": "Noticias RCN",
-      "url": "https://www.noticiasrcn.com/economia/precio-del-dolar-en-colombia-en-el-cierre-de-hoy-11-de-diciembre-de-2026-1090931",
-      "title": "El dólar cierra el viernes en $3.489 y la TRM del fin de semana baja a $3.507",
-      "summary": "La divisa cayó cerca de $22 en la jornada del 11-dic, lejos de la TRM de $3.530,93 de ese día. Un peso más fuerte resta al precio interno: con el mismo contrato C, cada $40 menos en el dólar quita unos $25.000 por carga."
+      "scope": "co",
+      "source": "El Tiempo",
+      "summary": "La ponencia para segundo debate retiró los cambios al IVA de los insumos del campo; el Partido de la U pide quitar el IVA al café tostado y molido. Las plenarias se esperan esta semana y podrían requerir sesiones extra hasta el 18 o 23 de diciembre.",
+      "tag": "Regulación",
+      "title": "Reforma tributaria llega a plenarias sin cambios al IVA de insumos agropecuarios",
+      "url": "https://www.eltiempo.com/politica/congreso/la-carrera-contrarreloj-para-la-aprobacion-de-la-reforma-tributaria-ponentes-afinan-la-ponencia-para-segundo-debate-3609070"
     },
     {
       "date": "2026-12-10",
@@ -54,14 +54,14 @@
       "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry"
     },
     {
+      "date": "2026-12-10",
       "id": "n217",
       "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-12-10",
       "source": "Forbes Brasil (Reuters) · Cecafé",
-      "url": "https://forbes.com.br/forbes-agro/2026/12/exportacao-de-cafe-verde-do-brasil-cresce-quase-24-em-novembro-com-impulso-dos-eua-diz-cecafe/",
+      "summary": "Según Cecafé, el arábica sumó 3,68 millones de sacos (+20%) y el envío a EE. UU. se duplicó tras retirarse los aranceles adicionales; el ingreso cayó 2,6% por precios 20% menores. Más café brasileño en EE. UU. compite directamente con los suaves colombianos.",
+      "tag": "Exportaciones",
       "title": "Brasil exporta 4,12 millones de sacos de café verde en noviembre, 23,8% más",
-      "summary": "Según Cecafé, el arábica sumó 3,68 millones de sacos (+20%) y el envío a EE. UU. se duplicó tras retirarse los aranceles adicionales; el ingreso cayó 2,6% por precios 20% menores. Más café brasileño en EE. UU. compite directamente con los suaves colombianos."
+      "url": "https://forbes.com.br/forbes-agro/2026/12/exportacao-de-cafe-verde-do-brasil-cresce-quase-24-em-novembro-com-impulso-dos-eua-diz-cecafe/"
     },
     {
       "date": "2026-12-09",
@@ -74,14 +74,14 @@
       "url": "https://laopinion.com/2026/12/09/fed-aumenta-tasas-de-interes-en-su-ultima-reunion-en-2026/"
     },
     {
+      "date": "2026-12-09",
       "id": "n220",
       "scope": "mundo",
-      "tag": "Insumos",
-      "date": "2026-12-09",
       "source": "DTN Progressive Farmer",
-      "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/09/fertilizer-prices-remain-varied-5-8",
+      "summary": "La encuesta de DTN (30-nov a 4-dic) muestra urea 12% y MAP 9% por encima de 2025, sin movimientos mensuales de 5% o más. Los costos de fertilización para 2027 seguirán altos frente a un precio interno a la baja.",
+      "tag": "Insumos",
       "title": "Urea en US$655/t y DAP en US$946/t: fertilizantes estables en el mes pero más caros que hace un año",
-      "summary": "La encuesta de DTN (30-nov a 4-dic) muestra urea 12% y MAP 9% por encima de 2025, sin movimientos mensuales de 5% o más. Los costos de fertilización para 2027 seguirán altos frente a un precio interno a la baja."
+      "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/09/fertilizer-prices-remain-varied-5-8"
     },
     {
       "date": "2026-12-08",
@@ -107,28 +107,28 @@
       "url": "https://laveintitres.com/caldas-tendra-una-central-de-beneficio-cafetero-para-atender-a-cerca-de-10-000-productores"
     },
     {
+      "date": "2026-12-08",
       "id": "n215",
-      "scope": "co",
       "regiones": [
         "caldas"
       ],
-      "tag": "Producción",
-      "date": "2026-12-08",
+      "scope": "co",
       "source": "Revista Flow · Comité de Cafeteros de Caldas",
-      "url": "https://revistaflow.com/caldas-espera-su-mayor-pico-de-recoleccion-de-cafe-entre-el-7-y-el-13-de-diciembre/",
+      "summary": "El Comité de Caldas ubica el mayor pico de recolección entre el 7 y el 13 de diciembre; las fincas reportan un pago promedio de $1.348 por kilo de cereza y un faltante puntual de 33 recolectores. Es la semana de mayor oferta de pergamino del centro del país.",
+      "tag": "Producción",
       "title": "Caldas vive esta semana el pico de su cosecha, con recolección pagada a $1.348 por kilo",
-      "summary": "El Comité de Caldas ubica el mayor pico de recolección entre el 7 y el 13 de diciembre; las fincas reportan un pago promedio de $1.348 por kilo de cereza y un faltante puntual de 33 recolectores. Es la semana de mayor oferta de pergamino del centro del país."
+      "url": "https://revistaflow.com/caldas-espera-su-mayor-pico-de-recoleccion-de-cafe-entre-el-7-y-el-13-de-diciembre/"
     },
     {
-      "id": "n219",
-      "scope": "co",
-      "regiones": [],
-      "tag": "Divisas",
       "date": "2026-12-08",
+      "id": "n219",
+      "regiones": [],
+      "scope": "co",
       "source": "El Universal (datos DANE)",
-      "url": "https://www.eluniversal.com.co/colombia/2026/12/07/inflacion-en-colombia-subio-al-662-en-noviembre-estos-productos-lideran-alzas/",
+      "summary": "El IPC anual pasó de 5,30% hace un año a 6,62%, con alimentos en 8,27%. Con la Junta del Banco de la República reunida el 18-dic y la tasa en 12,25%, el crédito para comprar y almacenar café seguirá caro.",
+      "tag": "Divisas",
       "title": "La inflación sube a 6,62% en noviembre y aleja recortes de tasas",
-      "summary": "El IPC anual pasó de 5,30% hace un año a 6,62%, con alimentos en 8,27%. Con la Junta del Banco de la República reunida el 18-dic y la tasa en 12,25%, el crédito para comprar y almacenar café seguirá caro."
+      "url": "https://www.eluniversal.com.co/colombia/2026/12/07/inflacion-en-colombia-subio-al-662-en-noviembre-estos-productos-lideran-alzas/"
     },
     {
       "date": "2026-12-07",
@@ -219,5 +219,5 @@
       "url": "https://www.cnnbrasil.com.br/agro/producao-de-cafe-do-brasil-deve-cair-76-na-safra-2027-28-estima-stonex/"
     }
   ],
-  "updatedAt": "2026-12-14T11:50:58Z"
+  "updatedAt": "2026-12-14T19:47:22Z"
 }
