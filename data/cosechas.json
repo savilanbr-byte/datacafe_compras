@@ -10,10 +10,10 @@
     },
     "caldas": {
       "ajusteSemanas": 4,
-      "fecha": "2026-11-15",
-      "fuente": "BC Noticias · Comité de Cafeteros de Caldas",
-      "resumen": "Cosecha principal dispersa y corrida: el comité ubica el pico entre el 7 y el 13 de diciembre (semana 50), cuando lo habitual es concentrarla entre finales de septiembre y octubre.",
-      "url": "https://www.bcnoticias.com.co/cosecha-cafetera-en-caldas-tendra-su-pico-en-diciembre-y-buscan-recolectores-en-cauca-y-narino/",
+      "fecha": "2026-12-08",
+      "fuente": "Revista Flow · Comité de Cafeteros de Caldas",
+      "resumen": "Cosecha principal dispersa desde agosto y corrida a diciembre: el comité confirma el pico entre el 7 y el 13 de diciembre (semana 50), cuando lo típico es finales de septiembre y octubre.",
+      "url": "https://revistaflow.com/caldas-espera-su-mayor-pico-de-recoleccion-de-cafe-entre-el-7-y-el-13-de-diciembre/",
       "volumen": null
     },
     "cauca": {
@@ -285,6 +285,15 @@
   ],
   "reportes": [
     {
+      "id": "r13",
+      "fecha": "2026-12-08",
+      "region": "caldas",
+      "tipo": "noticia",
+      "texto": "El Comité de Caldas ubica el mayor pico de recolección entre el 7 y el 13 de diciembre; las fincas reportan $1.348 por kilo de cereza recolectado y un faltante de 33 recolectores en la semana 46 (unas 300 fincas, 3.800 ha).",
+      "fuente": "Revista Flow · Comité de Cafeteros de Caldas",
+      "url": "https://revistaflow.com/caldas-espera-su-mayor-pico-de-recoleccion-de-cafe-entre-el-7-y-el-13-de-diciembre/"
+    },
+    {
       "fecha": "2026-11-16",
       "fuente": "La Nación (Neiva)",
       "id": "r9",
@@ -394,5 +403,5 @@
     }
   ],
   "temporada": "2026-27",
-  "updatedAt": "2026-12-07T11:53:16Z"
+  "updatedAt": "2026-12-14T11:50:58Z"
 }
