@@ -112,10 +112,10 @@
       "contract": "Mar-27",
       "dec": 2,
       "label": "KC C1",
-      "note": "Cierre 14-dic del contrato frente Mar-27 (−0,88% vs 273,10 del 11-dic), según la página de contratos de Investing.com (13:34 ET, tras el cierre); coincide con la Bolsa NY que publica la FNC (270,70). La página histórica de Investing.com está congelada en el 20-nov.",
+      "note": "Cierre 14-dic del contrato frente Mar-27 (−0,88% vs 273,10 del 11-dic), según los históricos de Investing.com; coincide con la Bolsa NY que publica la FNC (270,70). En la mañana del 15-dic opera cerca de 275 (+1,7%, intradía).",
       "source": "Investing.com",
       "unit": "¢/lb",
-      "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
+      "url": "https://www.investing.com/commodities/us-coffee-c-historical-data",
       "value": 270.7
     },
     "kc2": {
@@ -181,30 +181,30 @@
     },
     "robusta": {
       "asOf": "2026-12-14",
-      "change": -31,
-      "changePct": -1.18,
+      "change": -29,
+      "changePct": -1.1,
       "chgDec": 0,
       "contract": "Ene-27",
       "dec": 1,
       "label": "Robusta Londres (ICE)",
-      "note": "Cierre 14-dic; −31 vs 2.636 del 11-dic (históricos de Investing.com). Sigue en mínimos de tres años.",
+      "note": "Cierre 14-dic; −29 vs 2.636 del 11-dic (históricos de Investing.com). Sigue en mínimos de tres años; el 15-dic opera cerca de 2.616 (intradía).",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee-historical-data",
-      "value": 2605
+      "value": 2607
     },
     "trm": {
-      "asOf": "2026-12-14",
-      "change": -23.86,
+      "asOf": "2026-12-15",
+      "change": -4.57,
       "chgDec": 2,
       "dec": 2,
       "label": "TRM",
-      "note": "Vigente del 12 al 14 de diciembre; la del 11-dic fue 3.530,93",
+      "note": "Vigente el 15 de diciembre; la del 12 al 14 de diciembre fue 3.507,07",
       "source": "Superfinanciera",
       "unit": "COP/USD",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasa-de-Cambio-Representativa-del-Mercado-TRM/32sa-8pi3",
-      "value": 3507.07
+      "value": 3502.5
     }
   },
-  "updatedAt": "2026-12-14T19:47:22Z"
+  "updatedAt": "2026-12-15T11:50:00Z"
 }

@@ -44,6 +44,37 @@
       "url": "https://www.eltiempo.com/politica/congreso/la-carrera-contrarreloj-para-la-aprobacion-de-la-reforma-tributaria-ponentes-afinan-la-ponencia-para-segundo-debate-3609070"
     },
     {
+      "id": "n224",
+      "scope": "mundo",
+      "tag": "Producción",
+      "date": "2026-12-13",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/honduras/2026/12/13/honduras-preve-una-caida-en-las-exportaciones-de-cafe-por-efectos-de-el-nino/",
+      "title": "Honduras prevé exportar menos café por El Niño, más roya y grano vano",
+      "summary": "El ministro de Agricultura, Moisés Molina, espera una cosecha algo menor que la anterior (unos 7,7 M de quintales y US$2.200 M en divisas), con reportes de grano vano. Menos oferta de lavados centroamericanos puede sostener los diferenciales de los suaves colombianos."
+    },
+    {
+      "id": "n226",
+      "scope": "co",
+      "regiones": [],
+      "tag": "Regulación",
+      "date": "2026-12-13",
+      "source": "La República",
+      "url": "https://larepublica.co/economia/las-exportaciones-del-agro-a-estados-unidos-podrian-crecer-us-2-300-millones-al-ano-4545867",
+      "title": "Sigue sin firmarse el acuerdo con EE. UU. para quitar el recargo de 12,5% a exportaciones colombianas",
+      "summary": "El recargo de la Sección 301 cuesta unos US$431 M al año a flores, alimentos procesados y chocolates; Colombia aporta 25,7% del café verde que compra EE. UU. pero solo US$66 M de café tostado. Para el café verde el TLC sigue en 0%, pero el tostado de valor agregado queda expuesto."
+    },
+    {
+      "id": "n223",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-11",
+      "source": "Comunicaffe (OIC)",
+      "url": "https://www.comunicaffe.com/ico-report-global-green-coffee-exports-hit-new-record-of-123-91-million-bags-in-2025-26-up-1-3/",
+      "title": "La OIC reporta exportaciones récord de café verde: 123,91 millones de sacos en 2025/26",
+      "summary": "El robusta creció 12,3% (50,1 M sacos) mientras el arábica cayó 5% (73,8 M); los suaves colombianos bajaron 11%, a 12,24 M sacos, de los que Colombia aportó 11,01 M. El mundo exporta más café barato y Colombia pierde participación."
+    },
+    {
       "date": "2026-12-10",
       "id": "n201",
       "scope": "mundo",
@@ -82,6 +113,16 @@
       "tag": "Insumos",
       "title": "Urea en US$655/t y DAP en US$946/t: fertilizantes estables en el mes pero más caros que hace un año",
       "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/09/fertilizer-prices-remain-varied-5-8"
+    },
+    {
+      "id": "n225",
+      "scope": "mundo",
+      "tag": "Divisas",
+      "date": "2026-12-09",
+      "source": "Suno Notícias",
+      "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/",
+      "title": "Brasil mantiene la Selic en 13,75% y no da señales de nuevos recortes",
+      "summary": "El Copom dejó la tasa quieta por unanimidad por segunda reunión seguida y subió su proyección de inflación a 3,6%. Un diferencial de tasas alto sostiene el real, lo que frena las ventas brasileñas y ayuda al precio del arábica."
     },
     {
       "date": "2026-12-08",
@@ -163,61 +204,18 @@
       "url": "https://www.infobae.com/colombia/2026/12/07/colombia-produjo-menos-cafe-en-noviembre-de-2026-y-enciende-las-alarmas-en-el-sector-se-anuncian-movilizaciones-en-2027-ante-la-crisis/"
     },
     {
-      "date": "2026-12-04",
-      "id": "n188",
-      "regiones": [],
+      "id": "n227",
       "scope": "co",
-      "source": "El Nuevo Día",
-      "summary": "En el cierre del Congreso Cafetero, De la Espriella anunció un programa del Banco Agrario para pequeños y medianos caficultores con obligaciones vencidas por $149.570 millones, y pidió a las entidades públicas comprar café 100% colombiano. Aliviar deudas puede reducir ventas forzadas de café en finca.",
-      "tag": "Agricultura",
-      "title": "El Presidente ordena al Banco Agrario normalizar la cartera vencida de los cafeteros",
-      "url": "https://www.elnuevodia.com.co/colombia/estos-son-los-anuncios-del-presidente-abelardo-de-la-espriella-para-los-cafeteros-del-pais"
-    },
-    {
-      "date": "2026-12-04",
-      "id": "n186",
-      "scope": "mundo",
-      "source": "Comunicaffe",
-      "summary": "Entre enero y noviembre Vietnam despachó 1,67 Mt (27,8 M sacos, +18,3%) pero ingresó 5,3% menos; el robusta de enero cayó 1,1% a US$2.920/t el 3-dic, mientras el arábica de marzo subió casi 2% a 271,80 ¢/lb y los inventarios certificados de ICE llegaron a 327.085 sacos.",
-      "tag": "Exportaciones",
-      "title": "Vietnam exporta 102.000 t en noviembre (+15%) y el robusta cede en Londres",
-      "url": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/"
-    },
-    {
-      "date": "2026-12-04",
-      "id": "n191",
-      "regiones": [],
-      "scope": "co",
-      "source": "Agronegocios (datos FNC)",
-      "summary": "La FNC reporta 1,09 millones de sacos producidos en noviembre (−13% anual) y 1,07 millones exportados (−12%); en enero–noviembre van 11,15 millones producidos (−10%) y 10,66 millones exportados (−12%). Menos café en plena principal significa más competencia por el pergamino disponible.",
-      "tag": "Producción",
-      "title": "La producción de café de Colombia cae 13% en noviembre",
-      "url": "https://www.agronegocios.co/agricultura/produccion-cafetera-con-corte-a-noviembre-de-2026-4540620"
-    },
-    {
-      "date": "2026-12-04",
-      "id": "n194",
       "regiones": [
-        "huila",
-        "narino"
+        "cauca"
       ],
-      "scope": "co",
-      "source": "Diario del Huila",
-      "summary": "El presidente De La Espriella denunció la extorsión y contó que el Ejército escolta convoyes de camiones para sacar la cosecha de Nariño; ordenó una línea directa entre la FNC y la Fuerza Pública. Implica riesgos y sobrecostos en el acopio y transporte de café del sur.",
-      "tag": "Logística",
-      "title": "Grupos ilegales cobran $200 por árbol de café en el Huila, denuncia el Presidente",
-      "url": "https://diariodelhuila.com/extorsionan-a-caficultores-del-huila-con-200-por-cada-arbol-de-cafe-sembrado-denuncio-de-la-espriella/"
-    },
-    {
-      "date": "2026-12-04",
-      "id": "n197",
-      "scope": "mundo",
-      "source": "CNN Brasil",
-      "summary": "La primera estimación calcula 44,7 millones de sacos de arábica (−13,7%) y un récord de 26,6 millones de conilon (+4,7%). Un arábica brasileño más corto en 2027 daría soporte a los suaves, aunque el mercado aún no lo reflejó.",
-      "tag": "Producción",
-      "title": "StoneX prevé que la cosecha 2027/28 de Brasil baje 7,6%, a 71,3 millones de sacos",
-      "url": "https://www.cnnbrasil.com.br/agro/producao-de-cafe-do-brasil-deve-cair-76-na-safra-2027-28-estima-stonex/"
+      "tag": "Agricultura",
+      "date": "2026-12-05",
+      "source": "El País",
+      "url": "https://www.elpais.com.co/colombia/mas-de-1500-caficultores-de-33-municipios-del-cauca-reciben-herramientas-e-insumos-para-fortalecer-la-produccion-0509.html",
+      "title": "Gobernación del Cauca entrega insumos y herramientas a 1.500 caficultores de 33 municipios",
+      "summary": "El departamento tiene más de 95.000 productores de café; la entrega busca mejorar procesos y calidad en medio del conflicto armado. Apoya la oferta de la traviesa caucana del primer semestre."
     }
   ],
-  "updatedAt": "2026-12-14T19:47:22Z"
+  "updatedAt": "2026-12-15T11:50:00Z"
 }
