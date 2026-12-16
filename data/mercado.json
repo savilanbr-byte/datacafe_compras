@@ -107,7 +107,7 @@
     },
     "kc1": {
       "asOf": "2026-12-15",
-      "change": 2.0,
+      "change": 2,
       "chgDec": 2,
       "contract": "Mar-27",
       "dec": 2,
@@ -180,31 +180,31 @@
       "value": 12.39
     },
     "robusta": {
-      "asOf": "2026-12-15",
-      "change": 27,
-      "changePct": 1.04,
+      "asOf": "2026-12-16",
+      "change": 5,
+      "changePct": 0.19,
       "chgDec": 0,
       "contract": "Ene-27",
       "dec": 1,
       "label": "Robusta Londres (ICE)",
-      "note": "Cierre 15-dic; +27 vs 2.607 del 14-dic (históricos de Investing.com). Rebota desde mínimos de tres años, con la cosecha de Vietnam en pleno avance.",
+      "note": "Intradía 16-dic (+5 vs cierre de 2.634 del 15-dic, históricos de Investing.com); rango 2.611–2.651. Sigue cerca de mínimos de tres años con la cosecha de Vietnam en pleno avance.",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee-historical-data",
-      "value": 2634
+      "value": 2639
     },
     "trm": {
-      "asOf": "2026-12-15",
-      "change": -4.57,
+      "asOf": "2026-12-16",
+      "change": 2.68,
       "chgDec": 2,
       "dec": 2,
       "label": "TRM",
-      "note": "Vigente el 15 de diciembre; la del 12 al 14 de diciembre fue 3.507,07",
+      "note": "Vigente el 16 de diciembre; la del 15 de diciembre fue 3.502,50",
       "source": "Superfinanciera",
       "unit": "COP/USD",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasa-de-Cambio-Representativa-del-Mercado-TRM/32sa-8pi3",
-      "value": 3502.5
+      "value": 3505.18
     }
   },
-  "updatedAt": "2026-12-15T19:47:00Z"
+  "updatedAt": "2026-12-16T11:48:00Z"
 }
