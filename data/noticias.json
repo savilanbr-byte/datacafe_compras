@@ -1,67 +1,99 @@
 {
   "items": [
     {
-      "date": "2026-12-15",
-      "id": "n170",
-      "regiones": [],
-      "scope": "co",
-      "source": "Federación Nacional de Cafeteros",
-      "summary": "La FNC fijó el 15 de diciembre la carga de pergamino seco en $2.140.000, con la Bolsa de Nueva York en 272,70 ¢/lb y el dólar cerca de $3.501. La pasilla quedó en $97.920 por carga.",
-      "tag": "Precios",
-      "title": "Precio interno sube $10.000 y queda en $2.140.000 por carga",
-      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/"
-    },
-    {
-      "date": "2026-12-15",
-      "id": "n229",
-      "regiones": [],
-      "scope": "co",
-      "source": "Valora Analitik",
-      "summary": "El peso se fortaleció levemente con un índice dólar a la baja y el Brent cayendo 1,8% a US$83,25; los analistas ven un canal lateral entre $3.450 y $3.550 mientras el Congreso cierra la reforma tributaria el 16 de diciembre. Un dólar estable mantiene el precio interno atado sobre todo a Nueva York.",
-      "tag": "Divisas",
-      "title": "El dólar baja $6 y cierra el martes en $3.502,35",
-      "url": "https://www.valoraanalitik.com/dolar-en-colombia-cierra-a-la-baja-pero-logra-sostenerse-por-encima-de-los-3-500/"
-    },
-    {
-      "date": "2026-12-15",
-      "id": "n228",
+      "id": "n237",
       "scope": "mundo",
-      "source": "ADMISI",
-      "summary": "Las existencias subieron 12.995 sacos el lunes y acumulan +132.989 en diciembre, mientras los sacos pendientes de clasificación bajan a 102.458. Más oferta disponible en bolsa resta soporte al contrato C y a los diferenciales de los suaves.",
-      "tag": "Mercado",
-      "title": "Inventarios certificados de arábica en ICE llegan a 426.872 sacos, máximo desde junio",
-      "url": "https://www.admisi.com/india-news-fails-to-lift-sugar/"
+      "tag": "Producción",
+      "date": "2026-12-17",
+      "source": "Comunicaffe (USDA)",
+      "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
+      "title": "USDA prevé producción mundial récord de 191,6 millones de sacos en 2026/27",
+      "summary": "El informe semestral del USDA (16-dic) estima a Brasil en 72,5 millones de sacos (arábica 49,2 M, +29,5%), Vietnam en 33,2 M y Colombia en 13,4 M (+5,9%); los inventarios finales mundiales subirían 13,8%. Un mercado mejor abastecido presiona la bolsa y los diferenciales del café colombiano."
     },
     {
+      "id": "n238",
+      "scope": "co",
+      "tag": "Divisas",
+      "date": "2026-12-17",
+      "source": "IFM Noticias",
+      "url": "https://ifmnoticias.com/economicas/el-banco-de-la-republica-afronta-su-ultima-decision-del-ano-con-la-inflacion-otr/",
+      "title": "Banco de la República decide tasas este viernes con la inflación otra vez al alza",
+      "summary": "La junta del 18 de diciembre parte de una tasa de 12,25% con la inflación de noviembre en 6,62%; la encuesta del banco espera que se mantenga, pero Credicorp prevé un alza de 0,25 puntos. Una subida tendería a sostener el peso fuerte y encarecer el crédito de cosecha.",
+      "regiones": []
+    },
+    {
+      "id": "n233",
+      "scope": "co",
+      "tag": "Precios",
+      "date": "2026-12-16",
+      "source": "Federación Nacional de Cafeteros",
+      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/",
+      "title": "Precio interno baja $25.000 y queda en $2.115.000 por carga",
+      "summary": "Con el contrato marzo en Nueva York casi plano (272,50 ¢/lb) y el dólar de referencia de la FNC en $3.462, la carga de pergamino cayó $25.000 el 16 de diciembre; la baja vino casi toda por el peso más fuerte. La pasilla quedó en $97.920 por carga.",
+      "regiones": []
+    },
+    {
+      "id": "n234",
+      "scope": "co",
+      "tag": "Divisas",
+      "date": "2026-12-16",
+      "source": "Infobae (Set-FX)",
+      "url": "https://www.infobae.com/colombia/2026/12/16/dolar-hoy-en-colombia-cotizacion-de-cierre-del-16-de-diciembre/",
+      "title": "El dólar cae $29 y cierra el miércoles en promedio de $3.476",
+      "summary": "Tercera jornada a la baja: el peso se apreció 2,4% en la semana, con un mínimo de $3.450. La TRM del jueves 17 baja a $3.476,11, lo que resta al precio interno en pesos aunque Nueva York se sostenga.",
+      "regiones": []
+    },
+    {
+      "id": "n235",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-16",
+      "source": "Reuters (vía TipRanks) · ADMIS",
+      "url": "https://www.tipranks.com/news/the-fly-commod/stonex-lifts-forecast-for-global-coffee-surplus",
+      "title": "StoneX eleva a 13,9 millones de sacos el superávit mundial y los inventarios ICE suben a 441.219",
+      "summary": "StoneX subió su estimado de excedente cafetero de 2026 desde 10 millones de sacos, mientras los inventarios certificados de arábica llegaron a 441.219 sacos el 15 de diciembre, máximo desde mayo. El arábica marzo bajó 0,9% el miércoles y la robusta tocó mínimo de tres años (US$2.564/t) el martes."
+    },
+    {
+      "id": "n236",
+      "scope": "co",
+      "tag": "Regulación",
+      "date": "2026-12-16",
+      "source": "France 24",
+      "url": "https://www.france24.com/es/econom%C3%ADa-y-tecnolog%C3%ADa/20261217-ee-uu-y-colombia-cierran-un-acuerdo-que-pone-fin-a-los-aranceles-de-exportaciones-claves",
+      "title": "Colombia y EE. UU. pactan quitar el recargo de 12,5% a exportaciones clave",
+      "summary": "El acuerdo anunciado el 16 de diciembre libera del arancel recíproco unos US$2.100 millones en exportaciones y baja a 10% el de otros productos; con él, el 81% del valor exportado a EE. UU. quedaría exento (hoy 69%). Aún no tiene fecha de entrada en vigor y el café ya estaba mayormente exento, así que el efecto directo para el grano es limitado.",
+      "regiones": []
+    },
+    {
+      "id": "n239",
+      "scope": "co",
+      "tag": "Clima",
+      "date": "2026-12-15",
+      "source": "Diario La Libertad (Cenicafé)",
+      "url": "https://diariolalibertad.com/2026/12/15/cenicafe-advierte-sobre-los-efectos-de-el-nino-en-los-cultivos-de-cafe-y-entrega-recomendaciones-para-2026/",
+      "title": "Cenicafé alerta por broca con El Niño: 76.777 hectáreas en vulnerabilidad alta",
+      "summary": "Las recomendaciones de Cenicafé para El Niño prevén lluvias entre 25% y 50% por debajo de lo normal y señalan 76.777 ha con alta vulnerabilidad a broca y 342.008 ha con vulnerabilidad moderada; piden fertilizar solo tras 40 mm de lluvia acumulada en diez días. Para el comprador, más riesgo de grano brocado y pasilla en los próximos meses.",
+      "regiones": []
+    },
+    {
+      "date": "2026-12-15",
       "id": "n231",
       "scope": "mundo",
-      "tag": "Exportaciones",
-      "date": "2026-12-15",
       "source": "Portal do Agronegócio (Secex)",
-      "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-sobe-2-06-em-nova-york-e-pode-estimular-negocios-no-brasil",
+      "summary": "En los primeros nueve días hábiles de diciembre Brasil exportó 1,77 millones de sacos (promedio diario +23,6% frente a diciembre de 2025) a un precio medio de US$340,83 por saco, 22,3% menos. La mayor oferta brasileña sigue presionando los diferenciales de los suaves colombianos.",
+      "tag": "Exportaciones",
       "title": "Brasil embarca café a un ritmo 23,6% mayor en diciembre, pero a precios 22% más bajos",
-      "summary": "En los primeros nueve días hábiles de diciembre Brasil exportó 1,77 millones de sacos (promedio diario +23,6% frente a diciembre de 2025) a un precio medio de US$340,83 por saco, 22,3% menos. La mayor oferta brasileña sigue presionando los diferenciales de los suaves colombianos."
+      "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-sobe-2-06-em-nova-york-e-pode-estimular-negocios-no-brasil"
     },
     {
+      "date": "2026-12-14",
       "id": "n232",
       "scope": "mundo",
-      "tag": "Regulación",
-      "date": "2026-12-14",
       "source": "Reuters (vía KELO)",
-      "url": "https://kelo.com/2026/12/14/explainer-what-is-europes-anti-deforestation-law-and-how-will-it-affect-coffee-and-cocoa/",
-      "title": "El reglamento europeo antideforestación (EUDR) entra en vigor el 30 de diciembre",
-      "summary": "Desde el 30 de diciembre las empresas deberán rastrear el café hasta la parcela y demostrar que no hubo deforestación después de 2020; la UE compra cerca del 40% del café mundial y en Europa está ~90% de los inventarios ICE. Tostadores y traders adelantaron embarques, lo que podría frenar alzas de precio; para exportar desde Colombia la georreferenciación de fincas pasa a ser obligatoria."
-    },
-    {
-      "date": "2026-12-13",
-      "id": "n221",
-      "regiones": [],
-      "scope": "co",
-      "source": "El Tiempo",
-      "summary": "La ponencia para segundo debate retiró los cambios al IVA de los insumos del campo; el Partido de la U pide quitar el IVA al café tostado y molido. Las plenarias se esperan esta semana y podrían requerir sesiones extra hasta el 18 o 23 de diciembre.",
+      "summary": "Desde el 30 de diciembre las empresas deberán rastrear el café hasta la parcela y demostrar que no hubo deforestación después de 2020; la UE compra cerca del 40% del café mundial y en Europa está ~90% de los inventarios ICE. Tostadores y traders adelantaron embarques, lo que podría frenar alzas de precio; para exportar desde Colombia la georreferenciación de fincas pasa a ser obligatoria.",
       "tag": "Regulación",
-      "title": "Reforma tributaria llega a plenarias sin cambios al IVA de insumos agropecuarios",
-      "url": "https://www.eltiempo.com/politica/congreso/la-carrera-contrarreloj-para-la-aprobacion-de-la-reforma-tributaria-ponentes-afinan-la-ponencia-para-segundo-debate-3609070"
+      "title": "El reglamento europeo antideforestación (EUDR) entra en vigor el 30 de diciembre",
+      "url": "https://kelo.com/2026/12/14/explainer-what-is-europes-anti-deforestation-law-and-how-will-it-affect-coffee-and-cocoa/"
     },
     {
       "date": "2026-12-13",
@@ -72,17 +104,6 @@
       "tag": "Producción",
       "title": "Honduras prevé exportar menos café por El Niño, más roya y grano vano",
       "url": "https://www.infobae.com/honduras/2026/12/13/honduras-preve-una-caida-en-las-exportaciones-de-cafe-por-efectos-de-el-nino/"
-    },
-    {
-      "date": "2026-12-13",
-      "id": "n226",
-      "regiones": [],
-      "scope": "co",
-      "source": "La República",
-      "summary": "El recargo de la Sección 301 cuesta unos US$431 M al año a flores, alimentos procesados y chocolates; Colombia aporta 25,7% del café verde que compra EE. UU. pero solo US$66 M de café tostado. Para el café verde el TLC sigue en 0%, pero el tostado de valor agregado queda expuesto.",
-      "tag": "Regulación",
-      "title": "Sigue sin firmarse el acuerdo con EE. UU. para quitar el recargo de 12,5% a exportaciones colombianas",
-      "url": "https://larepublica.co/economia/las-exportaciones-del-agro-a-estados-unidos-podrian-crecer-us-2-300-millones-al-ano-4545867"
     },
     {
       "date": "2026-12-11",
@@ -149,29 +170,6 @@
     },
     {
       "date": "2026-12-08",
-      "id": "n211",
-      "scope": "mundo",
-      "source": "Comunicaffe (USDA)",
-      "summary": "La producción subiría 4,7% (32 millones de robusta) y las exportaciones llegarían a 30,5 millones de sacos. Más robusta disponible presiona los blends y resta soporte al arábica.",
-      "tag": "Producción",
-      "title": "USDA prevé cosecha récord de 33,2 millones de sacos en Vietnam para 2026/27",
-      "url": "https://www.comunicaffe.com/usda-forecasts-record-vietnam-coffee-crop-of-33-2-million-bags-exports-to-rise-to-30-5-million/"
-    },
-    {
-      "date": "2026-12-08",
-      "id": "n204",
-      "regiones": [
-        "caldas"
-      ],
-      "scope": "co",
-      "source": "La Veintitrés",
-      "summary": "La central, en Chinchiná, atenderá a cerca de 9.930 productores de Manizales, Villamaría, Chinchiná y Palestina, con capacidad para unos 162 millones de kilos de café cereza. Puede dar más uniformidad al pergamino de la zona centro de Caldas.",
-      "tag": "Agricultura",
-      "title": "Caldas tendrá una central de beneficio en Cenicafé para unos 10.000 caficultores",
-      "url": "https://laveintitres.com/caldas-tendra-una-central-de-beneficio-cafetero-para-atender-a-cerca-de-10-000-productores"
-    },
-    {
-      "date": "2026-12-08",
       "id": "n215",
       "regiones": [
         "caldas"
@@ -182,17 +180,6 @@
       "tag": "Producción",
       "title": "Caldas vive esta semana el pico de su cosecha, con recolección pagada a $1.348 por kilo",
       "url": "https://revistaflow.com/caldas-espera-su-mayor-pico-de-recoleccion-de-cafe-entre-el-7-y-el-13-de-diciembre/"
-    },
-    {
-      "date": "2026-12-08",
-      "id": "n219",
-      "regiones": [],
-      "scope": "co",
-      "source": "El Universal (datos DANE)",
-      "summary": "El IPC anual pasó de 5,30% hace un año a 6,62%, con alimentos en 8,27%. Con la Junta del Banco de la República reunida el 18-dic y la tasa en 12,25%, el crédito para comprar y almacenar café seguirá caro.",
-      "tag": "Divisas",
-      "title": "La inflación sube a 6,62% en noviembre y aleja recortes de tasas",
-      "url": "https://www.eluniversal.com.co/colombia/2026/12/07/inflacion-en-colombia-subio-al-662-en-noviembre-estos-productos-lideran-alzas/"
     },
     {
       "date": "2026-12-07",
@@ -206,26 +193,7 @@
       "tag": "Cafés especiales",
       "title": "La caficultora huilense Derlin Roa gana el Campeonato Mundial de AeroPress 2026",
       "url": "https://www.agronegocios.co/agricultura/derlin-roa-caficultora-huilense-es-la-nueva-campeona-mundial-de-aeropress-2026-4542593"
-    },
-    {
-      "date": "2026-12-06",
-      "id": "n192",
-      "regiones": [
-        "huila",
-        "tolima",
-        "caldas",
-        "quindio",
-        "risaralda",
-        "valle",
-        "antioquia"
-      ],
-      "scope": "co",
-      "source": "Infobae",
-      "summary": "Voceros de siete departamentos reunidos en Santa Rosa de Cabal calculan que la caída del precio internacional y la revaluación les restan más de $700.000 por carga, y piden un arancel de hasta 70% al café importado. Riesgo de bloqueos que interrumpan el acopio en el primer semestre de 2027.",
-      "tag": "Mercado",
-      "title": "Unión de Cafeteros anuncia movilización hacia un paro nacional en 2027",
-      "url": "https://www.infobae.com/colombia/2026/12/07/colombia-produjo-menos-cafe-en-noviembre-de-2026-y-enciende-las-alarmas-en-el-sector-se-anuncian-movilizaciones-en-2027-ante-la-crisis/"
     }
   ],
-  "updatedAt": "2026-12-16T11:48:00Z"
+  "updatedAt": "2026-12-17T11:50:59Z"
 }
