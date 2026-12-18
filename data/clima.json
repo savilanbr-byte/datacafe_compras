@@ -27,7 +27,7 @@
   "forecastSource": {
     "name": "MET Norway",
     "url": "https://api.met.no/",
-    "period": "18 al 24 de diciembre"
+    "period": "19 al 25 de diciembre"
   },
   "ideam": {
     "asOf": "2026-12-16",
@@ -69,118 +69,118 @@
     ]
   },
   "impactos": [
-    "Del 18 al 24 de diciembre MET Norway prevé lluvia diaria en el sur y Armenia: La Unión (Nariño) 81 mm, Armenia 62 mm, Pitalito 50 mm y Popayán 50 mm; en el resto del Eje Cafetero es moderada (Chinchiná 32 mm, Santa Rosa de Cabal 26 mm) y Andes recibe 22 mm.",
+    "Del 19 al 25 de diciembre MET Norway prevé lluvia los 7 días en el sur y en Armenia: Armenia 54 mm, Popayán 54 mm, Pitalito 54 mm y La Unión (Nariño) 53 mm; en el resto del Eje Cafetero es moderada (Santa Rosa de Cabal 30 mm, Chinchiná 24 mm), Planadas recibe 24 mm y Andes 19 mm.",
     "Caldas, Risaralda y Quindío están en el final de la principal tras el pico de la semana 50: con lluvias diarias el secado se alarga, así que exige humedad de 10–12% y revisa el factor de rendimiento en cada entrega.",
-    "El norte sigue casi seco (Pueblo Bello 5 mm, Salazar 6 mm, Minca 7 mm, Viotá 12 mm, San Gil 14 mm) con máximas de 28–30 °C: buen secado para la cosecha de la Sierra Nevada, Santander y Cundinamarca, pero más estrés hídrico.",
+    "El norte sigue casi seco (Salazar 2 mm, Pueblo Bello 4 mm, Minca 6 mm, Viotá 13 mm, Sevilla 15 mm, San Gil 18 mm) con máximas de 28–30 °C: buen secado para la cosecha de la Sierra Nevada, Santander y Cundinamarca, pero más estrés hídrico.",
     "Cenicafé advierte que con El Niño la lluvia baja 25–50% y la broca gana terreno (76.777 ha en vulnerabilidad alta): pide más muestreo de broca y pasilla en los lotes que compres, sobre todo de zonas secas y bajas.",
     "NOAA (10-dic) mantiene El Niño fuerte a muy fuerte hasta ene–mar 2027 y el IDEAM ve lluvias bajo lo normal hasta febrero: espera grano más pequeño en la traviesa del sur y floraciones de mitaca adelantadas o irregulares en Huila, Tolima y Cauca."
   ],
   "regions": [
     {
       "dept": "Huila",
-      "p7": 50.4,
+      "p7": 53.8,
       "place": "Pitalito",
-      "tmax": 25.7,
-      "tmin": 18.4
+      "tmax": 26.2,
+      "tmin": 18.5
     },
     {
       "dept": "Antioquia",
-      "p7": 21.9,
+      "p7": 19.4,
       "place": "Andes",
-      "tmax": 29.0,
-      "tmin": 19.0
+      "tmax": 29.8,
+      "tmin": 19.2
     },
     {
       "dept": "Tolima",
-      "p7": 27.2,
+      "p7": 24.1,
       "place": "Planadas",
-      "tmax": 29.7,
+      "tmax": 29.6,
       "tmin": 19.6
     },
     {
       "dept": "Cauca",
-      "p7": 49.8,
+      "p7": 53.9,
       "place": "Popayán",
-      "tmax": 23.6,
-      "tmin": 16.0
+      "tmax": 23.4,
+      "tmin": 16.2
     },
     {
       "dept": "Nariño",
-      "p7": 80.9,
+      "p7": 52.8,
       "place": "La Unión",
-      "tmax": 22.3,
-      "tmin": 15.9
+      "tmax": 22.1,
+      "tmin": 15.6
     },
     {
       "dept": "Caldas",
-      "p7": 31.7,
+      "p7": 24.4,
       "place": "Chinchiná",
-      "tmax": 27.5,
-      "tmin": 18.4
+      "tmax": 28.0,
+      "tmin": 18.5
     },
     {
       "dept": "Quindío",
-      "p7": 61.6,
+      "p7": 54.2,
       "place": "Armenia",
-      "tmax": 24.1,
+      "tmax": 24.2,
       "tmin": 18.0
     },
     {
       "dept": "Risaralda",
-      "p7": 26.0,
+      "p7": 29.8,
       "place": "Santa Rosa de Cabal",
-      "tmax": 25.1,
-      "tmin": 17.0
+      "tmax": 25.6,
+      "tmin": 17.2
     },
     {
       "dept": "Valle del Cauca",
-      "p7": 15.6,
+      "p7": 14.9,
       "place": "Sevilla",
-      "tmax": 25.4,
-      "tmin": 16.5
+      "tmax": 25.5,
+      "tmin": 16.8
     },
     {
       "dept": "Cundinamarca",
-      "p7": 11.5,
+      "p7": 12.5,
       "place": "Viotá",
-      "tmax": 30.2,
-      "tmin": 22.9
+      "tmax": 30.1,
+      "tmin": 23.2
     },
     {
       "dept": "Boyacá",
-      "p7": 34.7,
+      "p7": 24.7,
       "place": "Moniquirá",
       "tmax": 28.1,
       "tmin": 15.5
     },
     {
       "dept": "Santander",
-      "p7": 13.9,
+      "p7": 17.7,
       "place": "San Gil",
-      "tmax": 28.0,
-      "tmin": 20.0
+      "tmax": 28.2,
+      "tmin": 19.6
     },
     {
       "dept": "Norte de Santander",
-      "p7": 5.8,
+      "p7": 2.3,
       "place": "Salazar",
-      "tmax": 29.0,
+      "tmax": 29.1,
       "tmin": 18.9
     },
     {
       "dept": "Cesar",
-      "p7": 5.4,
+      "p7": 4.2,
       "place": "Pueblo Bello",
-      "tmax": 28.2,
-      "tmin": 19.1
+      "tmax": 28.4,
+      "tmin": 19.2
     },
     {
       "dept": "Magdalena",
-      "p7": 6.9,
+      "p7": 6.3,
       "place": "Minca",
-      "tmax": 28.8,
-      "tmin": 21.1
+      "tmax": 29.0,
+      "tmin": 21.0
     }
   ],
-  "updatedAt": "2026-12-17T11:50:59Z"
+  "updatedAt": "2026-12-18T11:49:10Z"
 }

@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "id": "n240",
+      "scope": "co",
+      "regiones": [],
+      "tag": "Divisas",
+      "date": "2026-12-17",
+      "source": "Infobae (Set-FX)",
+      "url": "https://www.infobae.com/colombia/2026/12/17/dolar-hoy-en-colombia-cotizacion-de-cierre-del-17-de-diciembre/",
+      "title": "El dólar baja otros $17 y cierra el jueves en $3.459 tras el acuerdo con EE. UU.",
+      "summary": "Cuarta jornada de caída: promedio de $3.459,39, con mínimo de $3.440 y US$1.312 millones negociados. La TRM del viernes 18 queda en $3.459,43 y el mercado espera hoy la decisión del Banco de la República (la mayoría de analistas prevé tasa estable en 12,25%); un peso más fuerte recorta el precio interno."
+    },
+    {
+      "id": "n241",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-17",
+      "source": "Trading Economics (Sucafina)",
+      "url": "https://tradingeconomics.com/commodity/coffee",
+      "title": "El arábica sube a máximos de un mes por temor a la próxima cosecha de Brasil",
+      "summary": "El contrato marzo cerró en 279,10 ¢/lb (+2,4%) y el viernes opera cerca de 286: Sucafina estima que la cosecha brasileña 2027/28 caerá 11,2% a 66,95 millones de sacos, con el arábica −20% (39,15 millones), por exceso de lluvia en Minas Gerais, podas y bajo rendimiento. Para el comprador en Colombia, el repunte de Nueva York sostiene el precio interno pese al peso fuerte."
+    },
+    {
       "id": "n237",
       "scope": "mundo",
       "tag": "Producción",
@@ -25,22 +46,11 @@
       "id": "n233",
       "scope": "co",
       "tag": "Precios",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "Federación Nacional de Cafeteros",
       "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/",
-      "title": "Precio interno baja $25.000 y queda en $2.115.000 por carga",
-      "summary": "Con el contrato marzo en Nueva York casi plano (272,50 ¢/lb) y el dólar de referencia de la FNC en $3.462, la carga de pergamino cayó $25.000 el 16 de diciembre; la baja vino casi toda por el peso más fuerte. La pasilla quedó en $97.920 por carga.",
-      "regiones": []
-    },
-    {
-      "id": "n234",
-      "scope": "co",
-      "tag": "Divisas",
-      "date": "2026-12-16",
-      "source": "Infobae (Set-FX)",
-      "url": "https://www.infobae.com/colombia/2026/12/16/dolar-hoy-en-colombia-cotizacion-de-cierre-del-16-de-diciembre/",
-      "title": "El dólar cae $29 y cierra el miércoles en promedio de $3.476",
-      "summary": "Tercera jornada a la baja: el peso se apreció 2,4% en la semana, con un mínimo de $3.450. La TRM del jueves 17 baja a $3.476,11, lo que resta al precio interno en pesos aunque Nueva York se sostenga.",
+      "title": "Precio interno sube $40.000 y llega a $2.155.000 por carga",
+      "summary": "El repunte del contrato marzo en Nueva York a 279,10 ¢/lb (+6,60) compensó un dólar de referencia más bajo ($3.458,75) y llevó la carga de pergamino a $2.155.000 el 17 de diciembre. La pasilla se mantuvo en $97.920 por carga.",
       "regiones": []
     },
     {
@@ -180,20 +190,7 @@
       "tag": "Producción",
       "title": "Caldas vive esta semana el pico de su cosecha, con recolección pagada a $1.348 por kilo",
       "url": "https://revistaflow.com/caldas-espera-su-mayor-pico-de-recoleccion-de-cafe-entre-el-7-y-el-13-de-diciembre/"
-    },
-    {
-      "date": "2026-12-07",
-      "id": "n212",
-      "regiones": [
-        "huila"
-      ],
-      "scope": "co",
-      "source": "Agronegocios",
-      "summary": "Nacida en La Plata y con finca en Garzón, ganó el 6-dic en Ciudad de México, según la FNC. Refuerza la visibilidad de los cafés especiales del Huila ante compradores de micro-lotes.",
-      "tag": "Cafés especiales",
-      "title": "La caficultora huilense Derlin Roa gana el Campeonato Mundial de AeroPress 2026",
-      "url": "https://www.agronegocios.co/agricultura/derlin-roa-caficultora-huilense-es-la-nueva-campeona-mundial-de-aeropress-2026-4542593"
     }
   ],
-  "updatedAt": "2026-12-17T11:50:59Z"
+  "updatedAt": "2026-12-18T11:49:10Z"
 }
