@@ -26,8 +26,8 @@
   },
   "forecastSource": {
     "name": "MET Norway",
-    "url": "https://api.met.no/",
-    "period": "19 al 25 de diciembre"
+    "period": "22 al 28 de diciembre",
+    "url": "https://api.met.no/"
   },
   "ideam": {
     "asOf": "2026-12-16",
@@ -69,118 +69,118 @@
     ]
   },
   "impactos": [
-    "Del 19 al 25 de diciembre MET Norway prevé lluvia los 7 días en el sur y en Armenia: Armenia 54 mm, Popayán 54 mm, Pitalito 54 mm y La Unión (Nariño) 53 mm; en el resto del Eje Cafetero es moderada (Santa Rosa de Cabal 30 mm, Chinchiná 24 mm), Planadas recibe 24 mm y Andes 19 mm.",
-    "Caldas, Risaralda y Quindío están en el final de la principal tras el pico de la semana 50: con lluvias diarias el secado se alarga, así que exige humedad de 10–12% y revisa el factor de rendimiento en cada entrega.",
-    "El norte sigue casi seco (Salazar 2 mm, Pueblo Bello 4 mm, Minca 6 mm, Viotá 13 mm, Sevilla 15 mm, San Gil 18 mm) con máximas de 28–30 °C: buen secado para la cosecha de la Sierra Nevada, Santander y Cundinamarca, pero más estrés hídrico.",
-    "Cenicafé advierte que con El Niño la lluvia baja 25–50% y la broca gana terreno (76.777 ha en vulnerabilidad alta): pide más muestreo de broca y pasilla en los lotes que compres, sobre todo de zonas secas y bajas.",
-    "NOAA (10-dic) mantiene El Niño fuerte a muy fuerte hasta ene–mar 2027 y el IDEAM ve lluvias bajo lo normal hasta febrero: espera grano más pequeño en la traviesa del sur y floraciones de mitaca adelantadas o irregulares en Huila, Tolima y Cauca."
+    "Del 22 al 28 de diciembre MET Norway prevé una semana húmeda en el sur y el Eje Cafetero: La Unión (Nariño) 93 mm, Armenia 70 mm, Planadas 68 mm, Santa Rosa de Cabal 65 mm, Popayán 62 mm y Chinchiná 60 mm, con lluvia 6–7 de los 7 días.",
+    "Caldas, Risaralda y Quindío están en la cola de la principal tras el pico de la semana 50: con lluvia casi diaria el secado se alarga y sube el riesgo de humedad alta y fermentos; exige 10–12% de humedad y revisa el factor en cada entrega.",
+    "En el norte sigue el secado favorable: Pueblo Bello 5 mm y Minca 10 mm con máximas de 28–29 °C para la cosecha de la Sierra Nevada; San Gil (19 mm), Salazar (31 mm) y Viotá (36 mm) reciben lluvias moderadas.",
+    "Cenicafé advierte que con El Niño la broca gana terreno (76.777 ha en vulnerabilidad alta) y aumentan granos negros y averanados: muestrea broca y pasilla en los lotes que compres, sobre todo de zonas bajas y secas.",
+    "NOAA (10-dic) mantiene El Niño fuerte a muy fuerte hasta ene–mar 2027 y el IDEAM ve lluvias bajo lo normal hasta febrero: espera grano más pequeño en la traviesa del sur y floraciones de mitaca irregulares en Huila, Tolima y Cauca."
   ],
   "regions": [
     {
       "dept": "Huila",
-      "p7": 53.8,
+      "p7": 40.1,
       "place": "Pitalito",
-      "tmax": 26.2,
-      "tmin": 18.5
+      "tmax": 27.3,
+      "tmin": 18.9
     },
     {
       "dept": "Antioquia",
-      "p7": 19.4,
+      "p7": 23.7,
       "place": "Andes",
-      "tmax": 29.8,
-      "tmin": 19.2
+      "tmax": 29.3,
+      "tmin": 19.4
     },
     {
       "dept": "Tolima",
-      "p7": 24.1,
+      "p7": 68.1,
       "place": "Planadas",
-      "tmax": 29.6,
-      "tmin": 19.6
+      "tmax": 28.0,
+      "tmin": 20.2
     },
     {
       "dept": "Cauca",
-      "p7": 53.9,
+      "p7": 61.6,
       "place": "Popayán",
-      "tmax": 23.4,
-      "tmin": 16.2
+      "tmax": 23.5,
+      "tmin": 16.8
     },
     {
       "dept": "Nariño",
-      "p7": 52.8,
+      "p7": 92.5,
       "place": "La Unión",
-      "tmax": 22.1,
-      "tmin": 15.6
+      "tmax": 22.3,
+      "tmin": 16.4
     },
     {
       "dept": "Caldas",
-      "p7": 24.4,
+      "p7": 60.4,
       "place": "Chinchiná",
-      "tmax": 28.0,
+      "tmax": 27.1,
       "tmin": 18.5
     },
     {
       "dept": "Quindío",
-      "p7": 54.2,
+      "p7": 70.4,
       "place": "Armenia",
-      "tmax": 24.2,
+      "tmax": 24.9,
       "tmin": 18.0
     },
     {
       "dept": "Risaralda",
-      "p7": 29.8,
+      "p7": 64.6,
       "place": "Santa Rosa de Cabal",
-      "tmax": 25.6,
-      "tmin": 17.2
+      "tmax": 24.7,
+      "tmin": 17.0
     },
     {
       "dept": "Valle del Cauca",
-      "p7": 14.9,
+      "p7": 36.3,
       "place": "Sevilla",
-      "tmax": 25.5,
-      "tmin": 16.8
+      "tmax": 25.4,
+      "tmin": 16.4
     },
     {
       "dept": "Cundinamarca",
-      "p7": 12.5,
+      "p7": 35.7,
       "place": "Viotá",
-      "tmax": 30.1,
-      "tmin": 23.2
+      "tmax": 29.7,
+      "tmin": 23.1
     },
     {
       "dept": "Boyacá",
-      "p7": 24.7,
+      "p7": 39.4,
       "place": "Moniquirá",
-      "tmax": 28.1,
-      "tmin": 15.5
+      "tmax": 26.5,
+      "tmin": 15.9
     },
     {
       "dept": "Santander",
-      "p7": 17.7,
+      "p7": 18.6,
       "place": "San Gil",
-      "tmax": 28.2,
-      "tmin": 19.6
+      "tmax": 27.5,
+      "tmin": 19.3
     },
     {
       "dept": "Norte de Santander",
-      "p7": 2.3,
+      "p7": 30.9,
       "place": "Salazar",
-      "tmax": 29.1,
-      "tmin": 18.9
+      "tmax": 27.5,
+      "tmin": 19.0
     },
     {
       "dept": "Cesar",
-      "p7": 4.2,
+      "p7": 5.4,
       "place": "Pueblo Bello",
-      "tmax": 28.4,
-      "tmin": 19.2
+      "tmax": 27.8,
+      "tmin": 19.1
     },
     {
       "dept": "Magdalena",
-      "p7": 6.3,
+      "p7": 10.3,
       "place": "Minca",
-      "tmax": 29.0,
-      "tmin": 21.0
+      "tmax": 28.8,
+      "tmin": 20.7
     }
   ],
-  "updatedAt": "2026-12-18T11:49:10Z"
+  "updatedAt": "2026-12-21T11:51:42Z"
 }

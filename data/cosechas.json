@@ -285,12 +285,12 @@
   ],
   "reportes": [
     {
-      "id": "r13",
       "fecha": "2026-12-08",
-      "region": "caldas",
-      "tipo": "noticia",
-      "texto": "El Comité de Caldas ubica el mayor pico de recolección entre el 7 y el 13 de diciembre; las fincas reportan $1.348 por kilo de cereza recolectado y un faltante de 33 recolectores en la semana 46 (unas 300 fincas, 3.800 ha).",
       "fuente": "Revista Flow · Comité de Cafeteros de Caldas",
+      "id": "r13",
+      "region": "caldas",
+      "texto": "El Comité de Caldas ubica el mayor pico de recolección entre el 7 y el 13 de diciembre; las fincas reportan $1.348 por kilo de cereza recolectado y un faltante de 33 recolectores en la semana 46 (unas 300 fincas, 3.800 ha).",
+      "tipo": "noticia",
       "url": "https://revistaflow.com/caldas-espera-su-mayor-pico-de-recoleccion-de-cafe-entre-el-7-y-el-13-de-diciembre/"
     },
     {
@@ -403,5 +403,5 @@
     }
   ],
   "temporada": "2026-27",
-  "updatedAt": "2026-12-14T11:50:58Z"
+  "updatedAt": "2026-12-21T11:51:42Z"
 }
