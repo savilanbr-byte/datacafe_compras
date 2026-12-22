@@ -26,25 +26,29 @@
   },
   "forecastSource": {
     "name": "MET Norway",
-    "period": "22 al 28 de diciembre",
+    "period": "23 al 29 de diciembre",
     "url": "https://api.met.no/"
   },
   "ideam": {
-    "asOf": "2026-12-16",
-    "headline": "IDEAM (16-dic): lluvias en el Pacífico, Cauca, Nariño, Antioquia y Risaralda; lloviznas en el Eje Cafetero y Boyacá; Caribe y Orinoquía siguen secos y con calor sobre lo normal",
+    "asOf": "2026-12-22",
+    "headline": "IDEAM (22-dic): lluvias moderadas a fuertes en Chocó, Valle, Cauca y Nariño; la zona Andina, seca en el norte y centro con lluvias ligeras en la tarde; el Caribe sigue seco",
     "items": [
-      "Pronóstico del 16 de diciembre: lluvias más fuertes en Antioquia, Risaralda, Boyacá, Chocó, Cauca, Nariño y Valle; lluvias ligeras en el norte de Antioquia, Caldas, Quindío y el occidente de Cundinamarca; seco en el resto de la zona Andina, el Caribe y la Orinoquía.",
-      "Noviembre (1–29) cerró con 80–100% menos lluvia de lo normal en Cundinamarca, Norte de Santander, el Caribe y la Orinoquía; los embalses terminaron en 74,7%, bajo la meta de 80%.",
+      "Pronóstico del 22 de diciembre: lluvias moderadas a fuertes en el Pacífico (Chocó, Valle, Cauca y Nariño); lluvias ligeras al final de la tarde y en la noche en Antioquia, Santander, Caldas, Cundinamarca y Huila; seco en el Caribe.",
+      "Semana del 21 al 27 de diciembre: tiempo seco en el Caribe, con 36–40 °C en Valledupar; lluvias ligeras a moderadas en Antioquia, Santander, el Eje Cafetero, Boyacá y Cundinamarca, que ceden el 23 y vuelven a aumentar desde el 24.",
       "Diciembre: lluvias bajo lo normal en el Eje Cafetero, Valle, Cundinamarca, Huila, Cauca y Nariño; por encima de lo normal en Antioquia, Tolima y sectores de Santander, Norte de Santander y Boyacá. Temperaturas +1 a +2 °C en diciembre y hasta +3 °C en enero–febrero."
     ],
     "links": [
       {
-        "t": "El Espectador: altas temperaturas y lluvias en el Pacífico y Antioquia según el IDEAM (16-dic)",
-        "url": "https://www.elespectador.com/ambiente/colombia-seguira-registrando-altas-temperaturas-durante-este-miercoles-segun-el-ideam/"
+        "t": "Semana: pronóstico del tiempo en Colombia según el IDEAM (22-dic)",
+        "url": "https://www.semana.com/nacion/articulo/le-espera-un-dia-de-sol-o-de-lluvia-asi-sera-el-pronostico-del-tiempo-en-colombia-segun-el-ideam/202615/"
       },
       {
-        "t": "Agronegocios: Ideam prevé semana seca en el Caribe y la Orinoquía y lluvias desde el miércoles en la zona Andina (14-dic)",
-        "url": "https://www.agronegocios.co/clima/ideam-preve-semana-de-tiempo-seco-en-el-caribe-y-la-orinoquia-pero-lluvias-en-la-orinoquia-4546665"
+        "t": "Emisora Atlántico: temperaturas en Navidad, hasta 40 °C en el Caribe según el IDEAM (21-dic)",
+        "url": "https://emisoraatlantico.com.co/local/temperaturas-en-navidad-ideam-preve-hasta-40-grados-caribe/"
+      },
+      {
+        "t": "El Espectador: predominio de tiempo seco con algunas lluvias (21-dic)",
+        "url": "https://www.elespectador.com/ambiente/clima-hoy-seguira-predominando-el-tiempo-seco-pero-se-esperan-algunas-lluvias/"
       },
       {
         "t": "El Tiempo: noviembre cerró con muy pocas lluvias y 2027 arranca crítico por El Niño (6-dic)",
@@ -69,118 +73,118 @@
     ]
   },
   "impactos": [
-    "Del 22 al 28 de diciembre MET Norway prevé una semana húmeda en el sur y el Eje Cafetero: La Unión (Nariño) 93 mm, Armenia 70 mm, Planadas 68 mm, Santa Rosa de Cabal 65 mm, Popayán 62 mm y Chinchiná 60 mm, con lluvia 6–7 de los 7 días.",
-    "Caldas, Risaralda y Quindío están en la cola de la principal tras el pico de la semana 50: con lluvia casi diaria el secado se alarga y sube el riesgo de humedad alta y fermentos; exige 10–12% de humedad y revisa el factor en cada entrega.",
-    "En el norte sigue el secado favorable: Pueblo Bello 5 mm y Minca 10 mm con máximas de 28–29 °C para la cosecha de la Sierra Nevada; San Gil (19 mm), Salazar (31 mm) y Viotá (36 mm) reciben lluvias moderadas.",
+    "Del 23 al 29 de diciembre MET Norway concentra la lluvia en el sur: La Unión (Nariño) 111 mm, Popayán 57 mm y Pitalito 57 mm, con lluvia los 7 días; Planadas suma 45 mm.",
+    "En el Eje Cafetero baja la lluvia frente al pronóstico de ayer (Santa Rosa de Cabal 47 mm, Chinchiná 46 mm, Armenia 32 mm), pero sigue cayendo 5–7 de los 7 días: en la cola de la principal el secado se alarga; exige 10–12% de humedad y revisa el factor en cada entrega.",
+    "En el norte sigue el secado favorable: Minca 7 mm y Pueblo Bello 12 mm, con máximas de 28–29 °C, para la cosecha de la Sierra Nevada; San Gil (20 mm), Salazar (38 mm) y Viotá (49 mm) reciben lluvias moderadas.",
     "Cenicafé advierte que con El Niño la broca gana terreno (76.777 ha en vulnerabilidad alta) y aumentan granos negros y averanados: muestrea broca y pasilla en los lotes que compres, sobre todo de zonas bajas y secas.",
     "NOAA (10-dic) mantiene El Niño fuerte a muy fuerte hasta ene–mar 2027 y el IDEAM ve lluvias bajo lo normal hasta febrero: espera grano más pequeño en la traviesa del sur y floraciones de mitaca irregulares en Huila, Tolima y Cauca."
   ],
   "regions": [
     {
       "dept": "Huila",
-      "p7": 40.1,
+      "p7": 56.6,
       "place": "Pitalito",
-      "tmax": 27.3,
-      "tmin": 18.9
+      "tmax": 26.2,
+      "tmin": 18.8
     },
     {
       "dept": "Antioquia",
-      "p7": 23.7,
+      "p7": 32.5,
       "place": "Andes",
-      "tmax": 29.3,
-      "tmin": 19.4
+      "tmax": 29.2,
+      "tmin": 19.0
     },
     {
       "dept": "Tolima",
-      "p7": 68.1,
+      "p7": 45.0,
       "place": "Planadas",
-      "tmax": 28.0,
-      "tmin": 20.2
+      "tmax": 27.7,
+      "tmin": 20.3
     },
     {
       "dept": "Cauca",
-      "p7": 61.6,
+      "p7": 57.1,
       "place": "Popayán",
-      "tmax": 23.5,
-      "tmin": 16.8
+      "tmax": 24.1,
+      "tmin": 16.3
     },
     {
       "dept": "Nariño",
-      "p7": 92.5,
+      "p7": 111.3,
       "place": "La Unión",
-      "tmax": 22.3,
-      "tmin": 16.4
+      "tmax": 22.1,
+      "tmin": 16.3
     },
     {
       "dept": "Caldas",
-      "p7": 60.4,
+      "p7": 45.6,
       "place": "Chinchiná",
-      "tmax": 27.1,
-      "tmin": 18.5
+      "tmax": 28.3,
+      "tmin": 18.3
     },
     {
       "dept": "Quindío",
-      "p7": 70.4,
+      "p7": 31.7,
       "place": "Armenia",
-      "tmax": 24.9,
-      "tmin": 18.0
+      "tmax": 25.3,
+      "tmin": 18.3
     },
     {
       "dept": "Risaralda",
-      "p7": 64.6,
+      "p7": 46.6,
       "place": "Santa Rosa de Cabal",
-      "tmax": 24.7,
+      "tmax": 25.2,
       "tmin": 17.0
     },
     {
       "dept": "Valle del Cauca",
       "p7": 36.3,
       "place": "Sevilla",
-      "tmax": 25.4,
-      "tmin": 16.4
+      "tmax": 26.3,
+      "tmin": 16.0
     },
     {
       "dept": "Cundinamarca",
-      "p7": 35.7,
+      "p7": 48.8,
       "place": "Viotá",
-      "tmax": 29.7,
-      "tmin": 23.1
+      "tmax": 29.4,
+      "tmin": 23.2
     },
     {
       "dept": "Boyacá",
-      "p7": 39.4,
+      "p7": 36.8,
       "place": "Moniquirá",
-      "tmax": 26.5,
-      "tmin": 15.9
+      "tmax": 26.7,
+      "tmin": 15.8
     },
     {
       "dept": "Santander",
-      "p7": 18.6,
+      "p7": 19.7,
       "place": "San Gil",
-      "tmax": 27.5,
-      "tmin": 19.3
+      "tmax": 27.4,
+      "tmin": 19.4
     },
     {
       "dept": "Norte de Santander",
-      "p7": 30.9,
+      "p7": 37.9,
       "place": "Salazar",
-      "tmax": 27.5,
-      "tmin": 19.0
-    },
-    {
-      "dept": "Cesar",
-      "p7": 5.4,
-      "place": "Pueblo Bello",
-      "tmax": 27.8,
+      "tmax": 26.9,
       "tmin": 19.1
     },
     {
+      "dept": "Cesar",
+      "p7": 11.7,
+      "place": "Pueblo Bello",
+      "tmax": 27.8,
+      "tmin": 19.2
+    },
+    {
       "dept": "Magdalena",
-      "p7": 10.3,
+      "p7": 7.4,
       "place": "Minca",
-      "tmax": 28.8,
-      "tmin": 20.7
+      "tmax": 29.1,
+      "tmin": 20.8
     }
   ],
-  "updatedAt": "2026-12-21T11:51:42Z"
+  "updatedAt": "2026-12-22T11:49:56Z"
 }

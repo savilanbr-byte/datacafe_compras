@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "n255",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-22",
+      "source": "Doanh nghiệp Kinh tế xanh",
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-22122026-nhan-xo-72525-dong-london-vuot-2800-a57919.html",
+      "title": "Inventarios de arábica en ICE suben a 467.411 sacos y el robusta vuelve a US$2.812",
+      "summary": "Los certificados al 18 de diciembre son los más altos en siete meses, con 383.118 sacos de Brasil. El lunes el robusta marzo ganó 1,19% y el arábica quedó casi estable en 286,35 ¢/lb; los fondos tienen en robusta la mayor posición vendida neta en más de seis años (36.189 contratos), lo que puede acelerar rebotes."
+    },
+    {
       "id": "n246",
       "scope": "co",
       "regiones": [],
@@ -12,26 +22,57 @@
       "summary": "La conciliación, aprobada la madrugada del 21 de diciembre, retiró el impuesto a la riqueza que habían cuestionado la FNC y la Andi y pasa a sanción presidencial. El gerente de la FNC había pedido además excluir los fertilizantes del impuesto al carbono."
     },
     {
-      "id": "n245",
+      "id": "n250",
       "scope": "co",
-      "regiones": [],
-      "tag": "Insumos",
-      "date": "2026-12-20",
-      "source": "Infobae",
-      "url": "https://www.infobae.com/colombia/2026/12/20/hay-buenas-noticias-para-el-agro-colombiano-por-acuerdo-que-evitaria-el-cobro-de-impuesto-que-viene-en-la-ley-de-rescate-del-gobierno-de-la-espriella/",
-      "title": "MinAgricultura pacta sacar los fertilizantes del nuevo impuesto al carbono",
-      "summary": "El gravamen (artículos 54A y 54B) habría encarecido los fertilizantes hasta 20% desde 2028: un bulto de urea de $130.000 podía llegar a $204.000. El acuerdo con el Congreso evitaría ese alza en los costos de los caficultores, sujeto al texto final de conciliación."
-    },
-    {
-      "id": "n242",
-      "scope": "co",
-      "regiones": [],
       "tag": "Precios",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "source": "Federación Nacional de Cafeteros",
       "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/",
-      "title": "Precio interno sube $30.000 y cierra la semana en $2.185.000 por carga",
-      "summary": "La FNC fijó el viernes 18 la carga de pergamino (factor 94) en $2.185.000, con la Bolsa de Nueva York en 286,30 ¢/lb y una tasa de $3.429; la pasilla se mantiene en $97.920 por carga. El alza de la bolsa compensó la caída del dólar."
+      "title": "Precio interno sube $10.000 y abre la semana en $2.195.000 por carga",
+      "summary": "La FNC fijó el lunes 21 la carga de pergamino (factor 94) en $2.195.000, con Nueva York en 286,35 ¢/lb y una tasa de $3.447; la pasilla sigue en $97.920 por carga. La TRM del martes bajó a $3.405,82, así que el peso fuerte puede restarle al próximo precio si la bolsa no compensa.",
+      "regiones": []
+    },
+    {
+      "id": "n251",
+      "scope": "co",
+      "tag": "Divisas",
+      "date": "2026-12-21",
+      "source": "Semana",
+      "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-barato-asi-cerro-el-precio-de-la-moneda-este-lunes-21-de-diciembre/202656/",
+      "title": "El dólar cae casi $40 y promedia $3.406 tras aprobarse la Ley de Rescate",
+      "summary": "El lunes se negoció entre $3.385 y $3.447, con un promedio de $3.406,11, $39,58 por debajo de la TRM. La TRM del 22 de diciembre quedó en $3.405,82: con la bolsa quieta, un dólar más barato presiona a la baja el precio interno.",
+      "regiones": []
+    },
+    {
+      "id": "n252",
+      "scope": "co",
+      "tag": "Insumos",
+      "date": "2026-12-21",
+      "source": "El Heraldo",
+      "url": "https://www.elheraldo.co/politica/2026/12/21/ley-de-rescate-economico-que-quedo-que-cambio-y-que-se-cayo-tras-la-conciliacion-en-el-congreso/",
+      "title": "Los fertilizantes quedan fuera del impuesto al carbono en el texto final",
+      "summary": "La conciliación limitó el gravamen a productos como hidrógeno, asfálticos y plásticos, y excluyó los fertilizantes que sí estaban en la versión del Senado. También cayó el artículo que acercaba el ACPM a su referencia internacional. Se despeja un alza en costos de finca y transporte; falta la sanción presidencial.",
+      "regiones": []
+    },
+    {
+      "id": "n256",
+      "scope": "mundo",
+      "tag": "Divisas",
+      "date": "2026-12-21",
+      "source": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/",
+      "title": "El dólar cierra estable en Brasil, a R$5,655, y el índice DXY cede a 106,2",
+      "summary": "La sesión tuvo poca liquidez por la Navidad (−0,07%). La encuesta Focus subió su pronóstico de cierre de 2026 de R$5,60 a R$5,68; el miércoles salen el PCE de EE. UU. y el IPCA-15. Un real más débil animaría las ventas brasileñas y pesaría sobre el arábica."
+    },
+    {
+      "id": "n257",
+      "scope": "mundo",
+      "tag": "Insumos",
+      "date": "2026-12-19",
+      "source": "Bichos de Campo",
+      "url": "https://bichosdecampo.com/siguen-cayendo-los-precios-de-los-fertilizantes-ante-una-demanda-apatica-pero-en-fosfatados-los-valores-superan-el-costo-de-reposicion/",
+      "title": "Urea y DAP siguen a la baja en Suramérica por falta de demanda",
+      "summary": "En Argentina la urea granulada se evaluó en US$440–455/t puesta en puerto y el DAP/MAP en US$840–850/t, con primas de unos US$20 sobre Brasil. Si la baja llega a Colombia, y con un peso fuerte, abarataría la fertilización de los cafetales en 2027."
     },
     {
       "id": "n243",
@@ -45,37 +86,6 @@
       "summary": "En una votación dividida (4 a favor, 2 por mantener y 1 por bajar), el emisor elevó la tasa 25 puntos básicos ante una inflación de 6,6% en noviembre y el alza del salario mínimo. Tasas más altas encarecen el crédito para financiar compras y tienden a sostener al peso."
     },
     {
-      "id": "n244",
-      "scope": "co",
-      "regiones": [],
-      "tag": "Divisas",
-      "date": "2026-12-18",
-      "source": "Semana",
-      "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-barato-asi-cerro-el-precio-de-la-divisa-la-tercera-semana-de-diciembre/202658/",
-      "title": "El dólar cierra el viernes en $3.445,91, aun con Moody's en perspectiva negativa",
-      "summary": "El promedio bajó $13,52 frente a la TRM, entre $3.424 y $3.469,95, el mismo día en que Moody's pasó la perspectiva de Colombia a negativa (nota Baa3). La TRM del 19 al 21 de diciembre quedó en $3.445,69: un peso más fuerte resta al precio interno."
-    },
-    {
-      "id": "n248",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-18",
-      "source": "Perfect Daily Grind (Lao Động)",
-      "url": "https://perfectdailygrind.com/2026/12/coffee-news-recap-18-december-2026/",
-      "title": "El robusta tocó mínimos de tres años por la cosecha récord de Vietnam",
-      "summary": "El robusta marzo perdió 7,83% en la semana al 15 de diciembre, hasta US$2.647/t, ante pronósticos de 32–33,2 millones de sacos para Vietnam (StoneX, USDA). El riesgo es que El Niño reduzca las lluvias antes de la floración de febrero–abril."
-    },
-    {
-      "id": "n249",
-      "scope": "mundo",
-      "tag": "Divisas",
-      "date": "2026-12-18",
-      "source": "Diário do Grande ABC",
-      "url": "https://www.dgabc.com.br/Noticia/4375316/dolar-recua-a-rs-5-66-e-termina-a-semana-com-desvalorizacao-de-1-57-",
-      "title": "El real se fortalece: el dólar cae a R$5,66 y pierde 1,57% en la semana",
-      "summary": "El dólar cerró el viernes en R$5,6603 (−0,31%), con menor prima de riesgo fiscal en Brasil, mientras el índice DXY seguía cerca de 106,3. Un real más fuerte reduce el incentivo del productor brasileño a vender, lo que apoya al arábica."
-    },
-    {
       "id": "n247",
       "scope": "mundo",
       "tag": "Producción",
@@ -87,16 +97,6 @@
     },
     {
       "date": "2026-12-17",
-      "id": "n241",
-      "scope": "mundo",
-      "source": "Trading Economics (Sucafina)",
-      "summary": "El contrato marzo cerró en 279,10 ¢/lb (+2,4%) y el viernes opera cerca de 286: Sucafina estima que la cosecha brasileña 2027/28 caerá 11,2% a 66,95 millones de sacos, con el arábica −20% (39,15 millones), por exceso de lluvia en Minas Gerais, podas y bajo rendimiento. Para el comprador en Colombia, el repunte de Nueva York sostiene el precio interno pese al peso fuerte.",
-      "tag": "Mercado",
-      "title": "El arábica sube a máximos de un mes por temor a la próxima cosecha de Brasil",
-      "url": "https://tradingeconomics.com/commodity/coffee"
-    },
-    {
-      "date": "2026-12-17",
       "id": "n237",
       "scope": "mundo",
       "source": "Comunicaffe (USDA)",
@@ -104,6 +104,27 @@
       "tag": "Producción",
       "title": "USDA prevé producción mundial récord de 191,6 millones de sacos en 2026/27",
       "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/"
+    },
+    {
+      "id": "n253",
+      "scope": "co",
+      "tag": "Exportaciones",
+      "date": "2026-12-17",
+      "source": "Federación Nacional de Cafeteros",
+      "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/12/2026-12-14-anuncios.pdf",
+      "title": "Exportadores anuncian 644.296 sacos de café verde para embarcar en diciembre",
+      "summary": "El reporte provisional de la FNC suma los anuncios registrados hasta el 14 de diciembre, en sacos de 70 kg. Sirve para medir cuánta compra de pergamino tienen comprometida los exportadores en el cierre de la cosecha principal.",
+      "regiones": []
+    },
+    {
+      "id": "n258",
+      "scope": "mundo",
+      "tag": "Logística",
+      "date": "2026-12-17",
+      "source": "Drewry",
+      "url": "https://www.drewry.co.uk/supply-chain-advisors/world-container-index-assessed-by-drewry",
+      "title": "Fletes de contenedores suben 6% en la semana, a US$4.609, máximo desde julio",
+      "summary": "El índice WCI de Drewry completó tres alzas seguidas; Shanghái–Róterdam saltó 15% a US$4.869 y Shanghái–Nueva York 4% a US$7.660 por contenedor de 40 pies. Drewry espera más alzas en Asia–Europa; para exportar desde Colombia, conviene cotizar flete y espacio con anticipación."
     },
     {
       "date": "2026-12-16",
@@ -148,6 +169,17 @@
       "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-sobe-2-06-em-nova-york-e-pode-estimular-negocios-no-brasil"
     },
     {
+      "id": "n254",
+      "scope": "co",
+      "tag": "Agricultura",
+      "date": "2026-12-15",
+      "source": "Semana",
+      "url": "https://www.semana.com/economia/macroeconomia/articulo/gobierno-anuncio-que-salario-minimo-aumentara-1010-para-2027-este-es-el-valor-fijado-tras-varios-dias-de-discusion/202619/",
+      "title": "El salario mínimo subirá 10,1% en 2027, a $1.927.746",
+      "summary": "Con el auxilio de transporte ($294.254) el ingreso llega a $2.222.000 desde el 1 de enero. Es una referencia para jornales y nómina de trilla: sube el piso de costos de finca y de compra para la cosecha de 2027.",
+      "regiones": []
+    },
+    {
       "date": "2026-12-14",
       "id": "n232",
       "scope": "mundo",
@@ -169,16 +201,6 @@
     },
     {
       "date": "2026-12-11",
-      "id": "n223",
-      "scope": "mundo",
-      "source": "Comunicaffe (OIC)",
-      "summary": "El robusta creció 12,3% (50,1 M sacos) mientras el arábica cayó 5% (73,8 M); los suaves colombianos bajaron 11%, a 12,24 M sacos, de los que Colombia aportó 11,01 M. El mundo exporta más café barato y Colombia pierde participación.",
-      "tag": "Exportaciones",
-      "title": "La OIC reporta exportaciones récord de café verde: 123,91 millones de sacos en 2025/26",
-      "url": "https://www.comunicaffe.com/ico-report-global-green-coffee-exports-hit-new-record-of-123-91-million-bags-in-2025-26-up-1-3/"
-    },
-    {
-      "date": "2026-12-11",
       "id": "n230",
       "regiones": [
         "huila"
@@ -189,30 +211,7 @@
       "tag": "Producción",
       "title": "Huila produjo 2,57 millones de sacos en 2026, 20,6% del total nacional",
       "url": "https://laultima.com.co/2026/12/11/caficultura-del-huila-enfrenta-nuevos-riesgos-por-impuestos-clima-precios-y-extorsiones/"
-    },
-    {
-      "date": "2026-12-10",
-      "id": "n201",
-      "scope": "mundo",
-      "source": "Drewry",
-      "summary": "El índice WCI de Drewry quedó el 10-dic en US$4.358 por contenedor de 40 pies (+1%); Shanghái–Rotterdam subió 6% y Drewry espera más alzas en Asia–Europa por congestión en puertos europeos. Presión moderada sobre fletes de exportación hacia Europa.",
-      "tag": "Logística",
-      "title": "Fletes de contenedores suben 1% y la ruta Asia–Europa acelera",
-      "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry"
-    },
-    {
-      "date": "2026-12-08",
-      "id": "n215",
-      "regiones": [
-        "caldas"
-      ],
-      "scope": "co",
-      "source": "Revista Flow · Comité de Cafeteros de Caldas",
-      "summary": "El Comité de Caldas ubica el mayor pico de recolección entre el 7 y el 13 de diciembre; las fincas reportan un pago promedio de $1.348 por kilo de cereza y un faltante puntual de 33 recolectores. Es la semana de mayor oferta de pergamino del centro del país.",
-      "tag": "Producción",
-      "title": "Caldas vive esta semana el pico de su cosecha, con recolección pagada a $1.348 por kilo",
-      "url": "https://revistaflow.com/caldas-espera-su-mayor-pico-de-recoleccion-de-cafe-entre-el-7-y-el-13-de-diciembre/"
     }
   ],
-  "updatedAt": "2026-12-21T11:51:42Z"
+  "updatedAt": "2026-12-22T11:49:56Z"
 }
