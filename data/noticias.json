@@ -1,47 +1,56 @@
 {
   "items": [
     {
-      "id": "n255",
+      "id": "n264",
       "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-22",
+      "tag": "Exportaciones",
+      "date": "2026-12-23",
       "source": "Doanh nghiệp Kinh tế xanh",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-22122026-nhan-xo-72525-dong-london-vuot-2800-a57919.html",
-      "title": "Inventarios de arábica en ICE suben a 467.411 sacos y el robusta vuelve a US$2.812",
-      "summary": "Los certificados al 18 de diciembre son los más altos en siete meses, con 383.118 sacos de Brasil. El lunes el robusta marzo ganó 1,19% y el arábica quedó casi estable en 286,35 ¢/lb; los fondos tienen en robusta la mayor posición vendida neta en más de seis años (36.189 contratos), lo que puede acelerar rebotes."
-    },
-    {
-      "id": "n246",
-      "scope": "co",
-      "regiones": [],
-      "tag": "Regulación",
-      "date": "2026-12-21",
-      "source": "Infobae",
-      "url": "https://www.infobae.com/colombia/2026/12/21/congreso-aprobo-la-ley-de-rescate-economico-que-quedo-aprobado-que-cambio-y-que-medidas-se-eliminaron/",
-      "title": "Congreso aprueba la Ley de Rescate Económico sin el impuesto a la riqueza",
-      "summary": "La conciliación, aprobada la madrugada del 21 de diciembre, retiró el impuesto a la riqueza que habían cuestionado la FNC y la Andi y pasa a sanción presidencial. El gerente de la FNC había pedido además excluir los fertilizantes del impuesto al carbono."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-23122026-nhan-xo-73400-dong-london-tang-a57984.html",
+      "title": "Vietnam exporta 18,3% más café hasta noviembre, pero recibe 5,4% menos",
+      "summary": "Embarcó cerca de 1,7 millones de toneladas por US$7.540 millones, a un promedio de US$4.524/t (−20,1%). Los inventarios de robusta en ICE bajaron a 6.113 lotes y los de arábica a 466.751 sacos al 21 de diciembre. La abundancia de robusta barato compite con el arábica en las mezclas."
     },
     {
       "id": "n250",
       "scope": "co",
       "tag": "Precios",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "source": "Federación Nacional de Cafeteros",
       "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/",
-      "title": "Precio interno sube $10.000 y abre la semana en $2.195.000 por carga",
-      "summary": "La FNC fijó el lunes 21 la carga de pergamino (factor 94) en $2.195.000, con Nueva York en 286,35 ¢/lb y una tasa de $3.447; la pasilla sigue en $97.920 por carga. La TRM del martes bajó a $3.405,82, así que el peso fuerte puede restarle al próximo precio si la bolsa no compensa.",
+      "title": "Precio interno baja $25.000 y queda en $2.170.000 por carga",
+      "summary": "La FNC fijó el martes 22 la carga de pergamino (factor 94) en $2.170.000, con Nueva York en 280,40 ¢/lb y una tasa de $3.477; la pasilla sigue en $97.920 por carga. El dólar más caro amortiguó buena parte de la caída de la bolsa; si el peso se recupera sin rebote en Nueva York, el precio cedería más.",
       "regiones": []
     },
     {
-      "id": "n251",
+      "id": "n259",
       "scope": "co",
       "tag": "Divisas",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "source": "Semana",
-      "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-mas-barato-asi-cerro-el-precio-de-la-moneda-este-lunes-21-de-diciembre/202656/",
-      "title": "El dólar cae casi $40 y promedia $3.406 tras aprobarse la Ley de Rescate",
-      "summary": "El lunes se negoció entre $3.385 y $3.447, con un promedio de $3.406,11, $39,58 por debajo de la TRM. La TRM del 22 de diciembre quedó en $3.405,82: con la bolsa quieta, un dólar más barato presiona a la baja el precio interno.",
+      "url": "https://www.semana.com/economia/macroeconomia/articulo/subio-el-dolar-en-colombia-asi-cerro-su-jornada-de-cotizacion-hoy-22-de-diciembre/202633/",
+      "title": "El dólar rebota $67 y promedia $3.473 el martes",
+      "summary": "La divisa se movió entre $3.450 y $3.497,74 y promedió $3.473,33, frente a una TRM de $3.405,82; así, la TRM del 23 de diciembre sube a $3.472,70 y borra la caída del lunes. El mercado espera hoy la inflación PCE de EE. UU.: un dólar más alto sostiene el precio interno en pesos.",
       "regiones": []
+    },
+    {
+      "id": "n260",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-22",
+      "source": "Folha Agrícola (Notícias Agrícolas)",
+      "url": "https://folhaagricola.com.br/2026/12/22/cafe-arabica-recua-mais-de-2-em-ny-com-avanco-dos-estoques-enquanto-robusta-sobe-em-londres/",
+      "title": "El arábica cae 2,1% a 280,40 ¢/lb por los inventarios y el robusta sube a US$2.840",
+      "summary": "El contrato marzo tocó máximos de siete semanas por las lluvias escasas en Minas Gerais, pero cerró 5,95 centavos abajo ante el aumento de los certificados. StoneX proyecta un superávit mundial de 5,8 millones de sacos en 2027, tras 13,9 millones en 2026. Brasil había vendido el 61% de su arábica 2026/27 al 9 de diciembre, contra 76% un año antes: queda oferta por salir."
+    },
+    {
+      "id": "n261",
+      "scope": "mundo",
+      "tag": "Divisas",
+      "date": "2026-12-22",
+      "source": "Reuters (vía Investing.com)",
+      "url": "https://br.investing.com/news/forex-news/dolar-fecha-estavel-ante-o-real-com-exterior-e-inflacao-no-foco-2160001",
+      "title": "El dólar cierra quieto en Brasil, a R$5,655, con la Fed en la mira",
+      "summary": "El índice DXY quedó en 106,12 en una sesión de poco volumen. El mercado asigna 82,7% de probabilidad a otra alza de la Reserva Federal en enero y espera el PCE de EE. UU. y el IPCA-15 de Brasil. Tasas más altas en EE. UU. fortalecen el dólar, lo que apoya el precio en pesos pero presiona la bolsa."
     },
     {
       "id": "n252",
@@ -55,16 +64,6 @@
       "regiones": []
     },
     {
-      "id": "n256",
-      "scope": "mundo",
-      "tag": "Divisas",
-      "date": "2026-12-21",
-      "source": "InfoMoney",
-      "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/",
-      "title": "El dólar cierra estable en Brasil, a R$5,655, y el índice DXY cede a 106,2",
-      "summary": "La sesión tuvo poca liquidez por la Navidad (−0,07%). La encuesta Focus subió su pronóstico de cierre de 2026 de R$5,60 a R$5,68; el miércoles salen el PCE de EE. UU. y el IPCA-15. Un real más débil animaría las ventas brasileñas y pesaría sobre el arábica."
-    },
-    {
       "id": "n257",
       "scope": "mundo",
       "tag": "Insumos",
@@ -73,6 +72,20 @@
       "url": "https://bichosdecampo.com/siguen-cayendo-los-precios-de-los-fertilizantes-ante-una-demanda-apatica-pero-en-fosfatados-los-valores-superan-el-costo-de-reposicion/",
       "title": "Urea y DAP siguen a la baja en Suramérica por falta de demanda",
       "summary": "En Argentina la urea granulada se evaluó en US$440–455/t puesta en puerto y el DAP/MAP en US$840–850/t, con primas de unos US$20 sobre Brasil. Si la baja llega a Colombia, y con un peso fuerte, abarataría la fertilización de los cafetales en 2027."
+    },
+    {
+      "id": "n262",
+      "scope": "co",
+      "tag": "Logística",
+      "date": "2026-12-19",
+      "source": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/el-mapa-de-las-mas-de-185-acciones-terroristas-que-paralizan-la-via-panamericana-en-2026-van-mas-de-690-cierres-en-un-poco-mas-de-tres-anos-3610601",
+      "title": "Retén armado y quema de un camión frenan la Panamericana entre Cauca y Nariño",
+      "summary": "El 18 de diciembre hombres armados cerraron el tramo Mojarras–El Remolino; el sábado 19 el paso seguía restringido. Colfecar cuenta más de 185 hechos violentos en esa vía en 2026 y 37 camiones de carga incinerados. Para compras en Nariño y sur del Cauca, confirma el estado de la vía y prevé demoras y seguros más costosos.",
+      "regiones": [
+        "cauca",
+        "narino"
+      ]
     },
     {
       "id": "n243",
@@ -128,16 +141,6 @@
     },
     {
       "date": "2026-12-16",
-      "id": "n235",
-      "scope": "mundo",
-      "source": "Reuters (vía TipRanks) · ADMIS",
-      "summary": "StoneX subió su estimado de excedente cafetero de 2026 desde 10 millones de sacos, mientras los inventarios certificados de arábica llegaron a 441.219 sacos el 15 de diciembre, máximo desde mayo. El arábica marzo bajó 0,9% el miércoles y la robusta tocó mínimo de tres años (US$2.564/t) el martes.",
-      "tag": "Mercado",
-      "title": "StoneX eleva a 13,9 millones de sacos el superávit mundial y los inventarios ICE suben a 441.219",
-      "url": "https://www.tipranks.com/news/the-fly-commod/stonex-lifts-forecast-for-global-coffee-surplus"
-    },
-    {
-      "date": "2026-12-16",
       "id": "n236",
       "regiones": [],
       "scope": "co",
@@ -180,6 +183,17 @@
       "regiones": []
     },
     {
+      "id": "n263",
+      "scope": "co",
+      "tag": "Mercado",
+      "date": "2026-12-15",
+      "source": "Federación Nacional de Cafeteros",
+      "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/12/Noticias-Semanales-Semana-50.pdf",
+      "title": "FNC: la cosecha principal casi termina y los productores empiezan a retener café",
+      "summary": "El boletín de la semana del 7 al 11 de diciembre reporta un diferencial preliminar de 75 ¢/lb (71 la semana previa y 22,6 un año atrás) y un precio exdock de 336,79 ¢/lb. Con menos grano por salir y vendedores que esperan mejores precios, conseguir volumen puede exigir pagar más prima.",
+      "regiones": []
+    },
+    {
       "date": "2026-12-14",
       "id": "n232",
       "scope": "mundo",
@@ -198,20 +212,7 @@
       "tag": "Producción",
       "title": "Honduras prevé exportar menos café por El Niño, más roya y grano vano",
       "url": "https://www.infobae.com/honduras/2026/12/13/honduras-preve-una-caida-en-las-exportaciones-de-cafe-por-efectos-de-el-nino/"
-    },
-    {
-      "date": "2026-12-11",
-      "id": "n230",
-      "regiones": [
-        "huila"
-      ],
-      "scope": "co",
-      "source": "La Última",
-      "summary": "Con datos de la FNC citados en la Asamblea, el departamento suma 118.623 hectáreas productivas y 21,6 sacos por hectárea; se alertó por extorsiones a caficultores (60 denuncias en el año) y por un posible El Niño que afectaría floraciones y calidad.",
-      "tag": "Producción",
-      "title": "Huila produjo 2,57 millones de sacos en 2026, 20,6% del total nacional",
-      "url": "https://laultima.com.co/2026/12/11/caficultura-del-huila-enfrenta-nuevos-riesgos-por-impuestos-clima-precios-y-extorsiones/"
     }
   ],
-  "updatedAt": "2026-12-22T11:49:56Z"
+  "updatedAt": "2026-12-23T11:49:41Z"
 }
