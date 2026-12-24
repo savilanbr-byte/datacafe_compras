@@ -1,6 +1,80 @@
 {
   "items": [
     {
+      "id": "n266",
+      "scope": "mundo",
+      "tag": "Precios",
+      "date": "2026-12-24",
+      "source": "Doanh nghiệp Kinh tế xanh",
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-24122026-nhan-xo-73775-dong-london-tang-a58045.html",
+      "title": "El arábica se dispara 5,4% a 295,45 ¢/lb por el tiempo seco y caluroso en Brasil",
+      "summary": "El contrato marzo ganó 15,05 centavos el miércoles 23, ayudado también por recompras de posiciones cortas y un real más fuerte. El robusta marzo subió solo 0,6%, a US$2.857/t, con la cosecha de Vietnam avanzando; allí los fondos acumulaban 36.189 contratos netos vendidos al 15 de diciembre. Un pronóstico de lluvia en Brasil podría devolver parte del alza."
+    },
+    {
+      "id": "n250",
+      "scope": "co",
+      "tag": "Precios",
+      "date": "2026-12-23",
+      "source": "Federación Nacional de Cafeteros",
+      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/",
+      "title": "Precio interno salta $70.000 y queda en $2.240.000 por carga",
+      "summary": "La FNC fijó el miércoles 23 la carga de pergamino (factor 94) en $2.240.000, con Nueva York en 295,45 ¢/lb y una tasa de $3.419,50; la pasilla sigue en $97.920 por carga. El alza de la bolsa pesó más que la caída del dólar: para compras de fin de año, revisa tus precios de compra y cubre las ventas ya fijadas.",
+      "regiones": []
+    },
+    {
+      "id": "n265",
+      "scope": "co",
+      "tag": "Divisas",
+      "date": "2026-12-23",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/colombia/2026/12/23/precio-del-dolar-hoy-en-colombia-cotizacion-de-cierre-del-23-de-diciembre/",
+      "title": "El dólar cede $22 y promedia $3.450,85 antes de Navidad",
+      "summary": "Se movió entre $3.411,70 y $3.500, frente a una TRM de $3.472,70. La inflación PCE de EE. UU. quedó en 3,8% anual (3,4% la subyacente), lo que mantiene viva otra alza de la Fed en enero. La encuesta de Fedesarrollo ve el dólar en $3.450 al cierre de diciembre y $3.475 en marzo: poco impulso cambiario para el precio interno.",
+      "regiones": []
+    },
+    {
+      "id": "n267",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-23",
+      "source": "Safras & Mercado",
+      "url": "https://safras.com.br/mercado-brasileiro-de-cafe-deve-ter-dia-de-precos-mais-altos-5",
+      "title": "Los inventarios certificados de arábica caen 16.044 sacos en un día",
+      "summary": "ICE reportó 450.707 sacos al 22 de diciembre. En Brasil el comercio físico iba lento por la Navidad, y Safras esperaba que la subida de Nueva York animara a los productores a vender más. Más ventas brasileñas limitarían el repunte que hoy favorece al precio colombiano."
+    },
+    {
+      "id": "n269",
+      "scope": "co",
+      "tag": "Regulación",
+      "date": "2026-12-23",
+      "source": "El Tiempo",
+      "url": "https://www.eltiempo.com/economia/federacion-nacional-de-cafeteros-activa-herramientas-para-exportadores-ante-las-nuevas-reglas-de-europa-contra-la-deforestacion-3611628",
+      "title": "La FNC abre plataformas gratuitas para que los exportadores cumplan el EUDR",
+      "summary": "El sistema SICA reúne datos georreferenciados de más de 662.000 fincas y 2 millones de lotes. Las empresas medianas y grandes deben cumplir desde el 30 de diciembre; las micro y pequeñas, desde el 30 de junio de 2027. Si vendes a Europa, pide ya la ubicación de las fincas y la autorización de datos de tus proveedores.",
+      "regiones": []
+    },
+    {
+      "id": "n270",
+      "scope": "co",
+      "tag": "Mercado",
+      "date": "2026-12-23",
+      "source": "Federación Nacional de Cafeteros",
+      "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/12/Noticias-Semanales-Semana-51.pdf",
+      "title": "FNC: el diferencial sigue en 75 ¢/lb y el precio interno promedia $2.156.429",
+      "summary": "En la semana del 14 al 18 de diciembre el precio promedio subió 0,4%, pero está 19,4% por debajo del de hace un año; el exdock fue de 339,26 ¢/lb. El diferencial, preliminar, triplica los 22,6 ¢/lb de un año atrás: el origen colombiano sigue caro frente a la bolsa. De los certificados en ICE, 432.180 sacos aún no tienen toda la documentación del EUDR.",
+      "regiones": []
+    },
+    {
+      "id": "n268",
+      "scope": "mundo",
+      "tag": "Divisas",
+      "date": "2026-12-23",
+      "source": "Região em Destaque",
+      "url": "https://regiaoemdestake.com.br/dolar-bolsa-fechamento-23-dezembro-2026/",
+      "title": "El dólar baja 0,1% en Brasil, a R$5,648, con el nuevo equipo económico",
+      "summary": "La moneda cede 0,22% en la semana, aunque sube 1,43% en diciembre. La inflación IPCA-15 se aceleró a 0,67% en el mes, desde 0,22%. Un real más firme desanima las ventas del caficultor brasileño y da soporte a Nueva York."
+    },
+    {
       "id": "n264",
       "scope": "mundo",
       "tag": "Exportaciones",
@@ -9,48 +83,6 @@
       "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-23122026-nhan-xo-73400-dong-london-tang-a57984.html",
       "title": "Vietnam exporta 18,3% más café hasta noviembre, pero recibe 5,4% menos",
       "summary": "Embarcó cerca de 1,7 millones de toneladas por US$7.540 millones, a un promedio de US$4.524/t (−20,1%). Los inventarios de robusta en ICE bajaron a 6.113 lotes y los de arábica a 466.751 sacos al 21 de diciembre. La abundancia de robusta barato compite con el arábica en las mezclas."
-    },
-    {
-      "id": "n250",
-      "scope": "co",
-      "tag": "Precios",
-      "date": "2026-12-22",
-      "source": "Federación Nacional de Cafeteros",
-      "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/",
-      "title": "Precio interno baja $25.000 y queda en $2.170.000 por carga",
-      "summary": "La FNC fijó el martes 22 la carga de pergamino (factor 94) en $2.170.000, con Nueva York en 280,40 ¢/lb y una tasa de $3.477; la pasilla sigue en $97.920 por carga. El dólar más caro amortiguó buena parte de la caída de la bolsa; si el peso se recupera sin rebote en Nueva York, el precio cedería más.",
-      "regiones": []
-    },
-    {
-      "id": "n259",
-      "scope": "co",
-      "tag": "Divisas",
-      "date": "2026-12-22",
-      "source": "Semana",
-      "url": "https://www.semana.com/economia/macroeconomia/articulo/subio-el-dolar-en-colombia-asi-cerro-su-jornada-de-cotizacion-hoy-22-de-diciembre/202633/",
-      "title": "El dólar rebota $67 y promedia $3.473 el martes",
-      "summary": "La divisa se movió entre $3.450 y $3.497,74 y promedió $3.473,33, frente a una TRM de $3.405,82; así, la TRM del 23 de diciembre sube a $3.472,70 y borra la caída del lunes. El mercado espera hoy la inflación PCE de EE. UU.: un dólar más alto sostiene el precio interno en pesos.",
-      "regiones": []
-    },
-    {
-      "id": "n260",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-22",
-      "source": "Folha Agrícola (Notícias Agrícolas)",
-      "url": "https://folhaagricola.com.br/2026/12/22/cafe-arabica-recua-mais-de-2-em-ny-com-avanco-dos-estoques-enquanto-robusta-sobe-em-londres/",
-      "title": "El arábica cae 2,1% a 280,40 ¢/lb por los inventarios y el robusta sube a US$2.840",
-      "summary": "El contrato marzo tocó máximos de siete semanas por las lluvias escasas en Minas Gerais, pero cerró 5,95 centavos abajo ante el aumento de los certificados. StoneX proyecta un superávit mundial de 5,8 millones de sacos en 2027, tras 13,9 millones en 2026. Brasil había vendido el 61% de su arábica 2026/27 al 9 de diciembre, contra 76% un año antes: queda oferta por salir."
-    },
-    {
-      "id": "n261",
-      "scope": "mundo",
-      "tag": "Divisas",
-      "date": "2026-12-22",
-      "source": "Reuters (vía Investing.com)",
-      "url": "https://br.investing.com/news/forex-news/dolar-fecha-estavel-ante-o-real-com-exterior-e-inflacao-no-foco-2160001",
-      "title": "El dólar cierra quieto en Brasil, a R$5,655, con la Fed en la mira",
-      "summary": "El índice DXY quedó en 106,12 en una sesión de poco volumen. El mercado asigna 82,7% de probabilidad a otra alza de la Reserva Federal en enero y espera el PCE de EE. UU. y el IPCA-15 de Brasil. Tasas más altas en EE. UU. fortalecen el dólar, lo que apoya el precio en pesos pero presiona la bolsa."
     },
     {
       "id": "n252",
@@ -62,16 +94,6 @@
       "title": "Los fertilizantes quedan fuera del impuesto al carbono en el texto final",
       "summary": "La conciliación limitó el gravamen a productos como hidrógeno, asfálticos y plásticos, y excluyó los fertilizantes que sí estaban en la versión del Senado. También cayó el artículo que acercaba el ACPM a su referencia internacional. Se despeja un alza en costos de finca y transporte; falta la sanción presidencial.",
       "regiones": []
-    },
-    {
-      "id": "n257",
-      "scope": "mundo",
-      "tag": "Insumos",
-      "date": "2026-12-19",
-      "source": "Bichos de Campo",
-      "url": "https://bichosdecampo.com/siguen-cayendo-los-precios-de-los-fertilizantes-ante-una-demanda-apatica-pero-en-fosfatados-los-valores-superan-el-costo-de-reposicion/",
-      "title": "Urea y DAP siguen a la baja en Suramérica por falta de demanda",
-      "summary": "En Argentina la urea granulada se evaluó en US$440–455/t puesta en puerto y el DAP/MAP en US$840–850/t, con primas de unos US$20 sobre Brasil. Si la baja llega a Colombia, y con un peso fuerte, abarataría la fertilización de los cafetales en 2027."
     },
     {
       "id": "n262",
@@ -162,16 +184,6 @@
       "url": "https://diariolalibertad.com/2026/12/15/cenicafe-advierte-sobre-los-efectos-de-el-nino-en-los-cultivos-de-cafe-y-entrega-recomendaciones-para-2026/"
     },
     {
-      "date": "2026-12-15",
-      "id": "n231",
-      "scope": "mundo",
-      "source": "Portal do Agronegócio (Secex)",
-      "summary": "En los primeros nueve días hábiles de diciembre Brasil exportó 1,77 millones de sacos (promedio diario +23,6% frente a diciembre de 2025) a un precio medio de US$340,83 por saco, 22,3% menos. La mayor oferta brasileña sigue presionando los diferenciales de los suaves colombianos.",
-      "tag": "Exportaciones",
-      "title": "Brasil embarca café a un ritmo 23,6% mayor en diciembre, pero a precios 22% más bajos",
-      "url": "https://portaldoagronegocio.com.br/agricultura/cafe/noticias/cafe-arabica-sobe-2-06-em-nova-york-e-pode-estimular-negocios-no-brasil"
-    },
-    {
       "id": "n254",
       "scope": "co",
       "tag": "Agricultura",
@@ -183,14 +195,14 @@
       "regiones": []
     },
     {
-      "id": "n263",
+      "id": "n271",
       "scope": "co",
-      "tag": "Mercado",
-      "date": "2026-12-15",
+      "tag": "Producción",
+      "date": "2026-12-14",
       "source": "Federación Nacional de Cafeteros",
-      "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/12/Noticias-Semanales-Semana-50.pdf",
-      "title": "FNC: la cosecha principal casi termina y los productores empiezan a retener café",
-      "summary": "El boletín de la semana del 7 al 11 de diciembre reporta un diferencial preliminar de 75 ¢/lb (71 la semana previa y 22,6 un año atrás) y un precio exdock de 336,79 ¢/lb. Con menos grano por salir y vendedores que esperan mejores precios, conseguir volumen puede exigir pagar más prima.",
+      "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/12/11.-Informe-mensual-Noviembre-2026-p.pdf",
+      "title": "Inventarios de café en Colombia bajan 5,4% en noviembre, a 1,07 millones de sacos",
+      "summary": "El informe mensual de la FNC cifra la producción de noviembre en 1,10 millones de sacos (−13,2%) y el valor de la cosecha en $1,49 billones (−37,9%). Las importaciones suman 1,64 millones de sacos en 12 meses (+48,6%). La oferta local sigue ajustada, a la espera del café de la cosecha de fin de año.",
       "regiones": []
     },
     {
@@ -202,17 +214,7 @@
       "tag": "Regulación",
       "title": "El reglamento europeo antideforestación (EUDR) entra en vigor el 30 de diciembre",
       "url": "https://kelo.com/2026/12/14/explainer-what-is-europes-anti-deforestation-law-and-how-will-it-affect-coffee-and-cocoa/"
-    },
-    {
-      "date": "2026-12-13",
-      "id": "n224",
-      "scope": "mundo",
-      "source": "Infobae",
-      "summary": "El ministro de Agricultura, Moisés Molina, espera una cosecha algo menor que la anterior (unos 7,7 M de quintales y US$2.200 M en divisas), con reportes de grano vano. Menos oferta de lavados centroamericanos puede sostener los diferenciales de los suaves colombianos.",
-      "tag": "Producción",
-      "title": "Honduras prevé exportar menos café por El Niño, más roya y grano vano",
-      "url": "https://www.infobae.com/honduras/2026/12/13/honduras-preve-una-caida-en-las-exportaciones-de-cafe-por-efectos-de-el-nino/"
     }
   ],
-  "updatedAt": "2026-12-23T11:49:41Z"
+  "updatedAt": "2026-12-24T11:49:38Z"
 }
