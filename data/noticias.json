@@ -1,46 +1,71 @@
 {
   "items": [
     {
-      "id": "n266",
+      "id": "n272",
       "scope": "mundo",
       "tag": "Precios",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "source": "Doanh nghiệp Kinh tế xanh",
-      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-24122026-nhan-xo-73775-dong-london-tang-a58045.html",
-      "title": "El arábica se dispara 5,4% a 295,45 ¢/lb por el tiempo seco y caluroso en Brasil",
-      "summary": "El contrato marzo ganó 15,05 centavos el miércoles 23, ayudado también por recompras de posiciones cortas y un real más fuerte. El robusta marzo subió solo 0,6%, a US$2.857/t, con la cosecha de Vietnam avanzando; allí los fondos acumulaban 36.189 contratos netos vendidos al 15 de diciembre. Un pronóstico de lluvia en Brasil podría devolver parte del alza."
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-ca-phe-hom-nay-25122026-nhan-xo-74025-dong-london-2889-a58101.html",
+      "title": "El arábica cede a 293,15 ¢/lb tras tocar máximo de ocho semanas; el robusta sube a US$2.889",
+      "summary": "El jueves 24 Nueva York perdió 2,30 centavos después de llegar a 297,50, y Londres ganó 1,1% en una sesión corta. Las bolsas no operan el 25 y Londres reabriría el martes 29. Con poca liquidez, los precios pueden moverse con fuerza al regreso: deja definidos tus niveles de cobertura."
+    },
+    {
+      "id": "n274",
+      "scope": "mundo",
+      "tag": "Mercado",
+      "date": "2026-12-25",
+      "source": "Startup Fortune",
+      "url": "https://startupfortune.com/coffee-prices-jump-5-as-a-dry-brazil-forecast-overshadows-a-record-crop/",
+      "title": "Sur de Minas seguiría casi sin lluvia hasta el 4 de enero y los fondos comprarían más café",
+      "summary": "El pronóstico anticipa más de 33 °C en la principal zona arábica de Brasil. Sucafina calcula entre 8.000 y 11.000 contratos de compras extra por el ajuste anual de los fondos índice. Los inventarios certificados de arábica quedaron en 450.415 sacos el 23 de diciembre. Son apoyos de corto plazo para la bolsa, frente a una cosecha mundial récord."
     },
     {
       "id": "n250",
       "scope": "co",
       "tag": "Precios",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "Federación Nacional de Cafeteros",
       "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/",
-      "title": "Precio interno salta $70.000 y queda en $2.240.000 por carga",
-      "summary": "La FNC fijó el miércoles 23 la carga de pergamino (factor 94) en $2.240.000, con Nueva York en 295,45 ¢/lb y una tasa de $3.419,50; la pasilla sigue en $97.920 por carga. El alza de la bolsa pesó más que la caída del dólar: para compras de fin de año, revisa tus precios de compra y cubre las ventas ya fijadas.",
+      "title": "Precio interno baja $32.000 y queda en $2.208.000 por carga",
+      "summary": "La FNC fijó el jueves 24 la carga de pergamino (factor 94) en $2.208.000, frente a $2.240.000 del miércoles, con Nueva York en 293,15 ¢/lb y una tasa de $3.395; la pasilla sigue en $97.920 por carga. Bajaron a la vez la bolsa y el dólar: si compraste al precio del 23, revisa el margen antes de fijar.",
       "regiones": []
     },
     {
-      "id": "n265",
+      "id": "n273",
       "scope": "co",
       "tag": "Divisas",
-      "date": "2026-12-23",
-      "source": "Infobae",
-      "url": "https://www.infobae.com/colombia/2026/12/23/precio-del-dolar-hoy-en-colombia-cotizacion-de-cierre-del-23-de-diciembre/",
-      "title": "El dólar cede $22 y promedia $3.450,85 antes de Navidad",
-      "summary": "Se movió entre $3.411,70 y $3.500, frente a una TRM de $3.472,70. La inflación PCE de EE. UU. quedó en 3,8% anual (3,4% la subyacente), lo que mantiene viva otra alza de la Fed en enero. La encuesta de Fedesarrollo ve el dólar en $3.450 al cierre de diciembre y $3.475 en marzo: poco impulso cambiario para el precio interno.",
+      "date": "2026-12-24",
+      "source": "La FM",
+      "url": "https://www.lafm.com.co/economia/dolar-cierre-hoy-24-de-diceimbre-de-2026-navidad-divisa-421259",
+      "title": "El dólar cierra en $3.395 antes de Navidad, 8,2% por debajo de hace un año",
+      "summary": "El promedio del jueves 24 fue de $3.386,94, con un rango de $3.375,50 a $3.405, por debajo de la TRM de ese día ($3.450,90). La tasa del Banco de la República en 12,5% favorece al peso. Un dólar más barato le resta al precio interno aunque la bolsa se sostenga.",
       "regiones": []
     },
     {
-      "id": "n267",
-      "scope": "mundo",
-      "tag": "Mercado",
-      "date": "2026-12-23",
-      "source": "Safras & Mercado",
-      "url": "https://safras.com.br/mercado-brasileiro-de-cafe-deve-ter-dia-de-precos-mais-altos-5",
-      "title": "Los inventarios certificados de arábica caen 16.044 sacos en un día",
-      "summary": "ICE reportó 450.707 sacos al 22 de diciembre. En Brasil el comercio físico iba lento por la Navidad, y Safras esperaba que la subida de Nueva York animara a los productores a vender más. Más ventas brasileñas limitarían el repunte que hoy favorece al precio colombiano."
+      "id": "n276",
+      "scope": "co",
+      "tag": "Divisas",
+      "date": "2026-12-24",
+      "source": "Portafolio",
+      "url": "https://portafolio.co/economia/como-terminara-el-dolar-en-colombia-en-2026-estas-son-las-proyecciones-de-los-analistas-para-el-cierre-del-ano-508995",
+      "title": "Analistas difieren sobre el dólar de 2027: de $3.400 en promedio a $3.698 al cierre",
+      "summary": "Corficolombiana proyecta $3.698 para el cierre de 2027 y Deloitte $3.690, por un dólar global más fuerte y petróleo más barato; Grupo Cibest espera un promedio anual de $3.400. Con una brecha tan amplia, conviene no apostar a una sola tasa al fijar compras de 2027.",
+      "regiones": []
+    },
+    {
+      "id": "n275",
+      "scope": "co",
+      "tag": "Logística",
+      "date": "2026-12-24",
+      "source": "Minuto30",
+      "url": "https://www.minuto30.com/panamericana-78-explosivos-10-cilindros-patia-reapertura/2466293/",
+      "title": "Reabren la Panamericana en Patía tras destruir 78 explosivos hallados en un furgón",
+      "summary": "El hallazgo en el km 29+600, sector La Reina (Cauca), cerró la vía más de ocho horas el miércoles 23 y unas cuatro el jueves 24. Es un paso clave entre Popayán y Pasto: para recoger café de Nariño y el sur del Cauca, confirma el estado de la vía y deja margen en las entregas.",
+      "regiones": [
+        "cauca",
+        "narino"
+      ]
     },
     {
       "id": "n269",
@@ -96,20 +121,6 @@
       "regiones": []
     },
     {
-      "id": "n262",
-      "scope": "co",
-      "tag": "Logística",
-      "date": "2026-12-19",
-      "source": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/cali/el-mapa-de-las-mas-de-185-acciones-terroristas-que-paralizan-la-via-panamericana-en-2026-van-mas-de-690-cierres-en-un-poco-mas-de-tres-anos-3610601",
-      "title": "Retén armado y quema de un camión frenan la Panamericana entre Cauca y Nariño",
-      "summary": "El 18 de diciembre hombres armados cerraron el tramo Mojarras–El Remolino; el sábado 19 el paso seguía restringido. Colfecar cuenta más de 185 hechos violentos en esa vía en 2026 y 37 camiones de carga incinerados. Para compras en Nariño y sur del Cauca, confirma el estado de la vía y prevé demoras y seguros más costosos.",
-      "regiones": [
-        "cauca",
-        "narino"
-      ]
-    },
-    {
       "id": "n243",
       "scope": "co",
       "regiones": [],
@@ -119,6 +130,16 @@
       "url": "https://www.elcolombiano.com/negocios/aumento-tasa-de-interes-banco-de-la-republica-diciembre-DF45044744",
       "title": "Banco de la República sube la tasa al 12,5% por el repunte de la inflación",
       "summary": "En una votación dividida (4 a favor, 2 por mantener y 1 por bajar), el emisor elevó la tasa 25 puntos básicos ante una inflación de 6,6% en noviembre y el alza del salario mínimo. Tasas más altas encarecen el crédito para financiar compras y tienden a sostener al peso."
+    },
+    {
+      "id": "n277",
+      "scope": "mundo",
+      "tag": "Exportaciones",
+      "date": "2026-12-18",
+      "source": "Daily Coffee News",
+      "url": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
+      "title": "El mundo exportó un récord de 123,9 millones de sacos, pero los suaves colombianos cayeron 11%",
+      "summary": "Según la OIC, en 2025/26 el robusta creció 12,3%, hasta 50,1 millones de sacos, y el arábica bajó cerca de 5%. La producción superó al consumo (183,6 contra 180,6 millones), primer superávit en cinco años. La escasez de suaves colombianos ayuda a explicar el diferencial alto de nuestro café."
     },
     {
       "id": "n247",
@@ -193,28 +214,7 @@
       "title": "El salario mínimo subirá 10,1% en 2027, a $1.927.746",
       "summary": "Con el auxilio de transporte ($294.254) el ingreso llega a $2.222.000 desde el 1 de enero. Es una referencia para jornales y nómina de trilla: sube el piso de costos de finca y de compra para la cosecha de 2027.",
       "regiones": []
-    },
-    {
-      "id": "n271",
-      "scope": "co",
-      "tag": "Producción",
-      "date": "2026-12-14",
-      "source": "Federación Nacional de Cafeteros",
-      "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/12/11.-Informe-mensual-Noviembre-2026-p.pdf",
-      "title": "Inventarios de café en Colombia bajan 5,4% en noviembre, a 1,07 millones de sacos",
-      "summary": "El informe mensual de la FNC cifra la producción de noviembre en 1,10 millones de sacos (−13,2%) y el valor de la cosecha en $1,49 billones (−37,9%). Las importaciones suman 1,64 millones de sacos en 12 meses (+48,6%). La oferta local sigue ajustada, a la espera del café de la cosecha de fin de año.",
-      "regiones": []
-    },
-    {
-      "date": "2026-12-14",
-      "id": "n232",
-      "scope": "mundo",
-      "source": "Reuters (vía KELO)",
-      "summary": "Desde el 30 de diciembre las empresas deberán rastrear el café hasta la parcela y demostrar que no hubo deforestación después de 2020; la UE compra cerca del 40% del café mundial y en Europa está ~90% de los inventarios ICE. Tostadores y traders adelantaron embarques, lo que podría frenar alzas de precio; para exportar desde Colombia la georreferenciación de fincas pasa a ser obligatoria.",
-      "tag": "Regulación",
-      "title": "El reglamento europeo antideforestación (EUDR) entra en vigor el 30 de diciembre",
-      "url": "https://kelo.com/2026/12/14/explainer-what-is-europes-anti-deforestation-law-and-how-will-it-affect-coffee-and-cocoa/"
     }
   ],
-  "updatedAt": "2026-12-24T11:49:38Z"
+  "updatedAt": "2026-12-25T11:49:21Z"
 }

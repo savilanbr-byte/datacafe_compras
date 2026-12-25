@@ -1,18 +1,18 @@
 {
   "curve": {
-    "asOf": "2026-12-23",
+    "asOf": "2026-12-24",
     "points": [
       {
         "contract": "Mar-27",
-        "value": 295.45
+        "value": 293.15
       },
       {
         "contract": "May-27",
-        "value": 285.7
+        "value": 285.0
       },
       {
         "contract": "Jul-27",
-        "value": 279.3
+        "value": 279.2
       },
       {
         "contract": "Sep-27",
@@ -25,10 +25,10 @@
     ]
   },
   "fncRef": {
-    "asOf": "2026-12-23",
-    "kc": 295.45,
+    "asOf": "2026-12-24",
+    "kc": 293.15,
     "pasillaCOP": 97920,
-    "trm": 3419.5
+    "trm": 3395
   },
   "items": {
     "anuncios": {
@@ -41,15 +41,15 @@
       "note": "644.296 sacos de 70 kg de café verde anunciados para embarque en diciembre, registrados hasta el 14-dic (provisional)."
     },
     "brl": {
-      "asOf": "2026-12-23",
-      "change": -0.025,
+      "asOf": "2026-12-24",
+      "change": -0.003,
       "chgDec": 3,
       "dec": 3,
       "label": "Real brasileño",
       "source": "BCE · Frankfurter",
       "unit": "BRL/USD",
       "url": "https://frankfurter.dev",
-      "value": 5.652
+      "value": 5.649
     },
     "cot": {
       "asOf": "2026-12-21",
@@ -74,100 +74,100 @@
       "value": 11.85
     },
     "fnc": {
-      "asOf": "2026-12-23",
-      "change": 70000,
+      "asOf": "2026-12-24",
+      "change": -32000,
       "dec": 0,
       "label": "Precio interno FNC",
       "note": "Carga de 125 kg pergamino seco, factor 94",
       "source": "FNC",
       "unit": "COP/carga",
       "url": "https://federaciondecafeteros.org/estadisticas-cafeteras/",
-      "value": 2240000
+      "value": 2208000
     },
     "icestocks": {
-      "asOf": "2026-12-22",
-      "change": -16044,
+      "asOf": "2026-12-23",
+      "change": -292,
       "dec": 0,
       "label": "Inventarios certificados ICE",
-      "note": "450.707 sacos al martes 22-dic (−16.044 frente al día anterior); el 18-dic habían tocado 467.411, máximo en siete meses.",
-      "source": "ICE · Safras & Mercado",
+      "note": "450.415 sacos al miércoles 23-dic (−292 frente al día anterior); el 18-dic habían tocado 467.411, máximo en siete meses.",
+      "source": "ICE · ADM Investor Services (Startup Fortune)",
       "unit": "sacos",
-      "url": "https://safras.com.br/mercado-brasileiro-de-cafe-deve-ter-dia-de-precos-mais-altos-5",
-      "value": 450707
+      "url": "https://startupfortune.com/coffee-prices-jump-5-as-a-dry-brazil-forecast-overshadows-a-record-crop/",
+      "value": 450415
     },
     "icoComp": {
-      "asOf": "2026-12-22",
-      "change": -3,
-      "changePct": -1.35,
+      "asOf": "2026-12-23",
+      "change": 9,
+      "changePct": 3.51,
       "dec": 0,
       "label": "Indicador compuesto OIC",
       "source": "OIC · La República",
       "unit": "¢/lb",
       "url": "https://www.larepublica.co/indicadores-economicos/commodities/cafe",
-      "value": 243
+      "value": 251
     },
     "kc1": {
-      "asOf": "2026-12-23",
-      "change": 15.05,
+      "asOf": "2026-12-24",
+      "change": -2.3,
       "chgDec": 2,
       "contract": "Mar-27",
       "dec": 2,
       "label": "KC C1",
-      "note": "Cierre 23-dic del contrato Mar-27 (+15,05 vs 280,40 del 22-dic), calculado como último menos variación en Investing.com; coincide con la Bolsa NY que publica la FNC. El jueves 24 opera en 294,10 (−1,35, intradía).",
+      "note": "Cierre 24-dic del contrato Mar-27 (−2,30 vs 295,45 del 23-dic; máximo del día 297,50), página de contratos de Investing.com; coincide con la Bolsa NY que publica la FNC. El 25-dic no hay sesión.",
       "source": "Investing.com",
       "unit": "¢/lb",
-      "url": "https://www.investing.com/commodities/us-coffee-c-historical-data",
-      "value": 295.45
+      "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
+      "value": 293.15
     },
     "kc2": {
-      "asOf": "2026-12-23",
-      "change": 13.45,
+      "asOf": "2026-12-24",
+      "change": -0.7,
       "chgDec": 2,
       "contract": "May-27",
       "dec": 2,
       "label": "KC C2",
-      "note": "Liquidación 23-dic (último menos variación en la página de contratos de Investing.com, 24-dic 05:34 ET)",
+      "note": "Cierre 24-dic en la página de contratos de Investing.com (25-dic 05:34)",
       "source": "Investing.com",
       "unit": "¢/lb",
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "value": 285.7
+      "value": 285.0
     },
     "kc3": {
-      "asOf": "2026-12-23",
-      "change": 12.05,
+      "asOf": "2026-12-24",
+      "change": -0.1,
       "chgDec": 2,
       "contract": "Jul-27",
       "dec": 2,
       "label": "KC C3",
-      "note": "Liquidación 23-dic (último menos variación en la página de contratos de Investing.com, 24-dic 05:34 ET)",
+      "note": "Cierre 24-dic en la página de contratos de Investing.com (25-dic 05:34)",
       "source": "Investing.com",
       "unit": "¢/lb",
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
-      "value": 279.3
+      "value": 279.2
     },
     "kc4": {
-      "asOf": "2026-12-23",
-      "change": 11.0,
+      "asOf": "2026-12-24",
+      "change": 0,
       "chgDec": 2,
       "contract": "Sep-27",
       "dec": 2,
       "label": "KC C4",
-      "note": "Liquidación 23-dic (último menos variación en la página de contratos de Investing.com, 24-dic 05:34 ET)",
+      "note": "Cierre 24-dic en la página de contratos de Investing.com (25-dic 05:34); la página lo muestra sin variación",
       "source": "Investing.com",
       "unit": "¢/lb",
       "url": "https://www.investing.com/commodities/us-coffee-c-contracts",
       "value": 273.65
     },
     "milds": {
-      "asOf": "2026-12-22",
-      "change": -6,
-      "changePct": -1.68,
+      "asOf": "2026-12-23",
+      "change": 13,
+      "changePct": 3.78,
       "dec": 0,
       "label": "Colombian Milds (OIC)",
       "source": "OIC · La República",
       "unit": "¢/lb",
       "url": "https://www.larepublica.co/indicadores-economicos/commodities/cafe",
-      "value": 339
+      "value": 352
     },
     "prod": {
       "asOf": "2026-11-30",
@@ -181,31 +181,31 @@
       "value": 12.39
     },
     "robusta": {
-      "asOf": "2026-12-23",
-      "change": 17,
-      "changePct": 0.6,
+      "asOf": "2026-12-24",
+      "change": 32,
+      "changePct": 1.12,
       "chgDec": 0,
       "contract": "Mar-27",
       "dec": 1,
       "label": "Robusta Londres (ICE)",
-      "note": "Cierre 23-dic del contrato Mar-27; +17 vs 2.840 del 22-dic, rango 2.818–2.869.",
+      "note": "Cierre 24-dic (sesión corta) del contrato Mar-27; +32 vs 2.857 del 23-dic, rango 2.839–2.901. Londres reabre el martes 29.",
       "source": "Investing.com",
       "unit": "USD/t",
       "url": "https://www.investing.com/commodities/london-coffee-historical-data",
-      "value": 2857
+      "value": 2889
     },
     "trm": {
-      "asOf": "2026-12-24",
-      "change": -21.8,
+      "asOf": "2026-12-25",
+      "change": -64.3,
       "chgDec": 2,
       "dec": 2,
       "label": "TRM",
-      "note": "Vigente el 24 de diciembre; la del 23 de diciembre fue 3.472,70",
+      "note": "Vigente del 25 al 28 de diciembre; la del 24 de diciembre fue 3.450,90",
       "source": "Superfinanciera",
       "unit": "COP/USD",
       "url": "https://www.datos.gov.co/Econom-a-y-Finanzas/Tasa-de-Cambio-Representativa-del-Mercado-TRM/32sa-8pi3",
-      "value": 3450.9
+      "value": 3386.6
     }
   },
-  "updatedAt": "2026-12-24T11:49:38Z"
+  "updatedAt": "2026-12-25T11:49:21Z"
 }
